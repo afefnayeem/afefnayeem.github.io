@@ -2,7 +2,7 @@ from pathlib import Path
 from html import escape
 from urllib.parse import urlsplit, quote
 from datetime import date
-import os, re, shutil, yaml, xml.etree.ElementTree as ET
+import os, re, shutil, yaml, hashlib, xml.etree.ElementTree as ET
 from markdown_it import MarkdownIt
 ROOT=Path(__file__).resolve().parent; OUT=ROOT/'_site'; SITE=os.environ.get('SITE_URL','http://localhost:8000').rstrip('/'); BASE=urlsplit(SITE).path.rstrip('/'); MD=MarkdownIt('commonmark',{'html':False}).enable('table')
 NAV=[('Learn','learn'),('Insights','insights'),('Playbooks','playbooks'),('Lab','lab'),('About','about')]
@@ -16,12 +16,17 @@ CATS={'learn':'Learn','insights':'Insights','playbooks':'Playbooks','lab':'Lab'}
 def e(s):return escape(str(s),quote=True)
 def u(path=''):return BASE+'/'+path.lstrip('/')
 def url(path=''):return SITE+'/'+path.lstrip('/')
+def asset_name(name):
+ p=ROOT/'assets'/name
+ digest=hashlib.sha256(p.read_bytes()).hexdigest()[:16]
+ return f'{p.stem}.{digest}{p.suffix}'
+def asset(name):return u('assets/'+asset_name(name))
 def write(path, data):
  p=OUT/path;p.parent.mkdir(parents=True,exist_ok=True);p.write_text(data,encoding='utf-8')
 def link(path,label,cls=''):return f'<a href="{e(path if path.startswith(chr(35)) else u(path))}" class="{cls}">{e(label)}</a>'
 def page(title,desc,body,path='',active='',extra='',robots='index,follow'):
  nav=''.join(f'<a href="{e(u(slug+"/"))}"'+(' aria-current="page"' if active==slug else '')+f'>{name}</a>' for name,slug in NAV)+link('articles/','Library')
- return f'''<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="{e(desc)}"><meta name="robots" content="{robots}"><title>{e(title)}</title><link rel="canonical" href="{e(url(path))}"><link rel="icon" href="{e(u('assets/favicon.svg'))}" type="image/svg+xml"><link rel="alternate" type="application/rss+xml" title="howshift RSS" href="{e(u('feed.xml'))}"><meta property="og:title" content="{e(title)}"><meta property="og:description" content="{e(desc)}"><meta property="og:url" content="{e(url(path))}"><link rel="stylesheet" href="{e(u('assets/style.css'))}"></head><body><a class="skip" href="#main">Skip to content</a><header><div class="wrap top"><a class="brand" href="{e(u())}" aria-label="howshift home">howshift<span>.</span></a><nav aria-label="Main navigation">{nav}</nav><button class="theme" id="theme" type="button" aria-label="Switch color theme">Light mode</button></div></header><main id="main" class="wrap">{body}</main><footer><div class="wrap foot"><div><a class="brand" href="{e(u())}">howshift<span>.</span></a><p>A new way to make things happen.</p><p class="meta">AI · Automation · Innovation · Human Potential</p></div><div>{link('about/','About')}{link('resources/','Resources')}{link('articles/','Library')}{link('feed.xml','RSS')}<p class="meta">© {date.today().year} howshift.</p></div></div></footer><script src="{e(u('assets/site.js'))}" defer></script>{extra}</body></html>'''
+ return f'''<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="{e(desc)}"><meta name="robots" content="{robots}"><title>{e(title)}</title><link rel="canonical" href="{e(url(path))}"><link rel="icon" href="{e(asset('favicon.svg'))}" type="image/svg+xml"><link rel="alternate" type="application/rss+xml" title="howshift RSS" href="{e(u('feed.xml'))}"><meta property="og:title" content="{e(title)}"><meta property="og:description" content="{e(desc)}"><meta property="og:url" content="{e(url(path))}"><link rel="stylesheet" href="{e(asset('style.css'))}"></head><body><a class="skip" href="#main">Skip to content</a><header><div class="wrap top"><a class="brand" href="{e(u())}" aria-label="howshift home">howshift<span>.</span></a><nav aria-label="Main navigation">{nav}</nav><button class="theme" id="theme" type="button" aria-label="Switch color theme">Light mode</button></div></header><main id="main" class="wrap">{body}</main><footer><div class="wrap foot"><div><a class="brand" href="{e(u())}">howshift<span>.</span></a><p>A new way to make things happen.</p><p class="meta">AI · Automation · Innovation · Human Potential</p></div><div>{link('about/','About')}{link('resources/','Resources')}{link('articles/','Library')}{link('feed.xml','RSS')}<p class="meta">© {date.today().year} howshift.</p></div></div></footer><script src="{e(asset('site.js'))}" defer></script>{extra}</body></html>'''
 def heading(label,title,desc):return f'<section class="pagehead"><div class="eyebrow">{e(label)}</div><h1>{e(title)}</h1><p class="lead">{e(desc)}</p></section>'
 def section(title,items,more=None):return f'<section class="section reveal"><div class="section-head"><h2>{e(title)}</h2>{link(*more) if more else ""}</div><div class="grid">'+''.join(items)+'</div></section>'
 def tile(label,title,desc,path,cta):return f'<article class="card"><div class="eyebrow">{e(label)}</div><h3>{e(title)}</h3><p>{e(desc)}</p>{link(path,cta)}</article>'
@@ -37,7 +42,10 @@ def load():
   seen.add(p['slug']);p['path']='articles/'+p['slug']+'/';p['minutes']=max(1,round(len(p['body'].split())/200));posts.append(p)
  return sorted(posts,key=lambda p:(p['date'],p['slug']),reverse=True)
 if OUT.exists():shutil.rmtree(OUT)
-OUT.mkdir();shutil.copytree(ROOT/'assets',OUT/'assets',ignore=shutil.ignore_patterns('tools.js','.DS_Store'));posts=load()
+OUT.mkdir();shutil.copytree(ROOT/'assets',OUT/'assets',ignore=shutil.ignore_patterns('tools.js','.DS_Store'))
+for name in ('style.css','site.js','favicon.svg'):
+ shutil.copyfile(ROOT/'assets'/name,OUT/'assets'/asset_name(name))
+posts=load()
 for p in posts:
  related=[x for x in posts if x['category']==p['category'] and x!=p][:3]
  tags=''.join(link('articles/?q='+quote(t),t,'tag') for t in p['tags'])
