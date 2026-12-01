@@ -7,7 +7,8 @@
   "date": "2026-11-30",
   "tags": [
     "work",
-    "practical"
+    "practical",
+    "worked example"
   ],
   "description": "A proposed pivot table and a SUMIFS alternative with sample formulas.",
   "old": "Try formulas by trial and error.",
@@ -23,16 +24,16 @@
   ],
   "sections": [
     {
-      "heading": "Start with a concrete situation",
-      "text": "Try this example: Sample columns Date, Category, Amount; need totals by month and category in Excel. Replace the sample details with your own non-sensitive information. The goal is not to let an assistant decide for you, but to turn the information into a useful first draft."
+      "heading": "Start with the situation",
+      "text": "Sample columns Date, Category, Amount; need totals by month and category in Excel."
     },
     {
-      "heading": "Make the result usable",
-      "text": "Ask for a proposed pivot table and a SUMIFS alternative with sample formulas. If the first answer is too broad, specify your available time, format and non-negotiable constraints. Compare the revised output with your original objective."
+      "heading": "Make the approach work",
+      "text": "Use fictional column names and three synthetic rows. Ask for a formula and an explanation of each condition. Verify on a small dataset with totals calculated manually. Adapt separators for your spreadsheet locale."
     },
     {
-      "heading": "A useful next step",
-      "text": "Ask for a reproducible checklist to refresh the analysis monthly."
+      "heading": "Try a variation",
+      "text": "Try two rows of $20 and $35 in January and $10 in February; the January total should be $55."
     }
   ],
   "sources": [
@@ -40,5 +41,6 @@
       "label": "Google AI learning resources",
       "url": "https://ai.google/learn-ai-skills/"
     }
-  ]
+  ],
+  "example_output": "Example columns A Date, B Category, C Amount. For dates in January 2027 and category Food: =SUMIFS(C:C,A:A,\">=\"&DATE(2027,1,1),A:A,\"<\"&DATE(2027,2,1),B:B,\"Food\"). A pivot table can group Date by month and Category by row."
 }

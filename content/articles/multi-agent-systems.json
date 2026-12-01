@@ -10,26 +10,22 @@
     "ai literacy",
     "advanced"
   ],
-  "description": "Multi-agent systems coordinate multiple components or agents with distinct responsibilities.",
+  "description": "A multi-agent system divides work among multiple agents or roles that exchange information.",
   "example": "A drafting agent and a reviewing agent exchange an answer and a critique.",
-  "exercise": "Give each agent a role, communication format and stopping rule.",
+  "exercise": "Is adding another agent automatically beneficial? No. Test whether coordination improves quality enough to justify complexity.",
   "verify": "Agents can reinforce each other’s errors; independent verification remains necessary.",
   "sections": [
     {
       "heading": "The idea in plain English",
-      "text": "Multi-agent systems coordinate multiple components or agents with distinct responsibilities."
+      "text": "A multi-agent system divides work among multiple agents or roles that exchange information. Coordination and evaluation matter because errors can propagate."
     },
     {
-      "heading": "An everyday example",
-      "text": "A drafting agent and a reviewing agent exchange an answer and a critique."
+      "heading": "See it in everyday life",
+      "text": "One role drafts a product comparison, another checks the claims against sources, and a coordinator reconciles disagreement before producing a report."
     },
     {
-      "heading": "Try it yourself",
-      "text": "Give each agent a role, communication format and stopping rule."
-    },
-    {
-      "heading": "Why it matters",
-      "text": "Agents can reinforce each other’s errors; independent verification remains necessary."
+      "heading": "Check your understanding",
+      "text": "Is adding another agent automatically beneficial?"
     }
   ],
   "sources": [
@@ -37,5 +33,7 @@
       "label": "Further reading (background)",
       "url": "https://www.nist.gov/itl/ai-risk-management-framework"
     }
-  ]
+  ],
+  "check_answer": "Is adding another agent automatically beneficial? No. Test whether coordination improves quality enough to justify complexity.",
+  "stage": 5
 }

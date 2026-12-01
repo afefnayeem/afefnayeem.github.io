@@ -10,26 +10,22 @@
     "ai literacy",
     "advanced"
   ],
-  "description": "An agentic system can select actions, use tools and observe results toward a goal under constraints.",
+  "description": "An AI agent is a system that can work toward a goal by choosing actions, using tools and responding to results within defined limits.",
   "example": "An assistant searches approved documents, drafts an answer and asks for review.",
-  "exercise": "Define the goal, tools, allowed actions and stop condition for a library assistant.",
+  "exercise": "Why define a stopping rule? To avoid repeated actions, uncontrolled costs or unnecessary changes.",
   "verify": "Autonomy introduces risks; use least privilege and approval for consequential actions.",
   "sections": [
     {
       "heading": "The idea in plain English",
-      "text": "An agentic system can select actions, use tools and observe results toward a goal under constraints."
+      "text": "An AI agent is a system that can work toward a goal by choosing actions, using tools and responding to results within defined limits. Different products use the term differently."
     },
     {
-      "heading": "An everyday example",
-      "text": "An assistant searches approved documents, drafts an answer and asks for review."
+      "heading": "See it in everyday life",
+      "text": "A travel research agent could gather candidate options, compare them against constraints and produce a draft. Booking should require explicit permission."
     },
     {
-      "heading": "Try it yourself",
-      "text": "Define the goal, tools, allowed actions and stop condition for a library assistant."
-    },
-    {
-      "heading": "Why it matters",
-      "text": "Autonomy introduces risks; use least privilege and approval for consequential actions."
+      "heading": "Check your understanding",
+      "text": "Why define a stopping rule?"
     }
   ],
   "sources": [
@@ -37,5 +33,7 @@
       "label": "Further reading (background)",
       "url": "https://www.nist.gov/itl/ai-risk-management-framework"
     }
-  ]
+  ],
+  "check_answer": "Why define a stopping rule? To avoid repeated actions, uncontrolled costs or unnecessary changes.",
+  "stage": 5
 }

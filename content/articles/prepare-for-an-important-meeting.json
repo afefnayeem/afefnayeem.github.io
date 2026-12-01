@@ -1,0 +1,46 @@
+{
+  "slug": "prepare-for-an-important-meeting",
+  "title": "Prepare for an important meeting",
+  "category": "Work",
+  "kind": "guide",
+  "level": "Beginner",
+  "date": "2026-11-30",
+  "tags": [
+    "work",
+    "practical",
+    "worked example"
+  ],
+  "description": "You have 30 minutes to prepare for a project decision with three options.",
+  "old": "Start from scratch, collecting and organizing the information yourself.",
+  "scenario": "You have 30 minutes to prepare for a project decision with three options.",
+  "result": "A structured, reviewable first draft you can adapt.",
+  "example_output": "5 min context, 10 min compare options, 10 min risks and dependencies, 5 min decision and action owner. Open question: which constraint matters most?",
+  "verify": "Use approved information and confirm decisions with attendees.",
+  "next": "Test a changed constraint and compare the revised result with your objective.",
+  "prompt": "Help me with prepare for an important meeting. Situation: You have 30 minutes to prepare for a project decision with three options. Follow this approach: Write the objective, attendees, available evidence and decisions required. Ask for a timed agenda and questions rather than a preselected decision. Give a structured result with concrete examples, identify assumptions, and list facts I need to verify.",
+  "tools": [
+    "ChatGPT",
+    "Claude",
+    "Gemini"
+  ],
+  "sections": [
+    {
+      "heading": "Start with a real objective",
+      "text": "You have 30 minutes to prepare for a project decision with three options. Decide what a successful outcome looks like before asking for assistance."
+    },
+    {
+      "heading": "How to do it",
+      "text": "Write the objective, attendees, available evidence and decisions required. Ask for a timed agenda and questions rather than a preselected decision."
+    },
+    {
+      "heading": "Make the result your own",
+      "text": "5 min context, 10 min compare options, 10 min risks and dependencies, 5 min decision and action owner. Open question: which constraint matters most? Adapt the sample to your own constraints rather than assuming it is a personalized recommendation."
+    }
+  ],
+  "sources": [
+    {
+      "label": "OpenAI: getting started with ChatGPT",
+      "url": "https://openai.com/academy/getting-started/"
+    }
+  ]
+}

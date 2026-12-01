@@ -10,26 +10,22 @@
     "ai literacy",
     "practical"
   ],
-  "description": "RAG retrieves relevant external material and supplies it to a model as context for generating an answer.",
+  "description": "RAG retrieves relevant external information and supplies it to a generative model as context.",
   "example": "A library assistant retrieves policy paragraphs before drafting an answer about borrowing.",
-  "exercise": "Write a question, find the relevant source paragraph and draft a cited answer.",
+  "exercise": "What should happen if the system retrieves last year's timetable? Check dates and prefer current approved sources.",
   "verify": "Retrieved material may be wrong, incomplete or malicious; permissions matter.",
   "sections": [
     {
       "heading": "The idea in plain English",
-      "text": "RAG retrieves relevant external material and supplies it to a model as context for generating an answer."
+      "text": "RAG retrieves relevant external information and supplies it to a generative model as context. Retrieval can improve grounding, but the retrieved evidence can be incomplete or outdated."
     },
     {
-      "heading": "An everyday example",
-      "text": "A library assistant retrieves policy paragraphs before drafting an answer about borrowing."
+      "heading": "See it in everyday life",
+      "text": "A library assistant searches approved opening-hours documents, then answers using the retrieved passage and links to it. If no relevant passage exists, it can say the answer is unavailable."
     },
     {
-      "heading": "Try it yourself",
-      "text": "Write a question, find the relevant source paragraph and draft a cited answer."
-    },
-    {
-      "heading": "Why it matters",
-      "text": "Retrieved material may be wrong, incomplete or malicious; permissions matter."
+      "heading": "Check your understanding",
+      "text": "What should happen if the system retrieves last year's timetable?"
     }
   ],
   "sources": [
@@ -37,5 +33,7 @@
       "label": "Further reading (background)",
       "url": "https://www.nist.gov/itl/ai-risk-management-framework"
     }
-  ]
+  ],
+  "check_answer": "What should happen if the system retrieves last year's timetable? Check dates and prefer current approved sources.",
+  "stage": 4
 }

@@ -1,0 +1,37 @@
+{
+  "slug": "from-idea-to-tested-prototype",
+  "title": "From idea to tested prototype",
+  "category": "Learn",
+  "kind": "lesson",
+  "level": "Advanced",
+  "stage": 6,
+  "order": 46,
+  "date": "2026-11-30",
+  "tags": [
+    "ai literacy",
+    "academy"
+  ],
+  "description": "A prototype demonstrates a narrow solution using realistic examples.",
+  "sections": [
+    {
+      "heading": "The idea in plain English",
+      "text": "A prototype demonstrates a narrow solution using realistic examples. Begin with a draft-only version, test it and expand only when it meets your criteria."
+    },
+    {
+      "heading": "See it in everyday life",
+      "text": "A club FAQ assistant starts with five public rules and ten test questions, including ones without answers."
+    },
+    {
+      "heading": "Check your understanding",
+      "text": "What makes the prototype ready for wider use?"
+    }
+  ],
+  "check_answer": "Evidence of reliable performance, clear limits and a review process.",
+  "verify": "Try with fictional examples first and check the result against your objective.",
+  "sources": [
+    {
+      "label": "OpenAI Academy: getting started",
+      "url": "https://openai.com/academy/getting-started/"
+    }
+  ]
+}

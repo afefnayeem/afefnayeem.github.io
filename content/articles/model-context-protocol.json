@@ -10,32 +10,30 @@
     "ai literacy",
     "advanced"
   ],
-  "description": "MCP is an open protocol for connecting AI applications with external tools and context through standardized interfaces.",
+  "description": "MCP is an open protocol for connecting AI applications to external capabilities and context.",
   "example": "An authorized client connects to a server offering a document search tool.",
-  "exercise": "Sketch client, server and approved resource, then label trust boundaries.",
+  "exercise": "Does connecting MCP automatically authorize every action? No. Authentication, permissions, validation and approvals remain necessary.",
   "verify": "MCP does not automatically make tools safe; validate permissions and untrusted content.",
   "sections": [
     {
       "heading": "The idea in plain English",
-      "text": "MCP is an open protocol for connecting AI applications with external tools and context through standardized interfaces."
+      "text": "MCP is an open protocol for connecting AI applications to external capabilities and context. Servers can expose defined tools and resources; clients control how they are used."
     },
     {
-      "heading": "An everyday example",
-      "text": "An authorized client connects to a server offering a document search tool."
+      "heading": "See it in everyday life",
+      "text": "An assistant can connect to an approved document service through a compatible MCP server rather than using a different bespoke connection for every app."
     },
     {
-      "heading": "Try it yourself",
-      "text": "Sketch client, server and approved resource, then label trust boundaries."
-    },
-    {
-      "heading": "Why it matters",
-      "text": "MCP does not automatically make tools safe; validate permissions and untrusted content."
+      "heading": "Check your understanding",
+      "text": "Does connecting MCP automatically authorize every action?"
     }
   ],
   "sources": [
     {
-      "label": "Further reading (background)",
+      "label": "Model Context Protocol documentation",
       "url": "https://modelcontextprotocol.io/"
     }
-  ]
+  ],
+  "check_answer": "Does connecting MCP automatically authorize every action? No. Authentication, permissions, validation and approvals remain necessary.",
+  "stage": 4
 }

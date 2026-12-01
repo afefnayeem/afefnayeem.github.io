@@ -7,7 +7,8 @@
   "date": "2026-11-30",
   "tags": [
     "work",
-    "practical"
+    "practical",
+    "worked example"
   ],
   "description": "A short subject, context, clear action and deadline.",
   "old": "Rewrite a long draft repeatedly.",
@@ -23,16 +24,16 @@
   ],
   "sections": [
     {
-      "heading": "Start with a concrete situation",
-      "text": "Try this example: Request an update on a delayed project; polite tone; deadline Friday; no blame. Replace the sample details with your own non-sensitive information. The goal is not to let an assistant decide for you, but to turn the information into a useful first draft."
+      "heading": "Start with the situation",
+      "text": "Request an update on a delayed project; polite tone; deadline Friday; no blame."
     },
     {
-      "heading": "Make the result usable",
-      "text": "Ask for a short subject, context, clear action and deadline. If the first answer is too broad, specify your available time, format and non-negotiable constraints. Compare the revised output with your original objective."
+      "heading": "Make the approach work",
+      "text": "Describe the recipient, goal and deadline, without confidential context. Ask for a short subject and one clear action. Read it aloud to catch unnecessary formality or blame; remove invented promises."
     },
     {
-      "heading": "A useful next step",
-      "text": "Ask for a shorter chat version without changing the request."
+      "heading": "Try a variation",
+      "text": "Ask for a warmer version and a shorter chat message; compare which fits the relationship."
     }
   ],
   "sources": [
@@ -40,5 +41,6 @@
       "label": "Google AI learning resources",
       "url": "https://ai.google/learn-ai-skills/"
     }
-  ]
+  ],
+  "example_output": "Subject: Project update by Friday. Hi team, could you share the current status of the schedule and any outstanding blockers by Friday? This will help us align the next steps. Please let me know if there is anything I can help with. Thanks."
 }

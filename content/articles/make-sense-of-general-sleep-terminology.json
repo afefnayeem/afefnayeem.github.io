@@ -7,7 +7,8 @@
   "date": "2026-11-30",
   "tags": [
     "wellness",
-    "practical"
+    "practical",
+    "worked example"
   ],
   "description": "A simple glossary and questions to ask a healthcare professional.",
   "old": "Search technical words without knowing which matter.",
@@ -23,16 +24,16 @@
   ],
   "sections": [
     {
-      "heading": "Start with a concrete situation",
-      "text": "Try this example: Explain sleep stages, sleep duration and sleep regularity to a beginner. Replace the sample details with your own non-sensitive information. The goal is not to let an assistant decide for you, but to turn the information into a useful first draft."
+      "heading": "Start with the situation",
+      "text": "Explain sleep stages, sleep duration and sleep regularity to a beginner."
     },
     {
-      "heading": "Make the result usable",
-      "text": "Ask for a simple glossary and questions to ask a healthcare professional. If the first answer is too broad, specify your available time, format and non-negotiable constraints. Compare the revised output with your original objective."
+      "heading": "Make the approach work",
+      "text": "Ask AI to explain one term at a time and provide everyday examples. Keep a short sleep diary if useful, rather than overinterpreting a single wearable reading. Discuss persistent daytime sleepiness or breathing concerns with a clinician."
     },
     {
-      "heading": "A useful next step",
-      "text": "Keep a basic sleep diary to discuss with a clinician if concerns persist."
+      "heading": "Try a variation",
+      "text": "Ask what questions to bring to a medical appointment, not for a diagnosis based on tracker data."
     }
   ],
   "sources": [
@@ -40,5 +41,6 @@
       "label": "Google AI learning resources",
       "url": "https://ai.google/learn-ai-skills/"
     }
-  ]
+  ],
+  "example_output": "Sleep duration means time asleep; sleep regularity is consistency of bed and wake times; REM is a sleep stage often associated with vivid dreams; non-REM includes several stages. Consumer trackers estimate stages rather than directly measuring them like clinical studies."
 }

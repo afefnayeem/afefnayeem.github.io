@@ -7,7 +7,8 @@
   "date": "2026-11-30",
   "tags": [
     "shopping",
-    "practical"
+    "practical",
+    "worked example"
   ],
   "description": "A grouped shopping list with quantities, pantry exclusions and optional swaps.",
   "old": "Walk through the store remembering items as you go.",
@@ -23,16 +24,16 @@
   ],
   "sections": [
     {
-      "heading": "Start with a concrete situation",
-      "text": "Try this example: Meals: pasta, soup and sandwiches; pantry has oil, salt and rice; four people. Replace the sample details with your own non-sensitive information. The goal is not to let an assistant decide for you, but to turn the information into a useful first draft."
+      "heading": "Start with the situation",
+      "text": "Meals: pasta, soup and sandwiches; pantry has oil, salt and rice; four people."
     },
     {
-      "heading": "Make the result usable",
-      "text": "Ask for a grouped shopping list with quantities, pantry exclusions and optional swaps. If the first answer is too broad, specify your available time, format and non-negotiable constraints. Compare the revised output with your original objective."
+      "heading": "Make the approach work",
+      "text": "List meals and serving counts before asking for ingredients. Inventory the cupboard, fridge and freezer. Ask AI to combine duplicate quantities, flag perishables and separate optional items. Compare against recipe requirements before shopping."
     },
     {
-      "heading": "A useful next step",
-      "text": "Sort the list according to your usual store layout."
+      "heading": "Try a variation",
+      "text": "Ask for a lower-cost version that substitutes seasonal produce without changing dietary constraints."
     }
   ],
   "sources": [
@@ -40,5 +41,6 @@
       "label": "Google AI learning resources",
       "url": "https://ai.google/learn-ai-skills/"
     }
-  ]
+  ],
+  "example_output": "Produce: 2 onions, 4 carrots, 1 lettuce; pantry: 500 g pasta, 2 cans tomatoes, 1 can lentils; bakery: bread; chilled: sandwich filling. Oil, salt and rice are already available. Quantities are illustrative."
 }

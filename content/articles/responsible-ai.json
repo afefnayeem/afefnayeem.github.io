@@ -10,26 +10,22 @@
     "ai literacy",
     "advanced"
   ],
-  "description": "Responsible AI means considering reliability, safety, fairness, privacy and accountability throughout design and use.",
+  "description": "Responsible AI means designing and using systems with attention to people, privacy, reliability, fairness and accountability.",
   "example": "A school assistant offers hints instead of completing graded homework.",
-  "exercise": "Write a checklist of who could be affected and what could go wrong.",
+  "exercise": "What should happen before introducing a new high-impact feature? Assess risks, test performance and define who is accountable.",
   "verify": "Responsibility remains with people and organizations, not the model.",
   "sections": [
     {
       "heading": "The idea in plain English",
-      "text": "Responsible AI means considering reliability, safety, fairness, privacy and accountability throughout design and use."
+      "text": "Responsible AI means designing and using systems with attention to people, privacy, reliability, fairness and accountability. It is a practical design activity, not merely a disclaimer."
     },
     {
-      "heading": "An everyday example",
-      "text": "A school assistant offers hints instead of completing graded homework."
+      "heading": "See it in everyday life",
+      "text": "A school uses AI for practice questions but keeps grading decisions and student privacy under appropriate human control."
     },
     {
-      "heading": "Try it yourself",
-      "text": "Write a checklist of who could be affected and what could go wrong."
-    },
-    {
-      "heading": "Why it matters",
-      "text": "Responsibility remains with people and organizations, not the model."
+      "heading": "Check your understanding",
+      "text": "What should happen before introducing a new high-impact feature?"
     }
   ],
   "sources": [
@@ -37,5 +33,7 @@
       "label": "Further reading (background)",
       "url": "https://www.nist.gov/itl/ai-risk-management-framework"
     }
-  ]
+  ],
+  "check_answer": "What should happen before introducing a new high-impact feature? Assess risks, test performance and define who is accountable.",
+  "stage": 6
 }

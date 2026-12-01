@@ -10,26 +10,22 @@
     "ai literacy",
     "advanced"
   ],
-  "description": "Automation runs repeatable steps from a trigger; AI can help with uncertain tasks such as classification or drafting.",
+  "description": "Automation performs repeatable steps according to triggers and logic.",
   "example": "A scheduled workflow collects reports, drafts a summary and requests approval.",
-  "exercise": "Map trigger, input, transformation, review and output.",
+  "exercise": "Which step should calculate a fixed invoice total? A deterministic calculation, not free-form generation.",
   "verify": "Use deterministic rules when possible and handle duplicates, failures and costs.",
   "sections": [
     {
       "heading": "The idea in plain English",
-      "text": "Automation runs repeatable steps from a trigger; AI can help with uncertain tasks such as classification or drafting."
+      "text": "Automation performs repeatable steps according to triggers and logic. AI may add flexible classification, extraction or drafting to a process that still uses deterministic checks."
     },
     {
-      "heading": "An everyday example",
-      "text": "A scheduled workflow collects reports, drafts a summary and requests approval."
+      "heading": "See it in everyday life",
+      "text": "A form submission triggers a draft confirmation. AI summarizes the request; a rule checks mandatory fields; a person approves any sensitive action."
     },
     {
-      "heading": "Try it yourself",
-      "text": "Map trigger, input, transformation, review and output."
-    },
-    {
-      "heading": "Why it matters",
-      "text": "Use deterministic rules when possible and handle duplicates, failures and costs."
+      "heading": "Check your understanding",
+      "text": "Which step should calculate a fixed invoice total?"
     }
   ],
   "sources": [
@@ -37,5 +33,7 @@
       "label": "Further reading (background)",
       "url": "https://www.nist.gov/itl/ai-risk-management-framework"
     }
-  ]
+  ],
+  "check_answer": "Which step should calculate a fixed invoice total? A deterministic calculation, not free-form generation.",
+  "stage": 5
 }

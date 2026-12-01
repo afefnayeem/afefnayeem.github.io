@@ -9,26 +9,22 @@
   "tags": [
     "ai literacy"
   ],
-  "description": "A human approval gate prevents a proposed consequential action from executing until an authorized reviewer accepts it.",
+  "description": "Human approval is a deliberate checkpoint before a system performs an action with consequences.",
   "example": "A workflow drafts a refund response but waits for a reviewer before sending.",
-  "exercise": "Draw an approval branch with approve, reject and timeout outcomes.",
+  "exercise": "If an approval is missing or expires, should the system send anyway? No. Stop or escalate according to the workflow policy.",
   "verify": "Review must be meaningful, informed and logged.",
   "sections": [
     {
-      "heading": "The idea",
-      "text": "A human approval gate prevents a proposed consequential action from executing until an authorized reviewer accepts it."
+      "heading": "The idea in plain English",
+      "text": "Human approval is a deliberate checkpoint before a system performs an action with consequences. It should show what will happen and allow a reviewer to reject or modify it."
     },
     {
-      "heading": "Example",
-      "text": "A workflow drafts a refund response but waits for a reviewer before sending."
-    },
-    {
-      "heading": "Practice",
-      "text": "Draw an approval branch with approve, reject and timeout outcomes."
+      "heading": "See it in everyday life",
+      "text": "An assistant drafts a customer email and displays recipient, subject and content before any send action. A reviewer checks details."
     },
     {
       "heading": "Check your understanding",
-      "text": "Review must be meaningful, informed and logged."
+      "text": "If an approval is missing or expires, should the system send anyway?"
     }
   ],
   "sources": [
@@ -36,5 +32,7 @@
       "label": "AI risk management resources",
       "url": "https://www.nist.gov/itl/ai-risk-management-framework"
     }
-  ]
+  ],
+  "check_answer": "If an approval is missing or expires, should the system send anyway? No. Stop or escalate according to the workflow policy.",
+  "stage": 5
 }

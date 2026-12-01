@@ -10,26 +10,22 @@
     "ai literacy",
     "practical"
   ],
-  "description": "Fine-tuning adapts a pretrained model by continuing training on selected data or objectives.",
+  "description": "Fine-tuning starts with a pretrained model and adjusts some or all parameters using additional training examples.",
   "example": "A model might be adapted to consistently produce a specialized output format.",
-  "exercise": "Compare supplying examples in a prompt with training on many reviewed examples.",
+  "exercise": "Which approach is usually more direct for a frequently updated handbook? Retrieval of the current handbook; evaluate the actual system.",
   "verify": "Fine-tuning is not a reliable substitute for current factual sources.",
   "sections": [
     {
       "heading": "The idea in plain English",
-      "text": "Fine-tuning adapts a pretrained model by continuing training on selected data or objectives."
+      "text": "Fine-tuning starts with a pretrained model and adjusts some or all parameters using additional training examples. It can specialize behavior but is different from giving the model a document in a prompt."
     },
     {
-      "heading": "An everyday example",
-      "text": "A model might be adapted to consistently produce a specialized output format."
+      "heading": "See it in everyday life",
+      "text": "A team may use examples to improve consistency of categorizing support tickets. For changing policy facts, retrieval may be easier to maintain than fine-tuning."
     },
     {
-      "heading": "Try it yourself",
-      "text": "Compare supplying examples in a prompt with training on many reviewed examples."
-    },
-    {
-      "heading": "Why it matters",
-      "text": "Fine-tuning is not a reliable substitute for current factual sources."
+      "heading": "Check your understanding",
+      "text": "Which approach is usually more direct for a frequently updated handbook?"
     }
   ],
   "sources": [
@@ -37,5 +33,7 @@
       "label": "Further reading (background)",
       "url": "https://www.nist.gov/itl/ai-risk-management-framework"
     }
-  ]
+  ],
+  "check_answer": "Which approach is usually more direct for a frequently updated handbook? Retrieval of the current handbook; evaluate the actual system.",
+  "stage": 3
 }

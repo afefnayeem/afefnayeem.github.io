@@ -10,26 +10,22 @@
     "ai literacy",
     "advanced"
   ],
-  "description": "AI use can involve transmitting or storing data; permissions, retention and access vary across services.",
+  "description": "AI applications may process input on devices or remote systems.",
   "example": "A pasted work document may contain confidential data not appropriate for a public assistant.",
-  "exercise": "Replace identifying details in a fictional document before asking for a summary.",
+  "exercise": "What should you do before using a confidential document? Check authorization and service data policies, or use redacted/synthetic data.",
   "verify": "Never assume a tool is private; follow policy and check settings.",
   "sections": [
     {
       "heading": "The idea in plain English",
-      "text": "AI use can involve transmitting or storing data; permissions, retention and access vary across services."
+      "text": "AI applications may process input on devices or remote systems. Know what data is permitted, how it is stored and who can access it. Never put passwords or private keys in a prompt."
     },
     {
-      "heading": "An everyday example",
-      "text": "A pasted work document may contain confidential data not appropriate for a public assistant."
+      "heading": "See it in everyday life",
+      "text": "Instead of uploading a customer spreadsheet, recreate three fictional rows with the same column structure to ask for formula help."
     },
     {
-      "heading": "Try it yourself",
-      "text": "Replace identifying details in a fictional document before asking for a summary."
-    },
-    {
-      "heading": "Why it matters",
-      "text": "Never assume a tool is private; follow policy and check settings."
+      "heading": "Check your understanding",
+      "text": "What should you do before using a confidential document?"
     }
   ],
   "sources": [
@@ -37,5 +33,7 @@
       "label": "Further reading (background)",
       "url": "https://www.nist.gov/itl/ai-risk-management-framework"
     }
-  ]
+  ],
+  "check_answer": "What should you do before using a confidential document? Check authorization and service data policies, or use redacted/synthetic data.",
+  "stage": 2
 }

@@ -10,26 +10,22 @@
     "ai literacy",
     "advanced"
   ],
-  "description": "Agentic AI describes systems that exhibit varying degrees of goal-directed action and adaptation, not a single fixed architecture.",
+  "description": "Agentic AI refers to systems with some ability to plan or adapt actions toward an objective.",
   "example": "A system may plan a task, inspect intermediate results and decide whether to retry.",
-  "exercise": "Compare a one-shot prompt with a bounded multi-step workflow.",
+  "exercise": "Does more autonomy always improve a solution? No. Use the least autonomy that reliably solves the task.",
   "verify": "More autonomy is not necessarily better; define limits and evaluate failures.",
   "sections": [
     {
       "heading": "The idea in plain English",
-      "text": "Agentic AI describes systems that exhibit varying degrees of goal-directed action and adaptation, not a single fixed architecture."
+      "text": "Agentic AI refers to systems with some ability to plan or adapt actions toward an objective. Agency comes in degrees, from simple guided workflows to more autonomous loops."
     },
     {
-      "heading": "An everyday example",
-      "text": "A system may plan a task, inspect intermediate results and decide whether to retry."
+      "heading": "See it in everyday life",
+      "text": "An assistant that drafts a schedule is reactive; one that checks constraints, revises the schedule and stops after review exhibits more agentic behavior."
     },
     {
-      "heading": "Try it yourself",
-      "text": "Compare a one-shot prompt with a bounded multi-step workflow."
-    },
-    {
-      "heading": "Why it matters",
-      "text": "More autonomy is not necessarily better; define limits and evaluate failures."
+      "heading": "Check your understanding",
+      "text": "Does more autonomy always improve a solution?"
     }
   ],
   "sources": [
@@ -37,5 +33,7 @@
       "label": "Further reading (background)",
       "url": "https://www.nist.gov/itl/ai-risk-management-framework"
     }
-  ]
+  ],
+  "check_answer": "Does more autonomy always improve a solution? No. Use the least autonomy that reliably solves the task.",
+  "stage": 5
 }

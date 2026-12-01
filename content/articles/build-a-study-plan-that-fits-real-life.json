@@ -7,7 +7,8 @@
   "date": "2026-11-30",
   "tags": [
     "education",
-    "practical"
+    "practical",
+    "worked example"
   ],
   "description": "A schedule with retrieval practice, worked examples and two review checkpoints.",
   "old": "Read chapters in order until the exam.",
@@ -23,16 +24,16 @@
   ],
   "sections": [
     {
-      "heading": "Start with a concrete situation",
-      "text": "Try this example: An exam in 14 days, 40 minutes on weekdays, weak topics in algebra and graphs. Replace the sample details with your own non-sensitive information. The goal is not to let an assistant decide for you, but to turn the information into a useful first draft."
+      "heading": "Start with the situation",
+      "text": "An exam in 14 days, 40 minutes on weekdays, weak topics in algebra and graphs."
     },
     {
-      "heading": "Make the result usable",
-      "text": "Ask for a schedule with retrieval practice, worked examples and two review checkpoints. If the first answer is too broad, specify your available time, format and non-negotiable constraints. Compare the revised output with your original objective."
+      "heading": "Make the approach work",
+      "text": "Set the exam date and realistic study windows. Ask the assistant to alternate practice and recall instead of scheduling only rereading. Keep an error log: question, mistake, corrected method. Adjust based on results."
     },
     {
-      "heading": "A useful next step",
-      "text": "Adjust the next week based on which questions you missed."
+      "heading": "Try a variation",
+      "text": "After the first quiz, give the assistant only the error categories and ask it to rebalance week two."
     }
   ],
   "sources": [
@@ -40,5 +41,6 @@
       "label": "Google AI learning resources",
       "url": "https://ai.google/learn-ai-skills/"
     }
-  ]
+  ],
+  "example_output": "Week 1: Monday solve 5 algebra problems; Tuesday sketch 3 graphs; Wednesday retry errors; Thursday mix both topics; Friday take a 10-minute quiz. Week 2: repeat weak areas, complete a practice paper in short sessions, then review errors."
 }

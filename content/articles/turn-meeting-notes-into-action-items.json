@@ -7,7 +7,8 @@
   "date": "2026-11-30",
   "tags": [
     "work",
-    "practical"
+    "practical",
+    "worked example"
   ],
   "description": "A table of actions, owners, due dates and open questions.",
   "old": "Read the entire transcript to find decisions.",
@@ -23,16 +24,16 @@
   ],
   "sections": [
     {
-      "heading": "Start with a concrete situation",
-      "text": "Try this example: Fictional notes: Maya will draft the schedule Tuesday; budget approval pending; next meeting Thursday. Replace the sample details with your own non-sensitive information. The goal is not to let an assistant decide for you, but to turn the information into a useful first draft."
+      "heading": "Start with the situation",
+      "text": "Fictional notes: Maya will draft the schedule Tuesday; budget approval pending; next meeting Thursday."
     },
     {
-      "heading": "Make the result usable",
-      "text": "Ask for a table of actions, owners, due dates and open questions. If the first answer is too broad, specify your available time, format and non-negotiable constraints. Compare the revised output with your original objective."
+      "heading": "Make the approach work",
+      "text": "Separate decisions from actions and capture only explicitly stated owners and dates. Ask the assistant to mark unknown details rather than guessing. Compare the table with your original notes before sharing."
     },
     {
-      "heading": "A useful next step",
-      "text": "Reuse the table at the next meeting and mark completed items."
+      "heading": "Try a variation",
+      "text": "Ask for a follow-up message that confirms the unknown owner and deadline without assigning them yourself."
     }
   ],
   "sources": [
@@ -40,5 +41,6 @@
       "label": "Google AI learning resources",
       "url": "https://ai.google/learn-ai-skills/"
     }
-  ]
+  ],
+  "example_output": "Action: draft schedule — Maya — Tuesday. Decision needed: approve budget — owner and date not stated. Next meeting: Thursday. Open question: who will approve the budget?"
 }

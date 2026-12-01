@@ -10,26 +10,22 @@
     "ai literacy",
     "advanced"
   ],
-  "description": "Models can reflect biases in data, design and deployment, leading to uneven outcomes.",
+  "description": "AI systems reflect training data, design decisions and evaluation choices.",
   "example": "A hiring-related classifier may behave differently across groups because of biased historical data.",
-  "exercise": "Compare fictional examples that differ only in irrelevant details.",
+  "exercise": "How can you find uneven performance? Test representative examples and inspect errors across relevant conditions.",
   "verify": "Small tests cannot prove fairness; high-impact systems require appropriate evaluation.",
   "sections": [
     {
       "heading": "The idea in plain English",
-      "text": "Models can reflect biases in data, design and deployment, leading to uneven outcomes."
+      "text": "AI systems reflect training data, design decisions and evaluation choices. Errors may differ across groups, languages or situations. Test for the actual users and context."
     },
     {
-      "heading": "An everyday example",
-      "text": "A hiring-related classifier may behave differently across groups because of biased historical data."
+      "heading": "See it in everyday life",
+      "text": "A translation assistant performs well on formal text but struggles with a regional dialect. A benchmark average can hide this difference."
     },
     {
-      "heading": "Try it yourself",
-      "text": "Compare fictional examples that differ only in irrelevant details."
-    },
-    {
-      "heading": "Why it matters",
-      "text": "Small tests cannot prove fairness; high-impact systems require appropriate evaluation."
+      "heading": "Check your understanding",
+      "text": "How can you find uneven performance?"
     }
   ],
   "sources": [
@@ -37,5 +33,7 @@
       "label": "Further reading (background)",
       "url": "https://www.nist.gov/itl/ai-risk-management-framework"
     }
-  ]
+  ],
+  "check_answer": "How can you find uneven performance? Test representative examples and inspect errors across relevant conditions.",
+  "stage": 6
 }

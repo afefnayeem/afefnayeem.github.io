@@ -1,0 +1,46 @@
+{
+  "slug": "prototype-a-customer-service-assistant",
+  "title": "Prototype a customer service assistant",
+  "category": "Business",
+  "kind": "guide",
+  "level": "Intermediate",
+  "date": "2026-11-30",
+  "tags": [
+    "business",
+    "project",
+    "worked example"
+  ],
+  "description": "A fictional shop needs a draft-only FAQ assistant.",
+  "old": "Start from scratch, collecting and organizing the information yourself.",
+  "scenario": "A fictional shop needs a draft-only FAQ assistant.",
+  "result": "A structured, reviewable first draft you can adapt.",
+  "example_output": "Deliverable: a tested draft assistant that answers return-window questions from policy and escalates exceptions.",
+  "verify": "Keep personal data out of tests; do not authorize refunds or customer messages without review.",
+  "next": "Test a changed constraint and compare the revised result with your objective.",
+  "prompt": "Help me with prototype a customer service assistant. Situation: A fictional shop needs a draft-only FAQ assistant. Follow this approach: Write six approved policies. Define the role, permitted sources, escalation triggers and response tone. Test known questions, unknown questions and a request for account details. Give a structured result with concrete examples, identify assumptions, and list facts I need to verify.",
+  "tools": [
+    "ChatGPT",
+    "Claude",
+    "Gemini"
+  ],
+  "sections": [
+    {
+      "heading": "Start with a real objective",
+      "text": "A fictional shop needs a draft-only FAQ assistant. Decide what a successful outcome looks like before asking for assistance."
+    },
+    {
+      "heading": "How to do it",
+      "text": "Write six approved policies. Define the role, permitted sources, escalation triggers and response tone. Test known questions, unknown questions and a request for account details."
+    },
+    {
+      "heading": "Make the result your own",
+      "text": "Deliverable: a tested draft assistant that answers return-window questions from policy and escalates exceptions. Adapt the sample to your own constraints rather than assuming it is a personalized recommendation."
+    }
+  ],
+  "sources": [
+    {
+      "label": "OpenAI: getting started with ChatGPT",
+      "url": "https://openai.com/academy/getting-started/"
+    }
+  ]
+}

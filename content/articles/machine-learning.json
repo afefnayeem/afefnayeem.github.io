@@ -10,32 +10,30 @@
     "ai literacy",
     "beginner"
   ],
-  "description": "Machine learning fits a model using examples to improve performance on a defined task.",
+  "description": "A machine learning model uses data to adjust internal parameters so it can perform a task on new examples.",
   "example": "A model sees labeled pictures of cats and dogs and predicts labels for new images.",
-  "exercise": "Make a small table of training examples and hold out two for testing.",
+  "exercise": "Why keep test emails separate? To measure performance on unseen examples instead of memorization.",
   "verify": "Good training performance is not proof of generalization.",
   "sections": [
     {
       "heading": "The idea in plain English",
-      "text": "Machine learning fits a model using examples to improve performance on a defined task."
+      "text": "A machine learning model uses data to adjust internal parameters so it can perform a task on new examples. Training performance is not enough: the model must generalize to data it has not seen."
     },
     {
-      "heading": "An everyday example",
-      "text": "A model sees labeled pictures of cats and dogs and predicts labels for new images."
+      "heading": "See it in everyday life",
+      "text": "Train a model on labeled spam and normal emails, then evaluate it using held-out messages. It may learn suspicious phrases but can still misclassify legitimate mail."
     },
     {
-      "heading": "Try it yourself",
-      "text": "Make a small table of training examples and hold out two for testing."
-    },
-    {
-      "heading": "Why it matters",
-      "text": "Good training performance is not proof of generalization."
+      "heading": "Check your understanding",
+      "text": "Why keep test emails separate?"
     }
   ],
   "sources": [
     {
-      "label": "Further reading (background)",
-      "url": "https://learn.microsoft.com/en-us/training/modules/explore-ai-basics/"
+      "label": "Google Machine Learning Crash Course",
+      "url": "https://developers.google.com/machine-learning/crash-course"
     }
-  ]
+  ],
+  "check_answer": "Why keep test emails separate? To measure performance on unseen examples instead of memorization.",
+  "stage": 3
 }

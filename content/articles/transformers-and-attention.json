@@ -10,26 +10,22 @@
     "ai literacy",
     "practical"
   ],
-  "description": "Transformers use attention and other operations to combine information across token positions.",
+  "description": "Transformers use attention and other learned operations to build representations of sequences.",
   "example": "In a sentence about a glass falling, context helps relate the pronoun it to the glass.",
-  "exercise": "Read a sentence with an ambiguous pronoun and identify relevant surrounding words.",
+  "exercise": "Does attention literally mean human awareness? No. It is a numerical mechanism for combining information.",
   "verify": "Attention weights alone are not a complete explanation of model decisions.",
   "sections": [
     {
       "heading": "The idea in plain English",
-      "text": "Transformers use attention and other operations to combine information across token positions."
+      "text": "Transformers use attention and other learned operations to build representations of sequences. Attention lets the model combine information from different positions, subject to its architecture and masks."
     },
     {
-      "heading": "An everyday example",
-      "text": "In a sentence about a glass falling, context helps relate the pronoun it to the glass."
+      "heading": "See it in everyday life",
+      "text": "In 'The suitcase did not fit in the car because it was too large', context helps identify which object 'it' refers to. Attention is one mechanism for relating positions."
     },
     {
-      "heading": "Try it yourself",
-      "text": "Read a sentence with an ambiguous pronoun and identify relevant surrounding words."
-    },
-    {
-      "heading": "Why it matters",
-      "text": "Attention weights alone are not a complete explanation of model decisions."
+      "heading": "Check your understanding",
+      "text": "Does attention literally mean human awareness?"
     }
   ],
   "sources": [
@@ -37,5 +33,7 @@
       "label": "Further reading (background)",
       "url": "https://course.elementsofai.com/"
     }
-  ]
+  ],
+  "check_answer": "Does attention literally mean human awareness? No. It is a numerical mechanism for combining information.",
+  "stage": 3
 }

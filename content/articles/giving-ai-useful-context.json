@@ -1,0 +1,37 @@
+{
+  "slug": "giving-ai-useful-context",
+  "title": "Giving AI useful context",
+  "category": "Learn",
+  "kind": "lesson",
+  "level": "Beginner",
+  "stage": 2,
+  "order": 36,
+  "date": "2026-11-30",
+  "tags": [
+    "ai literacy",
+    "academy"
+  ],
+  "description": "Context gives an assistant the information it needs to make the answer relevant.",
+  "sections": [
+    {
+      "heading": "The idea in plain English",
+      "text": "Context gives an assistant the information it needs to make the answer relevant. Include only details that matter and that you are allowed to share."
+    },
+    {
+      "heading": "See it in everyday life",
+      "text": "Compare 'make a study plan' with 'make a 20-minute weekday plan for beginner French, focusing on speaking'."
+    },
+    {
+      "heading": "Check your understanding",
+      "text": "Which request is easier to tailor?"
+    }
+  ],
+  "check_answer": "The second; it states level, time and goal.",
+  "verify": "Try with fictional examples first and check the result against your objective.",
+  "sources": [
+    {
+      "label": "OpenAI Academy: getting started",
+      "url": "https://openai.com/academy/getting-started/"
+    }
+  ]
+}

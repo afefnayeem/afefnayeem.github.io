@@ -10,26 +10,22 @@
     "ai literacy",
     "advanced"
   ],
-  "description": "Generative models can produce convincing statements that are unsupported or false.",
+  "description": "A generative model can produce a confident-looking answer without sufficient evidence.",
   "example": "A model invents a book citation that looks scholarly.",
-  "exercise": "Check a generated citation by opening the source and comparing the claim.",
+  "exercise": "What is a good response to an unfamiliar citation? Open the original source and check whether it supports the claim.",
   "verify": "Confidence in wording is not evidence of truth.",
   "sections": [
     {
       "heading": "The idea in plain English",
-      "text": "Generative models can produce convincing statements that are unsupported or false."
+      "text": "A generative model can produce a confident-looking answer without sufficient evidence. This is often called a hallucination. It happens because generating plausible output differs from verifying claims."
     },
     {
-      "heading": "An everyday example",
-      "text": "A model invents a book citation that looks scholarly."
+      "heading": "See it in everyday life",
+      "text": "An assistant invents an article title and a convincing citation. Searching the publisher's site reveals that it does not exist."
     },
     {
-      "heading": "Try it yourself",
-      "text": "Check a generated citation by opening the source and comparing the claim."
-    },
-    {
-      "heading": "Why it matters",
-      "text": "Confidence in wording is not evidence of truth."
+      "heading": "Check your understanding",
+      "text": "What is a good response to an unfamiliar citation?"
     }
   ],
   "sources": [
@@ -37,5 +33,7 @@
       "label": "Further reading (background)",
       "url": "https://www.nist.gov/itl/ai-risk-management-framework"
     }
-  ]
+  ],
+  "check_answer": "What is a good response to an unfamiliar citation? Open the original source and check whether it supports the claim.",
+  "stage": 2
 }

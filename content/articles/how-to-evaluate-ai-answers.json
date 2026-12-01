@@ -10,26 +10,22 @@
     "ai literacy",
     "advanced"
   ],
-  "description": "Evaluate outputs against reliable sources, explicit requirements and independently checkable examples.",
+  "description": "Evaluation compares outputs against clear criteria and known evidence.",
   "example": "For a budget table, check sums manually and verify every assumption.",
-  "exercise": "Choose three criteria and score a fictional answer against them.",
+  "exercise": "Why include unanswerable questions? To test whether the system invents unsupported answers.",
   "verify": "Do not use another model’s agreement as your only verification.",
   "sections": [
     {
       "heading": "The idea in plain English",
-      "text": "Evaluate outputs against reliable sources, explicit requirements and independently checkable examples."
+      "text": "Evaluation compares outputs against clear criteria and known evidence. A useful test set includes ordinary cases, edge cases and failure cases, not just impressive demos."
     },
     {
-      "heading": "An everyday example",
-      "text": "For a budget table, check sums manually and verify every assumption."
+      "heading": "See it in everyday life",
+      "text": "For an FAQ assistant, create ten questions with verified answers and two questions with no answer in the handbook. Check correctness and whether it admits missing evidence."
     },
     {
-      "heading": "Try it yourself",
-      "text": "Choose three criteria and score a fictional answer against them."
-    },
-    {
-      "heading": "Why it matters",
-      "text": "Do not use another model’s agreement as your only verification."
+      "heading": "Check your understanding",
+      "text": "Why include unanswerable questions?"
     }
   ],
   "sources": [
@@ -37,5 +33,7 @@
       "label": "Further reading (background)",
       "url": "https://www.nist.gov/itl/ai-risk-management-framework"
     }
-  ]
+  ],
+  "check_answer": "Why include unanswerable questions? To test whether the system invents unsupported answers.",
+  "stage": 2
 }

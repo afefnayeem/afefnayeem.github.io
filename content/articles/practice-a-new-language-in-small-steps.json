@@ -7,7 +7,8 @@
   "date": "2026-11-30",
   "tags": [
     "education",
-    "practical"
+    "practical",
+    "worked example"
   ],
   "description": "A short role-play with simple phrases, translations and gentle corrections.",
   "old": "Memorize a vocabulary list without context.",
@@ -23,16 +24,16 @@
   ],
   "sections": [
     {
-      "heading": "Start with a concrete situation",
-      "text": "Try this example: Beginner French; ordering at a cafe; five minutes; corrections after each answer. Replace the sample details with your own non-sensitive information. The goal is not to let an assistant decide for you, but to turn the information into a useful first draft."
+      "heading": "Start with the situation",
+      "text": "Beginner French; ordering at a cafe; five minutes; corrections after each answer."
     },
     {
-      "heading": "Make the result usable",
-      "text": "Ask for a short role-play with simple phrases, translations and gentle corrections. If the first answer is too broad, specify your available time, format and non-negotiable constraints. Compare the revised output with your original objective."
+      "heading": "Make the approach work",
+      "text": "Choose a specific situation and level. Ask for one question per turn and a translation only if needed. Request corrections after your response, with a natural alternative and pronunciation notes."
     },
     {
-      "heading": "A useful next step",
-      "text": "Repeat the conversation with one new constraint, such as a food allergy."
+      "heading": "Try a variation",
+      "text": "Repeat the café role-play with a different drink and ask the assistant to keep new vocabulary to three words."
     }
   ],
   "sources": [
@@ -40,5 +41,6 @@
       "label": "Google AI learning resources",
       "url": "https://ai.google/learn-ai-skills/"
     }
-  ]
+  ],
+  "example_output": "Assistant: Bonjour, vous désirez ? Learner: Je voudrais un café, s’il vous plaît. Assistant: Très bien. Sur place ou à emporter ? Meaning: For here or to go? Reply: Sur place, merci."
 }

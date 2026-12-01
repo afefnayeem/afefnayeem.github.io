@@ -7,7 +7,8 @@
   "date": "2026-11-30",
   "tags": [
     "innovation",
-    "practical"
+    "practical",
+    "worked example"
   ],
   "description": "A trigger, inputs, transformation, draft output and human approval step.",
   "old": "Automate a complicated process before understanding it.",
@@ -23,16 +24,16 @@
   ],
   "sections": [
     {
-      "heading": "Start with a concrete situation",
-      "text": "Try this example: Every Friday, gather three project status updates and assemble a summary. Replace the sample details with your own non-sensitive information. The goal is not to let an assistant decide for you, but to turn the information into a useful first draft."
+      "heading": "Start with the situation",
+      "text": "Every Friday, gather three project status updates and assemble a summary."
     },
     {
-      "heading": "Make the result usable",
-      "text": "Ask for a trigger, inputs, transformation, draft output and human approval step. If the first answer is too broad, specify your available time, format and non-negotiable constraints. Compare the revised output with your original objective."
+      "heading": "Make the approach work",
+      "text": "Map the manual process and estimate time spent per step. Begin with a draft-only workflow using synthetic data. Decide what counts as complete and what should happen if input is absent or malformed."
     },
     {
-      "heading": "A useful next step",
-      "text": "Test with fictional input and log exceptions before expanding."
+      "heading": "Try a variation",
+      "text": "Test one missing update and one conflicting status. Compare total time including review rather than counting only generation time."
     }
   ],
   "sources": [
@@ -40,5 +41,6 @@
       "label": "Google AI learning resources",
       "url": "https://ai.google/learn-ai-skills/"
     }
-  ]
+  ],
+  "example_output": "Friday trigger → collect three approved status updates → standardize project, progress, blocker → draft a summary → human checks → send only after approval. If an update is missing, label it missing."
 }

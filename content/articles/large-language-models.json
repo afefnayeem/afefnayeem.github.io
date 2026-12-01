@@ -10,26 +10,22 @@
     "ai literacy",
     "beginner"
   ],
-  "description": "An LLM is a neural model trained on language-related data, commonly learning to predict tokens from context.",
+  "description": "Imagine a very advanced writing partner trained to recognize patterns across large collections of text and other data.",
   "example": "A model completes a sentence about a picnic, choosing words according to learned probabilities.",
-  "exercise": "Provide an incomplete sentence and think of three plausible continuations.",
+  "exercise": "If a model supplies a plausible date, is it verified? No. Check a reliable source; plausibility and truth are different.",
   "verify": "A plausible continuation is not a verified fact.",
   "sections": [
     {
       "heading": "The idea in plain English",
-      "text": "An LLM is a neural model trained on language-related data, commonly learning to predict tokens from context."
+      "text": "Imagine a very advanced writing partner trained to recognize patterns across large collections of text and other data. A language model processes your instructions and generates a response in small pieces called tokens. It does not need to have seen the exact sentence before."
     },
     {
-      "heading": "An everyday example",
-      "text": "A model completes a sentence about a picnic, choosing words according to learned probabilities."
+      "heading": "See it in everyday life",
+      "text": "Complete 'Please bring an umbrella because it is likely to ___'. Rain is a plausible continuation; other completions can also fit. Models use learned relationships and surrounding context to produce a distribution over possible next tokens."
     },
     {
-      "heading": "Try it yourself",
-      "text": "Provide an incomplete sentence and think of three plausible continuations."
-    },
-    {
-      "heading": "Why it matters",
-      "text": "A plausible continuation is not a verified fact."
+      "heading": "Check your understanding",
+      "text": "If a model supplies a plausible date, is it verified?"
     }
   ],
   "sources": [
@@ -37,5 +33,7 @@
       "label": "Further reading (background)",
       "url": "https://learn.microsoft.com/en-us/training/modules/explore-ai-basics/"
     }
-  ]
+  ],
+  "check_answer": "If a model supplies a plausible date, is it verified? No. Check a reliable source; plausibility and truth are different.",
+  "stage": 3
 }

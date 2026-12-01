@@ -10,32 +10,30 @@
     "ai literacy",
     "beginner"
   ],
-  "description": "Neural networks transform numerical inputs through layers of learned weights; deep learning uses multiple layers.",
+  "description": "A neural network has layers of numerical operations.",
   "example": "A vision model may learn simple edges in early layers and more complex patterns later.",
-  "exercise": "Sketch input, hidden layers and output for an image classifier.",
+  "exercise": "Are the network's weights hand-written rules? Usually not; optimization adjusts them using training examples.",
   "verify": "The brain analogy is limited; artificial neurons are mathematical operations.",
   "sections": [
     {
       "heading": "The idea in plain English",
-      "text": "Neural networks transform numerical inputs through layers of learned weights; deep learning uses multiple layers."
+      "text": "A neural network has layers of numerical operations. During training, its weights are adjusted to reduce prediction errors. Deep learning uses networks with multiple layers to learn complex representations."
     },
     {
-      "heading": "An everyday example",
-      "text": "A vision model may learn simple edges in early layers and more complex patterns later."
+      "heading": "See it in everyday life",
+      "text": "A visual model may combine simple edges into shapes and more complex features. The exact learned features are not necessarily understandable as human categories."
     },
     {
-      "heading": "Try it yourself",
-      "text": "Sketch input, hidden layers and output for an image classifier."
-    },
-    {
-      "heading": "Why it matters",
-      "text": "The brain analogy is limited; artificial neurons are mathematical operations."
+      "heading": "Check your understanding",
+      "text": "Are the network's weights hand-written rules?"
     }
   ],
   "sources": [
     {
-      "label": "Further reading (background)",
-      "url": "https://learn.microsoft.com/en-us/training/modules/explore-ai-basics/"
+      "label": "Google Machine Learning Crash Course",
+      "url": "https://developers.google.com/machine-learning/crash-course"
     }
-  ]
+  ],
+  "check_answer": "Are the network's weights hand-written rules? Usually not; optimization adjusts them using training examples.",
+  "stage": 3
 }

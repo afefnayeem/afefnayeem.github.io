@@ -10,26 +10,22 @@
     "ai literacy",
     "advanced"
   ],
-  "description": "AI applications may store and retrieve information across interactions; memory is separate from a model’s learned parameters.",
+  "description": "An application may store selected information or retrieve earlier context for later requests.",
   "example": "A preference store may retrieve a user’s chosen writing tone for a later request.",
-  "exercise": "List information useful to remember and information that should never be stored.",
+  "exercise": "Should a remembered preference be treated as permanently correct? No. Let people review, correct or remove stored details.",
   "verify": "Review retention, access, deletion and consent settings before sharing personal data.",
   "sections": [
     {
       "heading": "The idea in plain English",
-      "text": "AI applications may store and retrieve information across interactions; memory is separate from a model’s learned parameters."
+      "text": "An application may store selected information or retrieve earlier context for later requests. Memory is separate from the model's learned parameters and varies by product."
     },
     {
-      "heading": "An everyday example",
-      "text": "A preference store may retrieve a user’s chosen writing tone for a later request."
+      "heading": "See it in everyday life",
+      "text": "A recipe assistant might remember that a household prefers quick meals, if the service supports memory and the user has permitted it."
     },
     {
-      "heading": "Try it yourself",
-      "text": "List information useful to remember and information that should never be stored."
-    },
-    {
-      "heading": "Why it matters",
-      "text": "Review retention, access, deletion and consent settings before sharing personal data."
+      "heading": "Check your understanding",
+      "text": "Should a remembered preference be treated as permanently correct?"
     }
   ],
   "sources": [
@@ -37,5 +33,7 @@
       "label": "Further reading (background)",
       "url": "https://www.nist.gov/itl/ai-risk-management-framework"
     }
-  ]
+  ],
+  "check_answer": "Should a remembered preference be treated as permanently correct? No. Let people review, correct or remove stored details.",
+  "stage": 4
 }

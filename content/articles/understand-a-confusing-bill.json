@@ -7,7 +7,8 @@
   "date": "2026-11-30",
   "tags": [
     "finance",
-    "practical"
+    "practical",
+    "worked example"
   ],
   "description": "A plain-language breakdown separating recurring and one-time charges.",
   "old": "Search unfamiliar fee names individually.",
@@ -23,16 +24,16 @@
   ],
   "sections": [
     {
-      "heading": "Start with a concrete situation",
-      "text": "Try this example: A redacted internet bill with base fee 60, equipment 10, tax 9.10 and a one-time fee 25. Replace the sample details with your own non-sensitive information. The goal is not to let an assistant decide for you, but to turn the information into a useful first draft."
+      "heading": "Start with the situation",
+      "text": "A redacted internet bill with base fee 60, equipment 10, tax 9.10 and a one-time fee 25."
     },
     {
-      "heading": "Make the result usable",
-      "text": "Ask for a plain-language breakdown separating recurring and one-time charges. If the first answer is too broad, specify your available time, format and non-negotiable constraints. Compare the revised output with your original objective."
+      "heading": "Make the approach work",
+      "text": "Redact name, address, account and payment details. Copy line items verbatim and ask for a classification: recurring, one-off, tax, credit, unclear. Reconcile the total yourself and compare with the previous bill."
     },
     {
-      "heading": "A useful next step",
-      "text": "Draft a neutral message asking the provider to explain the one-time charge."
+      "heading": "Try a variation",
+      "text": "Draft a short question to the provider about the $25 fee and what next month's bill should include."
     }
   ],
   "sources": [
@@ -40,5 +41,6 @@
       "label": "Google AI learning resources",
       "url": "https://ai.google/learn-ai-skills/"
     }
-  ]
+  ],
+  "example_output": "Base $60 + equipment $10 = $70 recurring before tax. One-time fee $25; listed tax $9.10; total $104.10. The tax basis is not apparent from these entries; ask the provider to explain it."
 }

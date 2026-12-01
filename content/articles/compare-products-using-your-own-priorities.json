@@ -7,7 +7,8 @@
   "date": "2026-11-30",
   "tags": [
     "shopping",
-    "practical"
+    "practical",
+    "worked example"
   ],
   "description": "A weighted comparison matrix and a list of missing specifications.",
   "old": "Choose by star rating or the largest discount.",
@@ -23,16 +24,16 @@
   ],
   "sections": [
     {
-      "heading": "Start with a concrete situation",
-      "text": "Try this example: Compare two fictional vacuum cleaners; priorities weight, noise, battery and warranty; budget 250. Replace the sample details with your own non-sensitive information. The goal is not to let an assistant decide for you, but to turn the information into a useful first draft."
+      "heading": "Start with the situation",
+      "text": "Compare two fictional vacuum cleaners; priorities weight, noise, battery and warranty; budget 250."
     },
     {
-      "heading": "Make the result usable",
-      "text": "Ask for a weighted comparison matrix and a list of missing specifications. If the first answer is too broad, specify your available time, format and non-negotiable constraints. Compare the revised output with your original objective."
+      "heading": "Make the approach work",
+      "text": "Define must-haves and nice-to-haves before comparing. Ask for a table separating confirmed specs from missing ones. Weight your priorities; do not let the assistant silently choose weights. Confirm prices and model numbers at retailers."
     },
     {
-      "heading": "A useful next step",
-      "text": "Change the weights to see whether the preferred option changes."
+      "heading": "Try a variation",
+      "text": "Ask for a trade-off analysis using actual verified noise values and replacement battery costs."
     }
   ],
   "sources": [
@@ -40,5 +41,6 @@
       "label": "Google AI learning resources",
       "url": "https://ai.google/learn-ai-skills/"
     }
-  ]
+  ],
+  "example_output": "Fictional vacuum A: 2.4 kg, 30 min runtime, $220, warranty 1 year. B: 3.1 kg, 45 min, $245, warranty 2 years. If low weight matters most, A deserves a closer look; B offers longer stated runtime. Noise is unknown for both."
 }

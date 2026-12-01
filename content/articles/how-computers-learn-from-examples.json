@@ -9,32 +9,30 @@
   "tags": [
     "ai literacy"
   ],
-  "description": "A learning algorithm changes model parameters to reduce a measured error or improve a defined objective.",
+  "description": "Learning from examples means adjusting a model based on a training objective.",
   "example": "A forecast model compares predictions with observed values and adjusts its weights.",
-  "exercise": "Make five fictional predictions and calculate their absolute errors.",
+  "exercise": "What does a held-out test reveal? How well the learned relationship works on examples not used to fit it.",
   "verify": "Training objectives are proxies; check real-world results.",
   "sections": [
     {
-      "heading": "The idea",
-      "text": "A learning algorithm changes model parameters to reduce a measured error or improve a defined objective."
+      "heading": "The idea in plain English",
+      "text": "Learning from examples means adjusting a model based on a training objective. The model is evaluated on held-out data to see whether the learned patterns generalize."
     },
     {
-      "heading": "Example",
-      "text": "A forecast model compares predictions with observed values and adjusts its weights."
-    },
-    {
-      "heading": "Practice",
-      "text": "Make five fictional predictions and calculate their absolute errors."
+      "heading": "See it in everyday life",
+      "text": "Label fruit by size and color, fit a simple classifier, then test it on a new fruit. If every training apple was red, it might fail on a green apple."
     },
     {
       "heading": "Check your understanding",
-      "text": "Training objectives are proxies; check real-world results."
+      "text": "What does a held-out test reveal?"
     }
   ],
   "sources": [
     {
-      "label": "AI risk management resources",
-      "url": "https://www.nist.gov/itl/ai-risk-management-framework"
+      "label": "Google Machine Learning Crash Course",
+      "url": "https://developers.google.com/machine-learning/crash-course"
     }
-  ]
+  ],
+  "check_answer": "What does a held-out test reveal? How well the learned relationship works on examples not used to fit it.",
+  "stage": 3
 }

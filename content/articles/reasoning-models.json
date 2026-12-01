@@ -10,26 +10,22 @@
     "ai literacy",
     "beginner"
   ],
-  "description": "Some models are optimized to perform better on multi-step tasks, often using more computation before answering.",
+  "description": "Some AI models are optimized to spend more computation on complex tasks and checking possible solutions.",
   "example": "A model checks constraints in a scheduling puzzle before proposing a schedule.",
-  "exercise": "Give a puzzle with three constraints and manually verify the proposed solution.",
+  "exercise": "How can you test the schedule? Independently check every deadline and dependency rather than trusting a polished explanation.",
   "verify": "More computation does not guarantee correctness.",
   "sections": [
     {
       "heading": "The idea in plain English",
-      "text": "Some models are optimized to perform better on multi-step tasks, often using more computation before answering."
+      "text": "Some AI models are optimized to spend more computation on complex tasks and checking possible solutions. They can be useful for planning or multi-step problems, but longer processing is not a guarantee of correctness."
     },
     {
-      "heading": "An everyday example",
-      "text": "A model checks constraints in a scheduling puzzle before proposing a schedule."
+      "heading": "See it in everyday life",
+      "text": "Compare two delivery schedules with different deadlines and dependencies. Ask for constraints, a candidate schedule and a separate feasibility check."
     },
     {
-      "heading": "Try it yourself",
-      "text": "Give a puzzle with three constraints and manually verify the proposed solution."
-    },
-    {
-      "heading": "Why it matters",
-      "text": "More computation does not guarantee correctness."
+      "heading": "Check your understanding",
+      "text": "How can you test the schedule?"
     }
   ],
   "sources": [
@@ -37,5 +33,7 @@
       "label": "Further reading (background)",
       "url": "https://learn.microsoft.com/en-us/training/modules/explore-ai-basics/"
     }
-  ]
+  ],
+  "check_answer": "How can you test the schedule? Independently check every deadline and dependency rather than trusting a polished explanation.",
+  "stage": 3
 }

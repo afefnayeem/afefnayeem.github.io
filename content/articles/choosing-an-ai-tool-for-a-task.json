@@ -9,26 +9,22 @@
   "tags": [
     "ai literacy"
   ],
-  "description": "Choose according to the input, output, ability to verify results and privacy constraints, rather than popularity.",
+  "description": "Start with the outcome, not the product name.",
   "example": "A document search system is more suitable for finding a known policy than a model asked to guess it.",
-  "exercise": "List the type of output, necessary sources and review criteria before picking a tool.",
+  "exercise": "What is the first step in selecting a tool? Define the task and a measurable success criterion.",
   "verify": "Tool features and prices change; consult official documentation.",
   "sections": [
     {
-      "heading": "The idea",
-      "text": "Choose according to the input, output, ability to verify results and privacy constraints, rather than popularity."
+      "heading": "The idea in plain English",
+      "text": "Start with the outcome, not the product name. Compare capabilities, cost, privacy, ease of use and output quality against a small representative task."
     },
     {
-      "heading": "Example",
-      "text": "A document search system is more suitable for finding a known policy than a model asked to guess it."
-    },
-    {
-      "heading": "Practice",
-      "text": "List the type of output, necessary sources and review criteria before picking a tool."
+      "heading": "See it in everyday life",
+      "text": "For summarizing your own permitted documents, a source-grounded notebook tool might help. For exact arithmetic, a spreadsheet may be simpler."
     },
     {
       "heading": "Check your understanding",
-      "text": "Tool features and prices change; consult official documentation."
+      "text": "What is the first step in selecting a tool?"
     }
   ],
   "sources": [
@@ -36,5 +32,7 @@
       "label": "AI risk management resources",
       "url": "https://www.nist.gov/itl/ai-risk-management-framework"
     }
-  ]
+  ],
+  "check_answer": "What is the first step in selecting a tool? Define the task and a measurable success criterion.",
+  "stage": 2
 }

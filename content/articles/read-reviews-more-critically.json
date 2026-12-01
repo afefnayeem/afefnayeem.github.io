@@ -7,7 +7,8 @@
   "date": "2026-11-30",
   "tags": [
     "shopping",
-    "practical"
+    "practical",
+    "worked example"
   ],
   "description": "A summary of recurring themes, sample limitations and contradictory claims.",
   "old": "Scan the first few five-star reviews.",
@@ -23,16 +24,16 @@
   ],
   "sections": [
     {
-      "heading": "Start with a concrete situation",
-      "text": "Try this example: An anonymized sample of ten reviews for a blender with comments on noise and durability. Replace the sample details with your own non-sensitive information. The goal is not to let an assistant decide for you, but to turn the information into a useful first draft."
+      "heading": "Start with the situation",
+      "text": "An anonymized sample of ten reviews for a blender with comments on noise and durability."
     },
     {
-      "heading": "Make the result usable",
-      "text": "Ask for a summary of recurring themes, sample limitations and contradictory claims. If the first answer is too broad, specify your available time, format and non-negotiable constraints. Compare the revised output with your original objective."
+      "heading": "Make the approach work",
+      "text": "Give anonymized review excerpts, dates and model names. Ask for recurring themes, contradictions and potentially irrelevant complaints. Avoid treating star ratings as direct evidence of reliability."
     },
     {
-      "heading": "A useful next step",
-      "text": "Create a shortlist of questions for the retailer before buying."
+      "heading": "Try a variation",
+      "text": "Compare recent and older reviews separately and look for verified warranty information or independent tests."
     }
   ],
   "sources": [
@@ -40,5 +41,6 @@
       "label": "Google AI learning resources",
       "url": "https://ai.google/learn-ai-skills/"
     }
-  ]
+  ],
+  "example_output": "Illustrative sample: 4 of 10 mention loud operation; 3 praise blending; 2 report early failure; 1 describes packaging damage. The small, selected sample cannot establish product-wide defect rates."
 }

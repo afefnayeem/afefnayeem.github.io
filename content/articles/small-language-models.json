@@ -10,26 +10,22 @@
     "ai literacy",
     "beginner"
   ],
-  "description": "Smaller language models generally have fewer parameters than larger ones and can offer lower resource requirements.",
+  "description": "Smaller language models generally have fewer parameters than larger ones.",
   "example": "A compact model might classify support messages on a device.",
-  "exercise": "Compare a narrow classification task with a complex multi-document analysis.",
+  "exercise": "Does smaller always mean worse? No. Measure quality, speed and resource use on the actual task.",
   "verify": "Size alone does not determine quality; benchmark the actual task.",
   "sections": [
     {
       "heading": "The idea in plain English",
-      "text": "Smaller language models generally have fewer parameters than larger ones and can offer lower resource requirements."
+      "text": "Smaller language models generally have fewer parameters than larger ones. They may require less memory and computation, but their suitability depends on training, architecture and the task."
     },
     {
-      "heading": "An everyday example",
-      "text": "A compact model might classify support messages on a device."
+      "heading": "See it in everyday life",
+      "text": "A compact model that classifies support requests might work well on a local device; a complex reasoning problem may benefit from a more capable model."
     },
     {
-      "heading": "Try it yourself",
-      "text": "Compare a narrow classification task with a complex multi-document analysis."
-    },
-    {
-      "heading": "Why it matters",
-      "text": "Size alone does not determine quality; benchmark the actual task."
+      "heading": "Check your understanding",
+      "text": "Does smaller always mean worse?"
     }
   ],
   "sources": [
@@ -37,5 +33,7 @@
       "label": "Further reading (background)",
       "url": "https://learn.microsoft.com/en-us/training/modules/explore-ai-basics/"
     }
-  ]
+  ],
+  "check_answer": "Does smaller always mean worse? No. Measure quality, speed and resource use on the actual task.",
+  "stage": 3
 }

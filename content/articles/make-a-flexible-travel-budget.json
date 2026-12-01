@@ -1,0 +1,46 @@
+{
+  "slug": "make-a-flexible-travel-budget",
+  "title": "Make a flexible travel budget",
+  "category": "Travel",
+  "kind": "guide",
+  "level": "Beginner",
+  "date": "2026-11-30",
+  "tags": [
+    "travel",
+    "practical",
+    "worked example"
+  ],
+  "description": "Four travelers, five nights, $2,500 available excluding flights.",
+  "old": "Start from scratch, collecting and organizing the information yourself.",
+  "scenario": "Four travelers, five nights, $2,500 available excluding flights.",
+  "result": "A structured, reviewable first draft you can adapt.",
+  "example_output": "Lodging $1,100; food $600; activities $350; transport $200; buffer $250. Total $2,500. A $100 lodging increase can come from the buffer if acceptable.",
+  "verify": "Verify taxes, currency, cancellation terms and accessibility.",
+  "next": "Test a changed constraint and compare the revised result with your objective.",
+  "prompt": "Help me with make a flexible travel budget. Situation: Four travelers, five nights, $2,500 available excluding flights. Follow this approach: Divide fixed bookings from flexible daily spending. Ask for a buffer and a plan for reducing costs if one category rises. Give a structured result with concrete examples, identify assumptions, and list facts I need to verify.",
+  "tools": [
+    "ChatGPT",
+    "Claude",
+    "Gemini"
+  ],
+  "sections": [
+    {
+      "heading": "Start with a real objective",
+      "text": "Four travelers, five nights, $2,500 available excluding flights. Decide what a successful outcome looks like before asking for assistance."
+    },
+    {
+      "heading": "How to do it",
+      "text": "Divide fixed bookings from flexible daily spending. Ask for a buffer and a plan for reducing costs if one category rises."
+    },
+    {
+      "heading": "Make the result your own",
+      "text": "Lodging $1,100; food $600; activities $350; transport $200; buffer $250. Total $2,500. A $100 lodging increase can come from the buffer if acceptable. Adapt the sample to your own constraints rather than assuming it is a personalized recommendation."
+    }
+  ],
+  "sources": [
+    {
+      "label": "OpenAI: getting started with ChatGPT",
+      "url": "https://openai.com/academy/getting-started/"
+    }
+  ]
+}

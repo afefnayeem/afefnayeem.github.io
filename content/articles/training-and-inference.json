@@ -10,26 +10,22 @@
     "ai literacy",
     "practical"
   ],
-  "description": "Training adjusts model parameters using data and an objective; inference uses learned parameters to produce outputs.",
+  "description": "Training adjusts model parameters using examples and an optimization objective.",
   "example": "Learning from examples happens during training; answering your question happens during inference.",
-  "exercise": "Label three activities as training or inference and explain why.",
+  "exercise": "Does asking one question automatically retrain the base model? No. Service data policies and later training are separate matters.",
   "verify": "A normal conversation does not necessarily update a model’s weights.",
   "sections": [
     {
       "heading": "The idea in plain English",
-      "text": "Training adjusts model parameters using data and an objective; inference uses learned parameters to produce outputs."
+      "text": "Training adjusts model parameters using examples and an optimization objective. Inference uses the trained parameters to produce predictions or outputs. Everyday chat usually performs inference, not new training of the base model."
     },
     {
-      "heading": "An everyday example",
-      "text": "Learning from examples happens during training; answering your question happens during inference."
+      "heading": "See it in everyday life",
+      "text": "A student practices problems before an exam; taking the exam is closer to inference. The analogy is limited because model learning is mathematical optimization."
     },
     {
-      "heading": "Try it yourself",
-      "text": "Label three activities as training or inference and explain why."
-    },
-    {
-      "heading": "Why it matters",
-      "text": "A normal conversation does not necessarily update a model’s weights."
+      "heading": "Check your understanding",
+      "text": "Does asking one question automatically retrain the base model?"
     }
   ],
   "sources": [
@@ -37,5 +33,7 @@
       "label": "Further reading (background)",
       "url": "https://course.elementsofai.com/"
     }
-  ]
+  ],
+  "check_answer": "Does asking one question automatically retrain the base model? No. Service data policies and later training are separate matters.",
+  "stage": 3
 }

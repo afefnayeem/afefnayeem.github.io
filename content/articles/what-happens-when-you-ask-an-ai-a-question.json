@@ -10,26 +10,22 @@
     "ai literacy",
     "advanced"
   ],
-  "description": "An application builds context, tokenizes text, runs model inference, may call tools and converts output tokens back into text.",
+  "description": "The application assembles instructions and context, converts inputs into representations the model can process, runs inference, optionally executes permitted tools, and displays a response.",
   "example": "A recipe request becomes numerical inputs and a sequence of predicted output tokens.",
-  "exercise": "Use the interactive pipeline and identify where sources or tools might enter.",
+  "exercise": "Does every question automatically search the internet? No. Search depends on the application's capabilities and actual tool use.",
   "verify": "Implementations vary; the diagram is a conceptual model, not a disclosure of a specific service.",
   "sections": [
     {
       "heading": "The idea in plain English",
-      "text": "An application builds context, tokenizes text, runs model inference, may call tools and converts output tokens back into text."
+      "text": "The application assembles instructions and context, converts inputs into representations the model can process, runs inference, optionally executes permitted tools, and displays a response. Exact architecture varies."
     },
     {
-      "heading": "An everyday example",
-      "text": "A recipe request becomes numerical inputs and a sequence of predicted output tokens."
+      "heading": "See it in everyday life",
+      "text": "Ask for a recipe: the app passes your ingredients and requirements to a model, which generates a draft. A tool-enabled system might also retrieve approved information."
     },
     {
-      "heading": "Try it yourself",
-      "text": "Use the interactive pipeline and identify where sources or tools might enter."
-    },
-    {
-      "heading": "Why it matters",
-      "text": "Implementations vary; the diagram is a conceptual model, not a disclosure of a specific service."
+      "heading": "Check your understanding",
+      "text": "Does every question automatically search the internet?"
     }
   ],
   "sources": [
@@ -37,5 +33,7 @@
       "label": "Further reading (background)",
       "url": "https://www.nist.gov/itl/ai-risk-management-framework"
     }
-  ]
+  ],
+  "check_answer": "Does every question automatically search the internet? No. Search depends on the application's capabilities and actual tool use.",
+  "stage": 3
 }

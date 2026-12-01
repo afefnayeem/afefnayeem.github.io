@@ -7,7 +7,8 @@
   "date": "2026-11-30",
   "tags": [
     "finance",
-    "practical"
+    "practical",
+    "worked example"
   ],
   "description": "A comparison of rate periods, fees, liquidity and questions to ask.",
   "old": "Choose the account with the largest advertised number.",
@@ -23,16 +24,16 @@
   ],
   "sections": [
     {
-      "heading": "Start with a concrete situation",
-      "text": "Try this example: Two fictional offers: 3% annual rate with no fee versus 4% promotional rate for three months; balance 5000. Replace the sample details with your own non-sensitive information. The goal is not to let an assistant decide for you, but to turn the information into a useful first draft."
+      "heading": "Start with the situation",
+      "text": "Two fictional offers: 3% annual rate with no fee versus 4% promotional rate for three months; balance 5000."
     },
     {
-      "heading": "Make the result usable",
-      "text": "Ask for a comparison of rate periods, fees, liquidity and questions to ask. If the first answer is too broad, specify your available time, format and non-negotiable constraints. Compare the revised output with your original objective."
+      "heading": "Make the approach work",
+      "text": "Collect official rate terms, fees, minimum balance, withdrawal rules and eligibility. Compare identical periods and balances. Do not treat a promotional rate as a permanent annual return."
     },
     {
-      "heading": "A useful next step",
-      "text": "Ask for a scenario table using your own verified rates and time horizon."
+      "heading": "Try a variation",
+      "text": "Calculate the next nine months using the actual post-promotion rate once verified. This is financial education, not personalized advice."
     }
   ],
   "sources": [
@@ -40,5 +41,6 @@
       "label": "Google AI learning resources",
       "url": "https://ai.google/learn-ai-skills/"
     }
-  ]
+  ],
+  "example_output": "On $5,000, simple illustrative interest at 3% for three months is $37.50; 4% for three months is $50. Difference: $12.50 before tax and compounding. The promotional rate after month three is unknown."
 }

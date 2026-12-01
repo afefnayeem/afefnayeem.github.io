@@ -10,26 +10,22 @@
     "ai literacy",
     "beginner"
   ],
-  "description": "Multimodal models process or generate more than one type of information, such as text, images and audio.",
+  "description": "Multimodal AI handles more than one kind of information, such as text and pictures.",
   "example": "An assistant may describe a photograph and answer a question about its visible contents.",
-  "exercise": "Describe a photo and compare which details text alone omits.",
+  "exercise": "Should you rely on a photo description to decide whether a wild plant is safe to eat? No; use expert identification.",
   "verify": "Models can misread images and should not identify people or infer sensitive traits from appearance.",
   "sections": [
     {
       "heading": "The idea in plain English",
-      "text": "Multimodal models process or generate more than one type of information, such as text, images and audio."
+      "text": "Multimodal AI handles more than one kind of information, such as text and pictures. A system can accept a photo and question together, or produce different output formats, depending on capabilities."
     },
     {
-      "heading": "An everyday example",
-      "text": "An assistant may describe a photograph and answer a question about its visible contents."
+      "heading": "See it in everyday life",
+      "text": "Show a picture of a plant and ask the model to describe visible features. It can describe leaves but may misidentify the species."
     },
     {
-      "heading": "Try it yourself",
-      "text": "Describe a photo and compare which details text alone omits."
-    },
-    {
-      "heading": "Why it matters",
-      "text": "Models can misread images and should not identify people or infer sensitive traits from appearance."
+      "heading": "Check your understanding",
+      "text": "Should you rely on a photo description to decide whether a wild plant is safe to eat?"
     }
   ],
   "sources": [
@@ -37,5 +33,7 @@
       "label": "Further reading (background)",
       "url": "https://learn.microsoft.com/en-us/training/modules/explore-ai-basics/"
     }
-  ]
+  ],
+  "check_answer": "Should you rely on a photo description to decide whether a wild plant is safe to eat? No; use expert identification.",
+  "stage": 4
 }

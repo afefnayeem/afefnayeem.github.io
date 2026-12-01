@@ -10,26 +10,22 @@
     "ai literacy",
     "practical"
   ],
-  "description": "Prompt engineering means designing instructions and context to improve outputs for a task.",
+  "description": "A prompt is the instruction and context you provide to an AI system.",
   "example": "Instead of saying write something, specify audience, purpose, constraints and format.",
-  "exercise": "Use the prompt builder to add an audience and an example output.",
+  "exercise": "Which detail reduces ambiguity most? State the intended audience and output, not merely 'make it better'.",
   "verify": "Better instructions improve odds but do not guarantee correctness.",
   "sections": [
     {
       "heading": "The idea in plain English",
-      "text": "Prompt engineering means designing instructions and context to improve outputs for a task."
+      "text": "A prompt is the instruction and context you provide to an AI system. Clear requests often make output more useful: name the goal, audience, constraints and expected format."
     },
     {
-      "heading": "An everyday example",
-      "text": "Instead of saying write something, specify audience, purpose, constraints and format."
+      "heading": "See it in everyday life",
+      "text": "Instead of 'write something about exercise', try 'draft a friendly 150-word invitation to a community walking group; include time and location placeholders'."
     },
     {
-      "heading": "Try it yourself",
-      "text": "Use the prompt builder to add an audience and an example output."
-    },
-    {
-      "heading": "Why it matters",
-      "text": "Better instructions improve odds but do not guarantee correctness."
+      "heading": "Check your understanding",
+      "text": "Which detail reduces ambiguity most?"
     }
   ],
   "sources": [
@@ -37,5 +33,7 @@
       "label": "Further reading (background)",
       "url": "https://www.nist.gov/itl/ai-risk-management-framework"
     }
-  ]
+  ],
+  "check_answer": "Which detail reduces ambiguity most? State the intended audience and output, not merely 'make it better'.",
+  "stage": 2
 }

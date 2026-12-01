@@ -10,26 +10,22 @@
     "ai literacy",
     "beginner"
   ],
-  "description": "Traditional programs commonly implement explicit rules; learned models infer patterns from examples. Many products combine both.",
+  "description": "Traditional software often applies explicit instructions.",
   "example": "A tax calculator applies rules while a document classifier estimates a label from patterns.",
-  "exercise": "Design a rule to classify emails, then consider ambiguous examples.",
+  "exercise": "Which is better for adding a known sales tax? A deterministic calculation. Pattern recognition helps when rules alone cannot capture variability.",
   "verify": "Learned predictions still require validation and ordinary software controls.",
   "sections": [
     {
       "heading": "The idea in plain English",
-      "text": "Traditional programs commonly implement explicit rules; learned models infer patterns from examples. Many products combine both."
+      "text": "Traditional software often applies explicit instructions. Machine learning learns a decision function from examples. Both can be combined in a single application."
     },
     {
-      "heading": "An everyday example",
-      "text": "A tax calculator applies rules while a document classifier estimates a label from patterns."
+      "heading": "See it in everyday life",
+      "text": "A checkout rule adds tax with a formula; a fraud detection model estimates whether an unusual transaction looks suspicious. The formula should not be replaced with a guess."
     },
     {
-      "heading": "Try it yourself",
-      "text": "Design a rule to classify emails, then consider ambiguous examples."
-    },
-    {
-      "heading": "Why it matters",
-      "text": "Learned predictions still require validation and ordinary software controls."
+      "heading": "Check your understanding",
+      "text": "Which is better for adding a known sales tax?"
     }
   ],
   "sources": [
@@ -37,5 +33,7 @@
       "label": "Further reading (background)",
       "url": "https://learn.microsoft.com/en-us/training/modules/explore-ai-basics/"
     }
-  ]
+  ],
+  "check_answer": "Which is better for adding a known sales tax? A deterministic calculation. Pattern recognition helps when rules alone cannot capture variability.",
+  "stage": 1
 }

@@ -1,0 +1,46 @@
+{
+  "slug": "build-a-personal-learning-assistant",
+  "title": "Build a personal learning assistant",
+  "category": "Education",
+  "kind": "guide",
+  "level": "Intermediate",
+  "date": "2026-11-30",
+  "tags": [
+    "education",
+    "project",
+    "worked example"
+  ],
+  "description": "A learner wants a tutor for basic geography using a fictional study sheet.",
+  "old": "Start from scratch, collecting and organizing the information yourself.",
+  "scenario": "A learner wants a tutor for basic geography using a fictional study sheet.",
+  "result": "A structured, reviewable first draft you can adapt.",
+  "example_output": "Deliverable: reusable tutor instructions and a five-question practice session. Test a question not in the sheet; the tutor should say it is outside the material.",
+  "verify": "Check all answers against the source sheet; do not use real student data.",
+  "next": "Test a changed constraint and compare the revised result with your objective.",
+  "prompt": "Help me with build a personal learning assistant. Situation: A learner wants a tutor for basic geography using a fictional study sheet. Follow this approach: Create a study sheet with five facts. Start a chat with the instruction: ask one question at a time, give hints before answers, and use only the sheet. Paste it, answer three questions, then request an error review. Give a structured result with concrete examples, identify assumptions, and list facts I need to verify.",
+  "tools": [
+    "ChatGPT",
+    "Claude",
+    "Gemini"
+  ],
+  "sections": [
+    {
+      "heading": "Start with a real objective",
+      "text": "A learner wants a tutor for basic geography using a fictional study sheet. Decide what a successful outcome looks like before asking for assistance."
+    },
+    {
+      "heading": "How to do it",
+      "text": "Create a study sheet with five facts. Start a chat with the instruction: ask one question at a time, give hints before answers, and use only the sheet. Paste it, answer three questions, then request an error review."
+    },
+    {
+      "heading": "Make the result your own",
+      "text": "Deliverable: reusable tutor instructions and a five-question practice session. Test a question not in the sheet; the tutor should say it is outside the material. Adapt the sample to your own constraints rather than assuming it is a personalized recommendation."
+    }
+  ],
+  "sources": [
+    {
+      "label": "OpenAI: getting started with ChatGPT",
+      "url": "https://openai.com/academy/getting-started/"
+    }
+  ]
+}

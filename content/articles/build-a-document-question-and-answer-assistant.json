@@ -1,0 +1,46 @@
+{
+  "slug": "build-a-document-question-and-answer-assistant",
+  "title": "Build a document question and answer assistant",
+  "category": "Innovation",
+  "kind": "guide",
+  "level": "Intermediate",
+  "date": "2026-11-30",
+  "tags": [
+    "innovation",
+    "project",
+    "worked example"
+  ],
+  "description": "You have a fictional club handbook with ten rules.",
+  "old": "Start from scratch, collecting and organizing the information yourself.",
+  "scenario": "You have a fictional club handbook with ten rules.",
+  "result": "A structured, reviewable first draft you can adapt.",
+  "example_output": "Deliverable: eight test responses and an evaluation table. Example: rule 3 states registration closes Friday; response cites rule 3.",
+  "verify": "Check each citation against text; ensure absent facts are not invented.",
+  "next": "Test a changed constraint and compare the revised result with your objective.",
+  "prompt": "Help me with build a document question and answer assistant. Situation: You have a fictional club handbook with ten rules. Follow this approach: Paste numbered rules into a chat; instruct it to cite rule numbers and say unknown when absent. Create six known questions and two unanswerable ones. Give a structured result with concrete examples, identify assumptions, and list facts I need to verify.",
+  "tools": [
+    "ChatGPT",
+    "Claude",
+    "Gemini"
+  ],
+  "sections": [
+    {
+      "heading": "Start with a real objective",
+      "text": "You have a fictional club handbook with ten rules. Decide what a successful outcome looks like before asking for assistance."
+    },
+    {
+      "heading": "How to do it",
+      "text": "Paste numbered rules into a chat; instruct it to cite rule numbers and say unknown when absent. Create six known questions and two unanswerable ones."
+    },
+    {
+      "heading": "Make the result your own",
+      "text": "Deliverable: eight test responses and an evaluation table. Example: rule 3 states registration closes Friday; response cites rule 3. Adapt the sample to your own constraints rather than assuming it is a personalized recommendation."
+    }
+  ],
+  "sources": [
+    {
+      "label": "OpenAI: getting started with ChatGPT",
+      "url": "https://openai.com/academy/getting-started/"
+    }
+  ]
+}

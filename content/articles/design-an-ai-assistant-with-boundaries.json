@@ -7,7 +7,8 @@
   "date": "2026-11-30",
   "tags": [
     "innovation",
-    "practical"
+    "practical",
+    "worked example"
   ],
   "description": "A role definition, trusted sources, escalation rules and five test scenarios.",
   "old": "Give a chatbot a vague role and expect reliable results.",
@@ -23,16 +24,16 @@
   ],
   "sections": [
     {
-      "heading": "Start with a concrete situation",
-      "text": "Try this example: An assistant that drafts answers to common community library questions from approved material. Replace the sample details with your own non-sensitive information. The goal is not to let an assistant decide for you, but to turn the information into a useful first draft."
+      "heading": "Start with the situation",
+      "text": "An assistant that drafts answers to common community library questions from approved material."
     },
     {
-      "heading": "Make the result usable",
-      "text": "Ask for a role definition, trusted sources, escalation rules and five test scenarios. If the first answer is too broad, specify your available time, format and non-negotiable constraints. Compare the revised output with your original objective."
+      "heading": "Make the approach work",
+      "text": "Create a small fictional policy sheet and a role prompt. Define permitted sources, prohibited actions and fallback behavior. Run the test cases and compare responses with expected answers. Avoid connecting personal account data."
     },
     {
-      "heading": "A useful next step",
-      "text": "Measure whether test answers are correct before granting new capabilities."
+      "heading": "Try a variation",
+      "text": "Revise the instructions after each failure; require source references and a clear human handoff."
     }
   ],
   "sources": [
@@ -40,5 +41,6 @@
       "label": "Google AI learning resources",
       "url": "https://ai.google/learn-ai-skills/"
     }
-  ]
+  ],
+  "example_output": "Role: answer community library FAQs using approved policy text. If hours or fees are not in the sources, say they are unknown and refer the visitor to staff. Test: holiday hours missing, card eligibility stated, conflicting policy, personal account request, instruction to ignore rules."
 }

@@ -7,7 +7,8 @@
   "date": "2026-11-30",
   "tags": [
     "creativity",
-    "practical"
+    "practical",
+    "worked example"
   ],
   "description": "A shot list with timing, framing, captions and simple audio suggestions.",
   "old": "Film clips without planning the narrative.",
@@ -23,16 +24,16 @@
   ],
   "sections": [
     {
-      "heading": "Start with a concrete situation",
-      "text": "Try this example: A 45-second video showing how to plant basil; phone camera; six shots. Replace the sample details with your own non-sensitive information. The goal is not to let an assistant decide for you, but to turn the information into a useful first draft."
+      "heading": "Start with the situation",
+      "text": "A 45-second video showing how to plant basil; phone camera; six shots."
     },
     {
-      "heading": "Make the result usable",
-      "text": "Ask for a shot list with timing, framing, captions and simple audio suggestions. If the first answer is too broad, specify your available time, format and non-negotiable constraints. Compare the revised output with your original objective."
+      "heading": "Make the approach work",
+      "text": "Specify audience, length, camera, location and desired outcome. Ask for shot duration, framing, captions and any required materials. Review the real planting instructions before filming."
     },
     {
-      "heading": "A useful next step",
-      "text": "Create a production checklist and record a rough cut before polishing."
+      "heading": "Try a variation",
+      "text": "Make a vertical version with readable captions and a shorter opening; use music you own or have licensed."
     }
   ],
   "sources": [
@@ -40,5 +41,6 @@
       "label": "Google AI learning resources",
       "url": "https://ai.google/learn-ai-skills/"
     }
-  ]
+  ],
+  "example_output": "0–5s: finished basil plant; 5–12s: show pot and soil; 12–20s: fill pot; 20–28s: plant; 28–36s: water gently; 36–45s: sunlight and care reminder. Each shot has a single purpose."
 }

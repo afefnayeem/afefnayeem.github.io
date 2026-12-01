@@ -7,7 +7,8 @@
   "date": "2026-11-30",
   "tags": [
     "home",
-    "practical"
+    "practical",
+    "worked example"
   ],
   "description": "A flexible fried-rice plan with ingredient substitutions and a prep order.",
   "old": "Open the fridge and search for recipes one ingredient at a time.",
@@ -23,16 +24,16 @@
   ],
   "sections": [
     {
-      "heading": "Start with a concrete situation",
-      "text": "Try this example: Rice, carrots, eggs, frozen peas; four servings; 25 minutes; no peanuts. Replace the sample details with your own non-sensitive information. The goal is not to let an assistant decide for you, but to turn the information into a useful first draft."
+      "heading": "Start with the situation",
+      "text": "Rice, carrots, eggs, frozen peas; four servings; 25 minutes; no peanuts."
     },
     {
-      "heading": "Make the result usable",
-      "text": "Ask for a flexible fried-rice plan with ingredient substitutions and a prep order. If the first answer is too broad, specify your available time, format and non-negotiable constraints. Compare the revised output with your original objective."
+      "heading": "Make the approach work",
+      "text": "Tell the assistant whether the rice is freshly cooked or leftover, which cookware is available, and any allergy restrictions. A useful draft includes a timing sequence and substitutions. Use safe handling for cooked rice and reheat leftovers thoroughly."
     },
     {
-      "heading": "A useful next step",
-      "text": "Ask for a second meal using the leftovers, without assuming they are safe indefinitely."
+      "heading": "Try a variation",
+      "text": "Ask for an alternative using freshly cooked rice or another grain; verify allergy labels and food safety guidance."
     }
   ],
   "sources": [
@@ -40,5 +41,6 @@
       "label": "Google AI learning resources",
       "url": "https://ai.google/learn-ai-skills/"
     }
-  ]
+  ],
+  "example_output": "Example: vegetable egg fried rice. Prepare 3 cups cooked rice, 4 eggs, 2 carrots and 1 cup peas. Scramble eggs until cooked, cook diced vegetables, stir in rice and combine. Use a verified peanut-free oil and seasonings."
 }

@@ -1,0 +1,46 @@
+{
+  "slug": "write-a-clear-small-business-faq",
+  "title": "Write a clear small business FAQ",
+  "category": "Business",
+  "kind": "guide",
+  "level": "Beginner",
+  "date": "2026-11-30",
+  "tags": [
+    "business",
+    "practical",
+    "worked example"
+  ],
+  "description": "A fictional bakery receives questions about pickup, ingredients and custom orders.",
+  "old": "Start from scratch, collecting and organizing the information yourself.",
+  "scenario": "A fictional bakery receives questions about pickup, ingredients and custom orders.",
+  "result": "A structured, reviewable first draft you can adapt.",
+  "example_output": "Q: Can I order a custom cake? A: Contact the bakery with date and servings; availability confirmed by staff. Allergen questions go to trained staff.",
+  "verify": "Verify every policy and avoid making unsupported allergen guarantees.",
+  "next": "Test a changed constraint and compare the revised result with your objective.",
+  "prompt": "Help me with write a clear small business faq. Situation: A fictional bakery receives questions about pickup, ingredients and custom orders. Follow this approach: Collect approved business policies and group questions by customer intent. Ask for concise answers and a clear handoff when policy is missing. Give a structured result with concrete examples, identify assumptions, and list facts I need to verify.",
+  "tools": [
+    "ChatGPT",
+    "Claude",
+    "Gemini"
+  ],
+  "sections": [
+    {
+      "heading": "Start with a real objective",
+      "text": "A fictional bakery receives questions about pickup, ingredients and custom orders. Decide what a successful outcome looks like before asking for assistance."
+    },
+    {
+      "heading": "How to do it",
+      "text": "Collect approved business policies and group questions by customer intent. Ask for concise answers and a clear handoff when policy is missing."
+    },
+    {
+      "heading": "Make the result your own",
+      "text": "Q: Can I order a custom cake? A: Contact the bakery with date and servings; availability confirmed by staff. Allergen questions go to trained staff. Adapt the sample to your own constraints rather than assuming it is a personalized recommendation."
+    }
+  ],
+  "sources": [
+    {
+      "label": "OpenAI: getting started with ChatGPT",
+      "url": "https://openai.com/academy/getting-started/"
+    }
+  ]
+}

@@ -7,7 +7,8 @@
   "date": "2026-11-30",
   "tags": [
     "travel",
-    "practical"
+    "practical",
+    "worked example"
   ],
   "description": "A neighborhood-based itinerary with breaks, transit suggestions and a rainy-day alternative.",
   "old": "Open dozens of attraction tabs without a clear route.",
@@ -23,16 +24,16 @@
   ],
   "sections": [
     {
-      "heading": "Start with a concrete situation",
-      "text": "Try this example: Three days in Montreal; two adults and two children; moderate walking; indoor backup; budget 600 excluding lodging. Replace the sample details with your own non-sensitive information. The goal is not to let an assistant decide for you, but to turn the information into a useful first draft."
+      "heading": "Start with the situation",
+      "text": "Three days in Montreal; two adults and two children; moderate walking; indoor backup; budget 600 excluding lodging."
     },
     {
-      "heading": "Make the result usable",
-      "text": "Ask for a neighborhood-based itinerary with breaks, transit suggestions and a rainy-day alternative. If the first answer is too broad, specify your available time, format and non-negotiable constraints. Compare the revised output with your original objective."
+      "heading": "Make the approach work",
+      "text": "Specify dates, ages, mobility needs, hotel area and what is excluded from the budget. Ask for nearby activities clustered geographically, with downtime. Verify current opening hours, reservations, fares and accessibility on official sites."
     },
     {
-      "heading": "A useful next step",
-      "text": "Ask for a packing list and a version with fewer stops per day."
+      "heading": "Try a variation",
+      "text": "Ask for a rainy-day version that preserves the same budget and limits walking. Do not rely on generated live availability."
     }
   ],
   "sources": [
@@ -40,5 +41,6 @@
       "label": "Google AI learning resources",
       "url": "https://ai.google/learn-ai-skills/"
     }
-  ]
+  ],
+  "example_output": "Day 1: explore Old Montréal at an easy pace, snack and rest. Day 2: choose a museum or indoor attraction plus a nearby park if weather permits. Day 3: a relaxed neighborhood walk and departure. Example $600 allocation: meals $240, activities $180, transit $80, buffer $100."
 }

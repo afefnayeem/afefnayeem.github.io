@@ -7,7 +7,8 @@
   "date": "2026-11-30",
   "tags": [
     "travel",
-    "practical"
+    "practical",
+    "worked example"
   ],
   "description": "A categorized list with layers, laundry plan and essential documents reminder.",
   "old": "Reuse the same generic list for every trip.",
@@ -23,16 +24,16 @@
   ],
   "sections": [
     {
-      "heading": "Start with a concrete situation",
-      "text": "Try this example: Seven days, cool rainy weather, carry-on only, laundry available on day four. Replace the sample details with your own non-sensitive information. The goal is not to let an assistant decide for you, but to turn the information into a useful first draft."
+      "heading": "Start with the situation",
+      "text": "Seven days, cool rainy weather, carry-on only, laundry available on day four."
     },
     {
-      "heading": "Make the result usable",
-      "text": "Ask for a categorized list with layers, laundry plan and essential documents reminder. If the first answer is too broad, specify your available time, format and non-negotiable constraints. Compare the revised output with your original objective."
+      "heading": "Make the approach work",
+      "text": "Begin with length, climate, activities, baggage allowance and laundry access. Ask for outfit combinations rather than one outfit per day. Separate must-have items from optional comforts."
     },
     {
-      "heading": "A useful next step",
-      "text": "Ask for separate lists for each traveler and a departure-day checklist."
+      "heading": "Try a variation",
+      "text": "If laundry is unavailable, revise underwear and clothing counts. Verify airline baggage and destination entry rules separately."
     }
   ],
   "sources": [
@@ -40,5 +41,6 @@
       "label": "Google AI learning resources",
       "url": "https://ai.google/learn-ai-skills/"
     }
-  ]
+  ],
+  "example_output": "Carry-on example: 4 tops, 2 trousers, 1 warm layer, 1 rain jacket, underwear for 4 days, comfortable shoes, toiletries within airline rules, chargers, travel documents and necessary medication. Laundry on day four."
 }

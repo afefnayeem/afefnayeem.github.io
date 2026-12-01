@@ -1,0 +1,46 @@
+{
+  "slug": "build-a-family-meal-planning-assistant",
+  "title": "Build a family meal-planning assistant",
+  "category": "Home",
+  "kind": "guide",
+  "level": "Intermediate",
+  "date": "2026-11-30",
+  "tags": [
+    "home",
+    "project",
+    "worked example"
+  ],
+  "description": "A household wants a reusable weekly meal-planning conversation.",
+  "old": "Start from scratch, collecting and organizing the information yourself.",
+  "scenario": "A household wants a reusable weekly meal-planning conversation.",
+  "result": "A structured, reviewable first draft you can adapt.",
+  "example_output": "Deliverable: a reusable template with fields for days, servings, ingredients, budget and allergies. Test a missing ingredient and a vegetarian day.",
+  "verify": "Check allergy labels, temperatures, prices and portions.",
+  "next": "Test a changed constraint and compare the revised result with your objective.",
+  "prompt": "Help me with build a family meal-planning assistant. Situation: A household wants a reusable weekly meal-planning conversation. Follow this approach: Write a profile with fictional servings, time limits and dietary constraints. Save a prompt template in a local note; each week paste updated pantry ingredients and ask for a menu and list. Give a structured result with concrete examples, identify assumptions, and list facts I need to verify.",
+  "tools": [
+    "ChatGPT",
+    "Claude",
+    "Gemini"
+  ],
+  "sections": [
+    {
+      "heading": "Start with a real objective",
+      "text": "A household wants a reusable weekly meal-planning conversation. Decide what a successful outcome looks like before asking for assistance."
+    },
+    {
+      "heading": "How to do it",
+      "text": "Write a profile with fictional servings, time limits and dietary constraints. Save a prompt template in a local note; each week paste updated pantry ingredients and ask for a menu and list."
+    },
+    {
+      "heading": "Make the result your own",
+      "text": "Deliverable: a reusable template with fields for days, servings, ingredients, budget and allergies. Test a missing ingredient and a vegetarian day. Adapt the sample to your own constraints rather than assuming it is a personalized recommendation."
+    }
+  ],
+  "sources": [
+    {
+      "label": "OpenAI: getting started with ChatGPT",
+      "url": "https://openai.com/academy/getting-started/"
+    }
+  ]
+}

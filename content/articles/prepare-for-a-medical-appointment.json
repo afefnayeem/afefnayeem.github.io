@@ -7,7 +7,8 @@
   "date": "2026-11-30",
   "tags": [
     "wellness",
-    "practical"
+    "practical",
+    "worked example"
   ],
   "description": "A concise symptom timeline and neutral questions for the clinician.",
   "old": "Remember questions while sitting in the waiting room.",
@@ -23,16 +24,16 @@
   ],
   "sections": [
     {
-      "heading": "Start with a concrete situation",
-      "text": "Try this example: Fictional example: recurring headaches, timing, duration, triggers and questions about medication. Replace the sample details with your own non-sensitive information. The goal is not to let an assistant decide for you, but to turn the information into a useful first draft."
+      "heading": "Start with the situation",
+      "text": "Fictional example: recurring headaches, timing, duration, triggers and questions about medication."
     },
     {
-      "heading": "Make the result usable",
-      "text": "Ask for a concise symptom timeline and neutral questions for the clinician. If the first answer is too broad, specify your available time, format and non-negotiable constraints. Compare the revised output with your original objective."
+      "heading": "Make the approach work",
+      "text": "Record dates, duration, severity and relevant changes without asking AI to diagnose. Include medications only if comfortable using an approved service. Bring the original notes and questions to a clinician."
     },
     {
-      "heading": "A useful next step",
-      "text": "Print the timeline and update it with the clinician’s actual advice."
+      "heading": "Try a variation",
+      "text": "Create a blank symptom diary for the appointment. Seek urgent medical help for severe or sudden concerning symptoms rather than waiting for AI."
     }
   ],
   "sources": [
@@ -40,5 +41,6 @@
       "label": "Google AI learning resources",
       "url": "https://ai.google/learn-ai-skills/"
     }
-  ]
+  ],
+  "example_output": "Fictional timeline: headaches started two weeks ago; usually afternoon; last 30–60 minutes; triggers uncertain. Questions: Which symptoms should prompt urgent care? Could medicines or routines be relevant? What should I track?"
 }

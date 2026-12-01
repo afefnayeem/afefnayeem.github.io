@@ -10,32 +10,30 @@
     "ai literacy",
     "practical"
   ],
-  "description": "Embeddings represent items as numerical vectors that can capture useful relationships for a task.",
+  "description": "An embedding is a numerical representation of an item, learned so that related items may have useful geometric relationships.",
   "example": "A search system may retrieve a recipe for dinner even when the query uses the word meal.",
-  "exercise": "Group five phrases by meaning rather than matching exact words.",
+  "exercise": "Are close embeddings proof of identical meaning? No. Similarity is an approximate signal for a task.",
   "verify": "Similarity depends on the model and is not the same as factual relevance.",
   "sections": [
     {
       "heading": "The idea in plain English",
-      "text": "Embeddings represent items as numerical vectors that can capture useful relationships for a task."
+      "text": "An embedding is a numerical representation of an item, learned so that related items may have useful geometric relationships. Similarity is measured mathematically, not by reading a hidden dictionary."
     },
     {
-      "heading": "An everyday example",
-      "text": "A search system may retrieve a recipe for dinner even when the query uses the word meal."
+      "heading": "See it in everyday life",
+      "text": "A search for 'how to repair a bicycle tire' may find 'fixing a flat bike tyre' even if the words differ. Similarity depends on the model and data."
     },
     {
-      "heading": "Try it yourself",
-      "text": "Group five phrases by meaning rather than matching exact words."
-    },
-    {
-      "heading": "Why it matters",
-      "text": "Similarity depends on the model and is not the same as factual relevance."
+      "heading": "Check your understanding",
+      "text": "Are close embeddings proof of identical meaning?"
     }
   ],
   "sources": [
     {
-      "label": "Further reading (background)",
-      "url": "https://course.elementsofai.com/"
+      "label": "Google Machine Learning Crash Course",
+      "url": "https://developers.google.com/machine-learning/crash-course"
     }
-  ]
+  ],
+  "check_answer": "Are close embeddings proof of identical meaning? No. Similarity is an approximate signal for a task.",
+  "stage": 3
 }

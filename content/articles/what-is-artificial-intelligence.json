@@ -10,26 +10,22 @@
     "ai literacy",
     "beginner"
   ],
-  "description": "AI is a broad field of systems that perform tasks associated with human intelligence, such as recognizing patterns or generating text.",
+  "description": "AI is a broad term for computer systems that perform tasks that normally call for human skills such as recognizing patterns, predicting outcomes or producing language.",
   "example": "A spam filter recognizes patterns in messages; a calculator follows explicit arithmetic rules.",
-  "exercise": "Compare a calculator, a spam filter and a chatbot. Which uses learned patterns?",
+  "exercise": "Which needs pattern recognition: a fixed timer or a photo app identifying a dog? The photo app. The timer simply follows a rule.",
   "verify": "AI does not imply consciousness or guaranteed accuracy.",
   "sections": [
     {
       "heading": "The idea in plain English",
-      "text": "AI is a broad field of systems that perform tasks associated with human intelligence, such as recognizing patterns or generating text."
+      "text": "AI is a broad term for computer systems that perform tasks that normally call for human skills such as recognizing patterns, predicting outcomes or producing language. Different systems do different things; there is no single kind of AI."
     },
     {
-      "heading": "An everyday example",
-      "text": "A spam filter recognizes patterns in messages; a calculator follows explicit arithmetic rules."
+      "heading": "See it in everyday life",
+      "text": "A phone recognizing a face and a chatbot drafting a letter are both examples, but they solve very different problems. A timer that rings at seven is ordinary programmed automation."
     },
     {
-      "heading": "Try it yourself",
-      "text": "Compare a calculator, a spam filter and a chatbot. Which uses learned patterns?"
-    },
-    {
-      "heading": "Why it matters",
-      "text": "AI does not imply consciousness or guaranteed accuracy."
+      "heading": "Check your understanding",
+      "text": "Which needs pattern recognition: a fixed timer or a photo app identifying a dog?"
     }
   ],
   "sources": [
@@ -37,5 +33,7 @@
       "label": "Further reading (background)",
       "url": "https://learn.microsoft.com/en-us/training/modules/explore-ai-basics/"
     }
-  ]
+  ],
+  "check_answer": "Which needs pattern recognition: a fixed timer or a photo app identifying a dog? The photo app. The timer simply follows a rule.",
+  "stage": 1
 }

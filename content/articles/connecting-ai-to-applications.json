@@ -1,0 +1,37 @@
+{
+  "slug": "connecting-ai-to-applications",
+  "title": "Connecting AI to applications",
+  "category": "Learn",
+  "kind": "lesson",
+  "level": "Intermediate",
+  "stage": 4,
+  "order": 42,
+  "date": "2026-11-30",
+  "tags": [
+    "ai literacy",
+    "academy"
+  ],
+  "description": "Connected AI systems can access approved application data or actions through interfaces.",
+  "sections": [
+    {
+      "heading": "The idea in plain English",
+      "text": "Connected AI systems can access approved application data or actions through interfaces. Access should be limited to what the task requires."
+    },
+    {
+      "heading": "See it in everyday life",
+      "text": "A calendar assistant needs permission to read availability to suggest a meeting; sending invitations is a separate action."
+    },
+    {
+      "heading": "Check your understanding",
+      "text": "Should a read-only scheduling assistant have permission to delete events?"
+    }
+  ],
+  "check_answer": "No. Use least privilege.",
+  "verify": "Try with fictional examples first and check the result against your objective.",
+  "sources": [
+    {
+      "label": "OpenAI Academy: getting started",
+      "url": "https://openai.com/academy/getting-started/"
+    }
+  ]
+}

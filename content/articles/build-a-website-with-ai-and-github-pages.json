@@ -1,0 +1,46 @@
+{
+  "slug": "build-a-website-with-ai-and-github-pages",
+  "title": "Build a website with AI and GitHub Pages",
+  "category": "Technology",
+  "kind": "guide",
+  "level": "Intermediate",
+  "date": "2026-11-30",
+  "tags": [
+    "technology",
+    "project",
+    "worked example"
+  ],
+  "description": "You want a public one-page hobby site.",
+  "old": "Start from scratch, collecting and organizing the information yourself.",
+  "scenario": "You want a public one-page hobby site.",
+  "result": "A structured, reviewable first draft you can adapt.",
+  "example_output": "Deliverable: a static page with title, navigation, accessible links and a responsive layout. Test at phone width and inspect every link before publishing.",
+  "verify": "Only publish material you have rights to; public repositories are visible to others.",
+  "next": "Test a changed constraint and compare the revised result with your objective.",
+  "prompt": "Help me with build a website with ai and github pages. Situation: You want a public one-page hobby site. Follow this approach: Ask for semantic HTML and CSS in separate files with no API keys. Save index.html and style.css in a local folder, open the page, then create a public GitHub repository and configure Pages from its branch. Give a structured result with concrete examples, identify assumptions, and list facts I need to verify.",
+  "tools": [
+    "ChatGPT",
+    "Claude",
+    "Gemini"
+  ],
+  "sections": [
+    {
+      "heading": "Start with a real objective",
+      "text": "You want a public one-page hobby site. Decide what a successful outcome looks like before asking for assistance."
+    },
+    {
+      "heading": "How to do it",
+      "text": "Ask for semantic HTML and CSS in separate files with no API keys. Save index.html and style.css in a local folder, open the page, then create a public GitHub repository and configure Pages from its branch."
+    },
+    {
+      "heading": "Make the result your own",
+      "text": "Deliverable: a static page with title, navigation, accessible links and a responsive layout. Test at phone width and inspect every link before publishing. Adapt the sample to your own constraints rather than assuming it is a personalized recommendation."
+    }
+  ],
+  "sources": [
+    {
+      "label": "GitHub Pages quickstart",
+      "url": "https://docs.github.com/en/pages/quickstart"
+    }
+  ]
+}

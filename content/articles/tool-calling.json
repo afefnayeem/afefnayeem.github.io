@@ -10,26 +10,22 @@
     "ai literacy",
     "practical"
   ],
-  "description": "Tool calling lets a model request a defined external operation through software, which validates and executes it.",
+  "description": "A model can request a defined tool, such as a calculator or search function.",
   "example": "A weather assistant requests a forecast from a weather service rather than guessing.",
-  "exercise": "Draw a request from model to tool and a result returning to the model.",
+  "exercise": "Does a tool request prove an action succeeded? No. Check the execution result and enforce authorization.",
   "verify": "The application must enforce permissions and validate arguments.",
   "sections": [
     {
       "heading": "The idea in plain English",
-      "text": "Tool calling lets a model request a defined external operation through software, which validates and executes it."
+      "text": "A model can request a defined tool, such as a calculator or search function. The surrounding application validates the request, executes permitted actions and returns results to the model."
     },
     {
-      "heading": "An everyday example",
-      "text": "A weather assistant requests a forecast from a weather service rather than guessing."
+      "heading": "See it in everyday life",
+      "text": "To calculate a budget, an assistant might call a calculator with numbers rather than generating an arithmetic answer from language patterns."
     },
     {
-      "heading": "Try it yourself",
-      "text": "Draw a request from model to tool and a result returning to the model."
-    },
-    {
-      "heading": "Why it matters",
-      "text": "The application must enforce permissions and validate arguments."
+      "heading": "Check your understanding",
+      "text": "Does a tool request prove an action succeeded?"
     }
   ],
   "sources": [
@@ -37,5 +33,7 @@
       "label": "Further reading (background)",
       "url": "https://www.nist.gov/itl/ai-risk-management-framework"
     }
-  ]
+  ],
+  "check_answer": "Does a tool request prove an action succeeded? No. Check the execution result and enforce authorization.",
+  "stage": 4
 }

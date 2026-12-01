@@ -7,7 +7,8 @@
   "date": "2026-11-30",
   "tags": [
     "travel",
-    "practical"
+    "practical",
+    "worked example"
   ],
   "description": "A compact phrase sheet with script, transliteration and literal meaning.",
   "old": "Translate phrases one by one on arrival.",
@@ -23,16 +24,16 @@
   ],
   "sections": [
     {
-      "heading": "Start with a concrete situation",
-      "text": "Try this example: Visiting Japan; need polite restaurant, transit and allergy phrases; beginner traveler. Replace the sample details with your own non-sensitive information. The goal is not to let an assistant decide for you, but to turn the information into a useful first draft."
+      "heading": "Start with the situation",
+      "text": "Visiting Japan; need polite restaurant, transit and allergy phrases; beginner traveler."
     },
     {
-      "heading": "Make the result usable",
-      "text": "Ask for a compact phrase sheet with script, transliteration and literal meaning. If the first answer is too broad, specify your available time, format and non-negotiable constraints. Compare the revised output with your original objective."
+      "heading": "Make the approach work",
+      "text": "Ask for both local script and pronunciation, plus polite and simple versions. Save phrases offline. For a serious allergy, get a professionally verified translation and show it in writing; do not depend solely on AI."
     },
     {
-      "heading": "A useful next step",
-      "text": "Save the verified phrases offline before departure."
+      "heading": "Try a variation",
+      "text": "Practice a two-turn restaurant conversation and confirm any safety-critical phrases with a qualified speaker."
     }
   ],
   "sources": [
@@ -40,5 +41,6 @@
       "label": "Google AI learning resources",
       "url": "https://ai.google/learn-ai-skills/"
     }
-  ]
+  ],
+  "example_output": "Restaurant: すみません (sumimasen, excuse me); お会計をお願いします (okaikei o onegaishimasu, the bill please). Transit: 駅はどこですか (eki wa doko desu ka, where is the station?)."
 }

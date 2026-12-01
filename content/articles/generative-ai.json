@@ -10,26 +10,22 @@
     "ai literacy",
     "beginner"
   ],
-  "description": "Generative models produce new text, images, audio or other outputs based on learned patterns and input context.",
+  "description": "Generative AI produces new content, such as text, images or audio, from patterns learned during training.",
   "example": "A text model drafts a birthday invitation from a description.",
-  "exercise": "Ask for two versions of an invitation with different tones.",
+  "exercise": "Does generating a realistic picture prove the event happened? No. Generated content may be fictional.",
   "verify": "New output can contain errors, bias or material resembling training data.",
   "sections": [
     {
       "heading": "The idea in plain English",
-      "text": "Generative models produce new text, images, audio or other outputs based on learned patterns and input context."
+      "text": "Generative AI produces new content, such as text, images or audio, from patterns learned during training. It can combine familiar concepts in unfamiliar ways."
     },
     {
-      "heading": "An everyday example",
-      "text": "A text model drafts a birthday invitation from a description."
+      "heading": "See it in everyday life",
+      "text": "Ask for a story about a tiny garden on the moon. The system constructs an output instead of retrieving a single prewritten story."
     },
     {
-      "heading": "Try it yourself",
-      "text": "Ask for two versions of an invitation with different tones."
-    },
-    {
-      "heading": "Why it matters",
-      "text": "New output can contain errors, bias or material resembling training data."
+      "heading": "Check your understanding",
+      "text": "Does generating a realistic picture prove the event happened?"
     }
   ],
   "sources": [
@@ -37,5 +33,7 @@
       "label": "Further reading (background)",
       "url": "https://learn.microsoft.com/en-us/training/modules/explore-ai-basics/"
     }
-  ]
+  ],
+  "check_answer": "Does generating a realistic picture prove the event happened? No. Generated content may be fictional.",
+  "stage": 1
 }

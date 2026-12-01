@@ -7,7 +7,8 @@
   "date": "2026-11-30",
   "tags": [
     "finance",
-    "practical"
+    "practical",
+    "worked example"
   ],
   "description": "A category table, $900 remaining before other costs, and questions about missing expenses.",
   "old": "Manually total scattered bills and guess what remains.",
@@ -23,16 +24,16 @@
   ],
   "sections": [
     {
-      "heading": "Start with a concrete situation",
-      "text": "Try this example: Monthly take-home 4200; housing 1500; groceries 650; transport 400; utilities 250; savings goal 500; fictional numbers. Replace the sample details with your own non-sensitive information. The goal is not to let an assistant decide for you, but to turn the information into a useful first draft."
+      "heading": "Start with the situation",
+      "text": "Monthly take-home 4200; housing 1500; groceries 650; transport 400; utilities 250; savings goal 500; fictional numbers."
     },
     {
-      "heading": "Make the result usable",
-      "text": "Ask for a category table, $900 remaining before other costs, and questions about missing expenses. If the first answer is too broad, specify your available time, format and non-negotiable constraints. Compare the revised output with your original objective."
+      "heading": "Make the approach work",
+      "text": "Use take-home income and separate essential bills, flexible spending, annual costs and savings. Divide annual costs by twelve to plan monthly. Use the calculator to verify arithmetic rather than relying on generated figures."
     },
     {
-      "heading": "A useful next step",
-      "text": "Compare a conservative scenario with higher grocery and utility costs."
+      "heading": "Try a variation",
+      "text": "Model a $150 grocery increase and a $100 transport reduction; remaining becomes $850 if everything else stays unchanged."
     }
   ],
   "sources": [
@@ -40,5 +41,6 @@
       "label": "Google AI learning resources",
       "url": "https://ai.google/learn-ai-skills/"
     }
-  ]
+  ],
+  "example_output": "Income $4,200; housing $1,500; groceries $650; transport $400; utilities $250; savings $500. Total assigned $3,300; remaining $900 before other costs. Add insurance, debt payments and irregular expenses before treating the balance as available."
 }

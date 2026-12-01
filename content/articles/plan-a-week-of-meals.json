@@ -7,7 +7,8 @@
   "date": "2026-11-30",
   "tags": [
     "home",
-    "practical"
+    "practical",
+    "worked example"
   ],
   "description": "A five-day meal grid, grouped grocery list and leftover plan.",
   "old": "Decide every evening what to cook and shop repeatedly.",
@@ -23,16 +24,16 @@
   ],
   "sections": [
     {
-      "heading": "Start with a concrete situation",
-      "text": "Try this example: Two adults, two children; five dinners; $90 budget; one vegetarian night; 30 minutes per meal. Replace the sample details with your own non-sensitive information. The goal is not to let an assistant decide for you, but to turn the information into a useful first draft."
+      "heading": "Start with the situation",
+      "text": "Two adults, two children; five dinners; $90 budget; one vegetarian night; 30 minutes per meal."
     },
     {
-      "heading": "Make the result usable",
-      "text": "Ask for a five-day meal grid, grouped grocery list and leftover plan. If the first answer is too broad, specify your available time, format and non-negotiable constraints. Compare the revised output with your original objective."
+      "heading": "Make the approach work",
+      "text": "Start by marking the evenings when cooking is difficult. Reuse ingredients across two meals rather than repeating the same dinner. Ask for a consolidated list with quantities and a separate prep plan; treat $90 as a target, not a quoted price."
     },
     {
-      "heading": "A useful next step",
-      "text": "Ask for a Sunday prep checklist and swap meals around your calendar."
+      "heading": "Try a variation",
+      "text": "Swap Wednesday with Friday and ask for a revised list that uses the same groceries. Check actual prices and safe storage or freezing times."
     }
   ],
   "sources": [
@@ -40,5 +41,6 @@
       "label": "Google AI learning resources",
       "url": "https://ai.google/learn-ai-skills/"
     }
-  ]
+  ],
+  "example_output": "Monday: chicken and rice; Tuesday: tomato pasta with carrots; Wednesday: lentil soup and toast; Thursday: chicken wraps using refrigerated leftovers; Friday: vegetable egg fried rice. Group shopping into produce, protein, pantry and dairy; check the pantry before buying."
 }

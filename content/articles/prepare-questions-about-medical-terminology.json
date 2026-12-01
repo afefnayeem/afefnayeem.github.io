@@ -1,0 +1,46 @@
+{
+  "slug": "prepare-questions-about-medical-terminology",
+  "title": "Prepare questions about medical terminology",
+  "category": "Wellness",
+  "kind": "guide",
+  "level": "Beginner",
+  "date": "2026-11-30",
+  "tags": [
+    "wellness",
+    "practical",
+    "worked example"
+  ],
+  "description": "A clinician has mentioned a term you do not understand.",
+  "old": "Start from scratch, collecting and organizing the information yourself.",
+  "scenario": "A clinician has mentioned a term you do not understand.",
+  "result": "A structured, reviewable first draft you can adapt.",
+  "example_output": "Questions: What does this term mean in my situation? How was it measured? What follow-up is recommended? Which symptoms need prompt attention?",
+  "verify": "Use reliable medical references and clinician guidance; AI is not a diagnosis.",
+  "next": "Test a changed constraint and compare the revised result with your objective.",
+  "prompt": "Help me with prepare questions about medical terminology. Situation: A clinician has mentioned a term you do not understand. Follow this approach: Ask AI for a plain-language definition and questions to ask the clinician, without sharing identifiers or asking for diagnosis. Give a structured result with concrete examples, identify assumptions, and list facts I need to verify.",
+  "tools": [
+    "ChatGPT",
+    "Claude",
+    "Gemini"
+  ],
+  "sections": [
+    {
+      "heading": "Start with a real objective",
+      "text": "A clinician has mentioned a term you do not understand. Decide what a successful outcome looks like before asking for assistance."
+    },
+    {
+      "heading": "How to do it",
+      "text": "Ask AI for a plain-language definition and questions to ask the clinician, without sharing identifiers or asking for diagnosis."
+    },
+    {
+      "heading": "Make the result your own",
+      "text": "Questions: What does this term mean in my situation? How was it measured? What follow-up is recommended? Which symptoms need prompt attention? Adapt the sample to your own constraints rather than assuming it is a personalized recommendation."
+    }
+  ],
+  "sources": [
+    {
+      "label": "OpenAI: getting started with ChatGPT",
+      "url": "https://openai.com/academy/getting-started/"
+    }
+  ]
+}

@@ -1,9 +1,7 @@
-# Version 10.0 release checks
+# Version 11 release checks
 
-- Build: 82 HTML pages, 61 articles (27 guides, 34 lessons).
-- Static checks: 3,677 local link/asset references, duplicate HTML IDs, valid RSS and sitemap XML.
-- Node syntax check for app.js and tools.js.
-- Chromium inlined generated pages: light default, theme toggle, motion pause, hover and mobile navigation, discovery chips and typed topic matching, search, instructions and sample output for all 17 tools, expected budget (900), weekly time (2 hours), quiz (3/3), saved reading empty state and learning progress UI; viewport widths 1440, 768 and 390; no uncaught JS errors.
-- Real URL navigation (including intercepted test URLs) was blocked by environment policy. Browser tests inlined CSS, JS and category images. Real storage persistence, clipboard, cross-page navigation, live deployment, analytics, and exhaustive accessibility or performance testing are not verified.
-- No new paid APIs or services. Analytics remains off unless manually configured.
-- Original 61 articles retained without a new factual review. Back up any separately added content before replacing.
+Static build: PASS — 138 HTML pages, 105 articles (59 guides including 10 starter projects; 46 lessons). Static test: PASS — 7,059 local link/asset references, unique HTML IDs, valid RSS and sitemap XML. All 61 original article slugs retained. All JavaScript assets passed Node syntax validation. SHA-256-derived filenames for CSS/JS were checked against the actual asset bytes. Source includes hidden GitHub Actions workflow and .gitignore.
+
+Chromium rendering using inlined generated assets: tested light/dark controls, animation toggle, hover navigation, discovery empty and unmatched queries, recipe chip and typed vacation query, 17 tool examples and representative budget/productivity/quiz outputs, 6 Academy groups, 59 prompts, category and synonym matching, all 10 Lab simulation buttons, rejected agent approval branch, worked meal example. Screenshots from those checks are supplied. Full browser suite timed out later; mobile/tablet recheck and final lesson answer reveal were not completed in that run. Real origin navigation, cross-page storage, clipboard, live deployment, and comprehensive accessibility audit have not been verified. Browser test can be rerun locally with Playwright and Chromium installed. No live vendor accounts or real AI APIs were used; product content and individual references need editorial review. Cloudflare analytics remains disabled until configured.
+
+Run `python3 scripts/build.py`, `python3 scripts/test.py`, then optionally `python3 scripts/browser-v11-test.py` with Playwright and Chromium. A full local preview can be served with `python3 -m http.server 8000 --directory dist`.
