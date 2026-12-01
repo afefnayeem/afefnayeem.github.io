@@ -1,0 +1,41 @@
+{
+  "slug": "what-is-artificial-intelligence",
+  "title": "What is artificial intelligence?",
+  "category": "Learn",
+  "kind": "lesson",
+  "level": "Beginner",
+  "order": 1,
+  "date": "2026-11-30",
+  "tags": [
+    "ai literacy",
+    "beginner"
+  ],
+  "description": "AI is a broad field of systems that perform tasks associated with human intelligence, such as recognizing patterns or generating text.",
+  "example": "A spam filter recognizes patterns in messages; a calculator follows explicit arithmetic rules.",
+  "exercise": "Compare a calculator, a spam filter and a chatbot. Which uses learned patterns?",
+  "verify": "AI does not imply consciousness or guaranteed accuracy.",
+  "sections": [
+    {
+      "heading": "The idea in plain English",
+      "text": "AI is a broad field of systems that perform tasks associated with human intelligence, such as recognizing patterns or generating text."
+    },
+    {
+      "heading": "An everyday example",
+      "text": "A spam filter recognizes patterns in messages; a calculator follows explicit arithmetic rules."
+    },
+    {
+      "heading": "Try it yourself",
+      "text": "Compare a calculator, a spam filter and a chatbot. Which uses learned patterns?"
+    },
+    {
+      "heading": "Why it matters",
+      "text": "AI does not imply consciousness or guaranteed accuracy."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Further reading (background)",
+      "url": "https://learn.microsoft.com/en-us/training/modules/explore-ai-basics/"
+    }
+  ]
+}

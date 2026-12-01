@@ -1,0 +1,44 @@
+{
+  "slug": "create-a-gentle-activity-routine",
+  "title": "Create a gentle activity routine",
+  "category": "Wellness",
+  "kind": "guide",
+  "level": "Beginner",
+  "date": "2026-11-30",
+  "tags": [
+    "wellness",
+    "practical"
+  ],
+  "description": "A flexible weekly routine with rest days and gradual progression.",
+  "old": "Copy an intensive routine designed for someone else.",
+  "scenario": "Beginner adult, 15 minutes available, prefers walking and low-impact movement.",
+  "result": "A flexible weekly routine with rest days and gradual progression.",
+  "verify": "Check suitability with a qualified professional when health conditions or injuries are present; stop if symptoms occur.",
+  "next": "Track how the routine feels rather than asking AI to maximize intensity.",
+  "prompt": "Help me with this task: Create a gentle activity routine. Context: Beginner adult, 15 minutes available, prefers walking and low-impact movement. Produce: A flexible weekly routine with rest days and gradual progression. State assumptions and missing information. Do not invent facts; identify what needs independent verification.",
+  "tools": [
+    "ChatGPT",
+    "Claude",
+    "Gemini"
+  ],
+  "sections": [
+    {
+      "heading": "Start with a concrete situation",
+      "text": "Try this example: Beginner adult, 15 minutes available, prefers walking and low-impact movement. Replace the sample details with your own non-sensitive information. The goal is not to let an assistant decide for you, but to turn the information into a useful first draft."
+    },
+    {
+      "heading": "Make the result usable",
+      "text": "Ask for a flexible weekly routine with rest days and gradual progression. If the first answer is too broad, specify your available time, format and non-negotiable constraints. Compare the revised output with your original objective."
+    },
+    {
+      "heading": "A useful next step",
+      "text": "Track how the routine feels rather than asking AI to maximize intensity."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Google AI learning resources",
+      "url": "https://ai.google/learn-ai-skills/"
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "slug": "generative-ai",
+  "title": "Generative AI",
+  "category": "Learn",
+  "kind": "lesson",
+  "level": "Beginner",
+  "order": 6,
+  "date": "2026-11-30",
+  "tags": [
+    "ai literacy",
+    "beginner"
+  ],
+  "description": "Generative models produce new text, images, audio or other outputs based on learned patterns and input context.",
+  "example": "A text model drafts a birthday invitation from a description.",
+  "exercise": "Ask for two versions of an invitation with different tones.",
+  "verify": "New output can contain errors, bias or material resembling training data.",
+  "sections": [
+    {
+      "heading": "The idea in plain English",
+      "text": "Generative models produce new text, images, audio or other outputs based on learned patterns and input context."
+    },
+    {
+      "heading": "An everyday example",
+      "text": "A text model drafts a birthday invitation from a description."
+    },
+    {
+      "heading": "Try it yourself",
+      "text": "Ask for two versions of an invitation with different tones."
+    },
+    {
+      "heading": "Why it matters",
+      "text": "New output can contain errors, bias or material resembling training data."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Further reading (background)",
+      "url": "https://learn.microsoft.com/en-us/training/modules/explore-ai-basics/"
+    }
+  ]
+}

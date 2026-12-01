@@ -1,0 +1,44 @@
+{
+  "slug": "make-dinner-from-what-you-already-have",
+  "title": "Make dinner from what you already have",
+  "category": "Home",
+  "kind": "guide",
+  "level": "Beginner",
+  "date": "2026-11-30",
+  "tags": [
+    "home",
+    "practical"
+  ],
+  "description": "A flexible fried-rice plan with ingredient substitutions and a prep order.",
+  "old": "Open the fridge and search for recipes one ingredient at a time.",
+  "scenario": "Rice, carrots, eggs, frozen peas; four servings; 25 minutes; no peanuts.",
+  "result": "A flexible fried-rice plan with ingredient substitutions and a prep order.",
+  "verify": "Check allergens on packaged ingredients and use safe cooking temperatures.",
+  "next": "Ask for a second meal using the leftovers, without assuming they are safe indefinitely.",
+  "prompt": "Help me with this task: Make dinner from what you already have. Context: Rice, carrots, eggs, frozen peas; four servings; 25 minutes; no peanuts. Produce: A flexible fried-rice plan with ingredient substitutions and a prep order. State assumptions and missing information. Do not invent facts; identify what needs independent verification.",
+  "tools": [
+    "ChatGPT",
+    "Claude",
+    "Gemini"
+  ],
+  "sections": [
+    {
+      "heading": "Start with a concrete situation",
+      "text": "Try this example: Rice, carrots, eggs, frozen peas; four servings; 25 minutes; no peanuts. Replace the sample details with your own non-sensitive information. The goal is not to let an assistant decide for you, but to turn the information into a useful first draft."
+    },
+    {
+      "heading": "Make the result usable",
+      "text": "Ask for a flexible fried-rice plan with ingredient substitutions and a prep order. If the first answer is too broad, specify your available time, format and non-negotiable constraints. Compare the revised output with your original objective."
+    },
+    {
+      "heading": "A useful next step",
+      "text": "Ask for a second meal using the leftovers, without assuming they are safe indefinitely."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Google AI learning resources",
+      "url": "https://ai.google/learn-ai-skills/"
+    }
+  ]
+}

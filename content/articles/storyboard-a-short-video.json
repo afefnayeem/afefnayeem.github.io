@@ -1,0 +1,44 @@
+{
+  "slug": "storyboard-a-short-video",
+  "title": "Storyboard a short video",
+  "category": "Creativity",
+  "kind": "guide",
+  "level": "Beginner",
+  "date": "2026-11-30",
+  "tags": [
+    "creativity",
+    "practical"
+  ],
+  "description": "A shot list with timing, framing, captions and simple audio suggestions.",
+  "old": "Film clips without planning the narrative.",
+  "scenario": "A 45-second video showing how to plant basil; phone camera; six shots.",
+  "result": "A shot list with timing, framing, captions and simple audio suggestions.",
+  "verify": "Check factual instructions, accessibility captions and permission for music or people shown.",
+  "next": "Create a production checklist and record a rough cut before polishing.",
+  "prompt": "Help me with this task: Storyboard a short video. Context: A 45-second video showing how to plant basil; phone camera; six shots. Produce: A shot list with timing, framing, captions and simple audio suggestions. State assumptions and missing information. Do not invent facts; identify what needs independent verification.",
+  "tools": [
+    "ChatGPT",
+    "Claude",
+    "Gemini"
+  ],
+  "sections": [
+    {
+      "heading": "Start with a concrete situation",
+      "text": "Try this example: A 45-second video showing how to plant basil; phone camera; six shots. Replace the sample details with your own non-sensitive information. The goal is not to let an assistant decide for you, but to turn the information into a useful first draft."
+    },
+    {
+      "heading": "Make the result usable",
+      "text": "Ask for a shot list with timing, framing, captions and simple audio suggestions. If the first answer is too broad, specify your available time, format and non-negotiable constraints. Compare the revised output with your original objective."
+    },
+    {
+      "heading": "A useful next step",
+      "text": "Create a production checklist and record a rough cut before polishing."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Google AI learning resources",
+      "url": "https://ai.google/learn-ai-skills/"
+    }
+  ]
+}

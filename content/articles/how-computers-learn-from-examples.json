@@ -1,0 +1,40 @@
+{
+  "slug": "how-computers-learn-from-examples",
+  "title": "How computers learn from examples",
+  "category": "Learn",
+  "kind": "lesson",
+  "level": "Practical",
+  "order": 32,
+  "date": "2026-11-30",
+  "tags": [
+    "ai literacy"
+  ],
+  "description": "A learning algorithm changes model parameters to reduce a measured error or improve a defined objective.",
+  "example": "A forecast model compares predictions with observed values and adjusts its weights.",
+  "exercise": "Make five fictional predictions and calculate their absolute errors.",
+  "verify": "Training objectives are proxies; check real-world results.",
+  "sections": [
+    {
+      "heading": "The idea",
+      "text": "A learning algorithm changes model parameters to reduce a measured error or improve a defined objective."
+    },
+    {
+      "heading": "Example",
+      "text": "A forecast model compares predictions with observed values and adjusts its weights."
+    },
+    {
+      "heading": "Practice",
+      "text": "Make five fictional predictions and calculate their absolute errors."
+    },
+    {
+      "heading": "Check your understanding",
+      "text": "Training objectives are proxies; check real-world results."
+    }
+  ],
+  "sources": [
+    {
+      "label": "AI risk management resources",
+      "url": "https://www.nist.gov/itl/ai-risk-management-framework"
+    }
+  ]
+}

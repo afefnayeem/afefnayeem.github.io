@@ -1,0 +1,41 @@
+{
+  "slug": "multimodal-ai",
+  "title": "Multimodal AI",
+  "category": "Learn",
+  "kind": "lesson",
+  "level": "Beginner",
+  "order": 9,
+  "date": "2026-11-30",
+  "tags": [
+    "ai literacy",
+    "beginner"
+  ],
+  "description": "Multimodal models process or generate more than one type of information, such as text, images and audio.",
+  "example": "An assistant may describe a photograph and answer a question about its visible contents.",
+  "exercise": "Describe a photo and compare which details text alone omits.",
+  "verify": "Models can misread images and should not identify people or infer sensitive traits from appearance.",
+  "sections": [
+    {
+      "heading": "The idea in plain English",
+      "text": "Multimodal models process or generate more than one type of information, such as text, images and audio."
+    },
+    {
+      "heading": "An everyday example",
+      "text": "An assistant may describe a photograph and answer a question about its visible contents."
+    },
+    {
+      "heading": "Try it yourself",
+      "text": "Describe a photo and compare which details text alone omits."
+    },
+    {
+      "heading": "Why it matters",
+      "text": "Models can misread images and should not identify people or infer sensitive traits from appearance."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Further reading (background)",
+      "url": "https://learn.microsoft.com/en-us/training/modules/explore-ai-basics/"
+    }
+  ]
+}

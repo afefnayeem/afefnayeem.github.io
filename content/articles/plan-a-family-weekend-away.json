@@ -1,0 +1,44 @@
+{
+  "slug": "plan-a-family-weekend-away",
+  "title": "Plan a family weekend away",
+  "category": "Travel",
+  "kind": "guide",
+  "level": "Beginner",
+  "date": "2026-11-30",
+  "tags": [
+    "travel",
+    "practical"
+  ],
+  "description": "A neighborhood-based itinerary with breaks, transit suggestions and a rainy-day alternative.",
+  "old": "Open dozens of attraction tabs without a clear route.",
+  "scenario": "Three days in Montreal; two adults and two children; moderate walking; indoor backup; budget 600 excluding lodging.",
+  "result": "A neighborhood-based itinerary with breaks, transit suggestions and a rainy-day alternative.",
+  "verify": "Check current opening hours, prices, travel times and accessibility with official sources.",
+  "next": "Ask for a packing list and a version with fewer stops per day.",
+  "prompt": "Help me with this task: Plan a family weekend away. Context: Three days in Montreal; two adults and two children; moderate walking; indoor backup; budget 600 excluding lodging. Produce: A neighborhood-based itinerary with breaks, transit suggestions and a rainy-day alternative. State assumptions and missing information. Do not invent facts; identify what needs independent verification.",
+  "tools": [
+    "ChatGPT",
+    "Claude",
+    "Gemini"
+  ],
+  "sections": [
+    {
+      "heading": "Start with a concrete situation",
+      "text": "Try this example: Three days in Montreal; two adults and two children; moderate walking; indoor backup; budget 600 excluding lodging. Replace the sample details with your own non-sensitive information. The goal is not to let an assistant decide for you, but to turn the information into a useful first draft."
+    },
+    {
+      "heading": "Make the result usable",
+      "text": "Ask for a neighborhood-based itinerary with breaks, transit suggestions and a rainy-day alternative. If the first answer is too broad, specify your available time, format and non-negotiable constraints. Compare the revised output with your original objective."
+    },
+    {
+      "heading": "A useful next step",
+      "text": "Ask for a packing list and a version with fewer stops per day."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Google AI learning resources",
+      "url": "https://ai.google/learn-ai-skills/"
+    }
+  ]
+}

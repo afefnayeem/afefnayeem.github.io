@@ -1,0 +1,41 @@
+{
+  "slug": "fine-tuning",
+  "title": "Fine-tuning",
+  "category": "Learn",
+  "kind": "lesson",
+  "level": "Practical",
+  "order": 16,
+  "date": "2026-11-30",
+  "tags": [
+    "ai literacy",
+    "practical"
+  ],
+  "description": "Fine-tuning adapts a pretrained model by continuing training on selected data or objectives.",
+  "example": "A model might be adapted to consistently produce a specialized output format.",
+  "exercise": "Compare supplying examples in a prompt with training on many reviewed examples.",
+  "verify": "Fine-tuning is not a reliable substitute for current factual sources.",
+  "sections": [
+    {
+      "heading": "The idea in plain English",
+      "text": "Fine-tuning adapts a pretrained model by continuing training on selected data or objectives."
+    },
+    {
+      "heading": "An everyday example",
+      "text": "A model might be adapted to consistently produce a specialized output format."
+    },
+    {
+      "heading": "Try it yourself",
+      "text": "Compare supplying examples in a prompt with training on many reviewed examples."
+    },
+    {
+      "heading": "Why it matters",
+      "text": "Fine-tuning is not a reliable substitute for current factual sources."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Further reading (background)",
+      "url": "https://www.nist.gov/itl/ai-risk-management-framework"
+    }
+  ]
+}

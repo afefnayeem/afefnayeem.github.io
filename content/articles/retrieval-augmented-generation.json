@@ -1,0 +1,41 @@
+{
+  "slug": "retrieval-augmented-generation",
+  "title": "Retrieval-augmented generation",
+  "category": "Learn",
+  "kind": "lesson",
+  "level": "Practical",
+  "order": 17,
+  "date": "2026-11-30",
+  "tags": [
+    "ai literacy",
+    "practical"
+  ],
+  "description": "RAG retrieves relevant external material and supplies it to a model as context for generating an answer.",
+  "example": "A library assistant retrieves policy paragraphs before drafting an answer about borrowing.",
+  "exercise": "Write a question, find the relevant source paragraph and draft a cited answer.",
+  "verify": "Retrieved material may be wrong, incomplete or malicious; permissions matter.",
+  "sections": [
+    {
+      "heading": "The idea in plain English",
+      "text": "RAG retrieves relevant external material and supplies it to a model as context for generating an answer."
+    },
+    {
+      "heading": "An everyday example",
+      "text": "A library assistant retrieves policy paragraphs before drafting an answer about borrowing."
+    },
+    {
+      "heading": "Try it yourself",
+      "text": "Write a question, find the relevant source paragraph and draft a cited answer."
+    },
+    {
+      "heading": "Why it matters",
+      "text": "Retrieved material may be wrong, incomplete or malicious; permissions matter."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Further reading (background)",
+      "url": "https://www.nist.gov/itl/ai-risk-management-framework"
+    }
+  ]
+}

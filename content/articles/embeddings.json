@@ -1,0 +1,41 @@
+{
+  "slug": "embeddings",
+  "title": "Embeddings",
+  "category": "Learn",
+  "kind": "lesson",
+  "level": "Practical",
+  "order": 13,
+  "date": "2026-11-30",
+  "tags": [
+    "ai literacy",
+    "practical"
+  ],
+  "description": "Embeddings represent items as numerical vectors that can capture useful relationships for a task.",
+  "example": "A search system may retrieve a recipe for dinner even when the query uses the word meal.",
+  "exercise": "Group five phrases by meaning rather than matching exact words.",
+  "verify": "Similarity depends on the model and is not the same as factual relevance.",
+  "sections": [
+    {
+      "heading": "The idea in plain English",
+      "text": "Embeddings represent items as numerical vectors that can capture useful relationships for a task."
+    },
+    {
+      "heading": "An everyday example",
+      "text": "A search system may retrieve a recipe for dinner even when the query uses the word meal."
+    },
+    {
+      "heading": "Try it yourself",
+      "text": "Group five phrases by meaning rather than matching exact words."
+    },
+    {
+      "heading": "Why it matters",
+      "text": "Similarity depends on the model and is not the same as factual relevance."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Further reading (background)",
+      "url": "https://course.elementsofai.com/"
+    }
+  ]
+}

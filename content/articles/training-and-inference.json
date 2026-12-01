@@ -1,0 +1,41 @@
+{
+  "slug": "training-and-inference",
+  "title": "Training and inference",
+  "category": "Learn",
+  "kind": "lesson",
+  "level": "Practical",
+  "order": 15,
+  "date": "2026-11-30",
+  "tags": [
+    "ai literacy",
+    "practical"
+  ],
+  "description": "Training adjusts model parameters using data and an objective; inference uses learned parameters to produce outputs.",
+  "example": "Learning from examples happens during training; answering your question happens during inference.",
+  "exercise": "Label three activities as training or inference and explain why.",
+  "verify": "A normal conversation does not necessarily update a model’s weights.",
+  "sections": [
+    {
+      "heading": "The idea in plain English",
+      "text": "Training adjusts model parameters using data and an objective; inference uses learned parameters to produce outputs."
+    },
+    {
+      "heading": "An everyday example",
+      "text": "Learning from examples happens during training; answering your question happens during inference."
+    },
+    {
+      "heading": "Try it yourself",
+      "text": "Label three activities as training or inference and explain why."
+    },
+    {
+      "heading": "Why it matters",
+      "text": "A normal conversation does not necessarily update a model’s weights."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Further reading (background)",
+      "url": "https://course.elementsofai.com/"
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "slug": "responsible-ai",
+  "title": "Responsible AI",
+  "category": "Learn",
+  "kind": "lesson",
+  "level": "Advanced",
+  "order": 28,
+  "date": "2026-11-30",
+  "tags": [
+    "ai literacy",
+    "advanced"
+  ],
+  "description": "Responsible AI means considering reliability, safety, fairness, privacy and accountability throughout design and use.",
+  "example": "A school assistant offers hints instead of completing graded homework.",
+  "exercise": "Write a checklist of who could be affected and what could go wrong.",
+  "verify": "Responsibility remains with people and organizations, not the model.",
+  "sections": [
+    {
+      "heading": "The idea in plain English",
+      "text": "Responsible AI means considering reliability, safety, fairness, privacy and accountability throughout design and use."
+    },
+    {
+      "heading": "An everyday example",
+      "text": "A school assistant offers hints instead of completing graded homework."
+    },
+    {
+      "heading": "Try it yourself",
+      "text": "Write a checklist of who could be affected and what could go wrong."
+    },
+    {
+      "heading": "Why it matters",
+      "text": "Responsibility remains with people and organizations, not the model."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Further reading (background)",
+      "url": "https://www.nist.gov/itl/ai-risk-management-framework"
+    }
+  ]
+}

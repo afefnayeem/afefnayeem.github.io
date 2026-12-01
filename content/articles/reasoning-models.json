@@ -1,0 +1,41 @@
+{
+  "slug": "reasoning-models",
+  "title": "Reasoning models",
+  "category": "Learn",
+  "kind": "lesson",
+  "level": "Beginner",
+  "order": 10,
+  "date": "2026-11-30",
+  "tags": [
+    "ai literacy",
+    "beginner"
+  ],
+  "description": "Some models are optimized to perform better on multi-step tasks, often using more computation before answering.",
+  "example": "A model checks constraints in a scheduling puzzle before proposing a schedule.",
+  "exercise": "Give a puzzle with three constraints and manually verify the proposed solution.",
+  "verify": "More computation does not guarantee correctness.",
+  "sections": [
+    {
+      "heading": "The idea in plain English",
+      "text": "Some models are optimized to perform better on multi-step tasks, often using more computation before answering."
+    },
+    {
+      "heading": "An everyday example",
+      "text": "A model checks constraints in a scheduling puzzle before proposing a schedule."
+    },
+    {
+      "heading": "Try it yourself",
+      "text": "Give a puzzle with three constraints and manually verify the proposed solution."
+    },
+    {
+      "heading": "Why it matters",
+      "text": "More computation does not guarantee correctness."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Further reading (background)",
+      "url": "https://learn.microsoft.com/en-us/training/modules/explore-ai-basics/"
+    }
+  ]
+}

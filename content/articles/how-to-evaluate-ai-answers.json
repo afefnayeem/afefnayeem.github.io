@@ -1,0 +1,41 @@
+{
+  "slug": "how-to-evaluate-ai-answers",
+  "title": "How to evaluate AI answers",
+  "category": "Learn",
+  "kind": "lesson",
+  "level": "Advanced",
+  "order": 30,
+  "date": "2026-11-30",
+  "tags": [
+    "ai literacy",
+    "advanced"
+  ],
+  "description": "Evaluate outputs against reliable sources, explicit requirements and independently checkable examples.",
+  "example": "For a budget table, check sums manually and verify every assumption.",
+  "exercise": "Choose three criteria and score a fictional answer against them.",
+  "verify": "Do not use another model’s agreement as your only verification.",
+  "sections": [
+    {
+      "heading": "The idea in plain English",
+      "text": "Evaluate outputs against reliable sources, explicit requirements and independently checkable examples."
+    },
+    {
+      "heading": "An everyday example",
+      "text": "For a budget table, check sums manually and verify every assumption."
+    },
+    {
+      "heading": "Try it yourself",
+      "text": "Choose three criteria and score a fictional answer against them."
+    },
+    {
+      "heading": "Why it matters",
+      "text": "Do not use another model’s agreement as your only verification."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Further reading (background)",
+      "url": "https://www.nist.gov/itl/ai-risk-management-framework"
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "slug": "tool-calling",
+  "title": "Tool calling",
+  "category": "Learn",
+  "kind": "lesson",
+  "level": "Practical",
+  "order": 19,
+  "date": "2026-11-30",
+  "tags": [
+    "ai literacy",
+    "practical"
+  ],
+  "description": "Tool calling lets a model request a defined external operation through software, which validates and executes it.",
+  "example": "A weather assistant requests a forecast from a weather service rather than guessing.",
+  "exercise": "Draw a request from model to tool and a result returning to the model.",
+  "verify": "The application must enforce permissions and validate arguments.",
+  "sections": [
+    {
+      "heading": "The idea in plain English",
+      "text": "Tool calling lets a model request a defined external operation through software, which validates and executes it."
+    },
+    {
+      "heading": "An everyday example",
+      "text": "A weather assistant requests a forecast from a weather service rather than guessing."
+    },
+    {
+      "heading": "Try it yourself",
+      "text": "Draw a request from model to tool and a result returning to the model."
+    },
+    {
+      "heading": "Why it matters",
+      "text": "The application must enforce permissions and validate arguments."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Further reading (background)",
+      "url": "https://www.nist.gov/itl/ai-risk-management-framework"
+    }
+  ]
+}

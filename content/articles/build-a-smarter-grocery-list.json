@@ -1,0 +1,44 @@
+{
+  "slug": "build-a-smarter-grocery-list",
+  "title": "Build a smarter grocery list",
+  "category": "Shopping",
+  "kind": "guide",
+  "level": "Beginner",
+  "date": "2026-11-30",
+  "tags": [
+    "shopping",
+    "practical"
+  ],
+  "description": "A grouped shopping list with quantities, pantry exclusions and optional swaps.",
+  "old": "Walk through the store remembering items as you go.",
+  "scenario": "Meals: pasta, soup and sandwiches; pantry has oil, salt and rice; four people.",
+  "result": "A grouped shopping list with quantities, pantry exclusions and optional swaps.",
+  "verify": "Check actual recipe quantities, prices and allergens.",
+  "next": "Sort the list according to your usual store layout.",
+  "prompt": "Help me with this task: Build a smarter grocery list. Context: Meals: pasta, soup and sandwiches; pantry has oil, salt and rice; four people. Produce: A grouped shopping list with quantities, pantry exclusions and optional swaps. State assumptions and missing information. Do not invent facts; identify what needs independent verification.",
+  "tools": [
+    "ChatGPT",
+    "Claude",
+    "Gemini"
+  ],
+  "sections": [
+    {
+      "heading": "Start with a concrete situation",
+      "text": "Try this example: Meals: pasta, soup and sandwiches; pantry has oil, salt and rice; four people. Replace the sample details with your own non-sensitive information. The goal is not to let an assistant decide for you, but to turn the information into a useful first draft."
+    },
+    {
+      "heading": "Make the result usable",
+      "text": "Ask for a grouped shopping list with quantities, pantry exclusions and optional swaps. If the first answer is too broad, specify your available time, format and non-negotiable constraints. Compare the revised output with your original objective."
+    },
+    {
+      "heading": "A useful next step",
+      "text": "Sort the list according to your usual store layout."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Google AI learning resources",
+      "url": "https://ai.google/learn-ai-skills/"
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "slug": "hallucinations-and-uncertainty",
+  "title": "Hallucinations and uncertainty",
+  "category": "Learn",
+  "kind": "lesson",
+  "level": "Advanced",
+  "order": 26,
+  "date": "2026-11-30",
+  "tags": [
+    "ai literacy",
+    "advanced"
+  ],
+  "description": "Generative models can produce convincing statements that are unsupported or false.",
+  "example": "A model invents a book citation that looks scholarly.",
+  "exercise": "Check a generated citation by opening the source and comparing the claim.",
+  "verify": "Confidence in wording is not evidence of truth.",
+  "sections": [
+    {
+      "heading": "The idea in plain English",
+      "text": "Generative models can produce convincing statements that are unsupported or false."
+    },
+    {
+      "heading": "An everyday example",
+      "text": "A model invents a book citation that looks scholarly."
+    },
+    {
+      "heading": "Try it yourself",
+      "text": "Check a generated citation by opening the source and comparing the claim."
+    },
+    {
+      "heading": "Why it matters",
+      "text": "Confidence in wording is not evidence of truth."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Further reading (background)",
+      "url": "https://www.nist.gov/itl/ai-risk-management-framework"
+    }
+  ]
+}

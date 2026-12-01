@@ -1,0 +1,44 @@
+{
+  "slug": "prepare-for-a-language-barrier",
+  "title": "Prepare for a language barrier",
+  "category": "Travel",
+  "kind": "guide",
+  "level": "Beginner",
+  "date": "2026-11-30",
+  "tags": [
+    "travel",
+    "practical"
+  ],
+  "description": "A compact phrase sheet with script, transliteration and literal meaning.",
+  "old": "Translate phrases one by one on arrival.",
+  "scenario": "Visiting Japan; need polite restaurant, transit and allergy phrases; beginner traveler.",
+  "result": "A compact phrase sheet with script, transliteration and literal meaning.",
+  "verify": "Have critical allergy or medical phrases verified by a fluent speaker; do not rely solely on AI.",
+  "next": "Save the verified phrases offline before departure.",
+  "prompt": "Help me with this task: Prepare for a language barrier. Context: Visiting Japan; need polite restaurant, transit and allergy phrases; beginner traveler. Produce: A compact phrase sheet with script, transliteration and literal meaning. State assumptions and missing information. Do not invent facts; identify what needs independent verification.",
+  "tools": [
+    "ChatGPT",
+    "Claude",
+    "Gemini"
+  ],
+  "sections": [
+    {
+      "heading": "Start with a concrete situation",
+      "text": "Try this example: Visiting Japan; need polite restaurant, transit and allergy phrases; beginner traveler. Replace the sample details with your own non-sensitive information. The goal is not to let an assistant decide for you, but to turn the information into a useful first draft."
+    },
+    {
+      "heading": "Make the result usable",
+      "text": "Ask for a compact phrase sheet with script, transliteration and literal meaning. If the first answer is too broad, specify your available time, format and non-negotiable constraints. Compare the revised output with your original objective."
+    },
+    {
+      "heading": "A useful next step",
+      "text": "Save the verified phrases offline before departure."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Google AI learning resources",
+      "url": "https://ai.google/learn-ai-skills/"
+    }
+  ]
+}

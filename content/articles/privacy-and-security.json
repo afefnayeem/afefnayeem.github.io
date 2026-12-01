@@ -1,0 +1,41 @@
+{
+  "slug": "privacy-and-security",
+  "title": "Privacy and security",
+  "category": "Learn",
+  "kind": "lesson",
+  "level": "Advanced",
+  "order": 29,
+  "date": "2026-11-30",
+  "tags": [
+    "ai literacy",
+    "advanced"
+  ],
+  "description": "AI use can involve transmitting or storing data; permissions, retention and access vary across services.",
+  "example": "A pasted work document may contain confidential data not appropriate for a public assistant.",
+  "exercise": "Replace identifying details in a fictional document before asking for a summary.",
+  "verify": "Never assume a tool is private; follow policy and check settings.",
+  "sections": [
+    {
+      "heading": "The idea in plain English",
+      "text": "AI use can involve transmitting or storing data; permissions, retention and access vary across services."
+    },
+    {
+      "heading": "An everyday example",
+      "text": "A pasted work document may contain confidential data not appropriate for a public assistant."
+    },
+    {
+      "heading": "Try it yourself",
+      "text": "Replace identifying details in a fictional document before asking for a summary."
+    },
+    {
+      "heading": "Why it matters",
+      "text": "Never assume a tool is private; follow policy and check settings."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Further reading (background)",
+      "url": "https://www.nist.gov/itl/ai-risk-management-framework"
+    }
+  ]
+}

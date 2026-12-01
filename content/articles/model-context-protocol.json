@@ -1,0 +1,41 @@
+{
+  "slug": "model-context-protocol",
+  "title": "Model Context Protocol",
+  "category": "Learn",
+  "kind": "lesson",
+  "level": "Advanced",
+  "order": 24,
+  "date": "2026-11-30",
+  "tags": [
+    "ai literacy",
+    "advanced"
+  ],
+  "description": "MCP is an open protocol for connecting AI applications with external tools and context through standardized interfaces.",
+  "example": "An authorized client connects to a server offering a document search tool.",
+  "exercise": "Sketch client, server and approved resource, then label trust boundaries.",
+  "verify": "MCP does not automatically make tools safe; validate permissions and untrusted content.",
+  "sections": [
+    {
+      "heading": "The idea in plain English",
+      "text": "MCP is an open protocol for connecting AI applications with external tools and context through standardized interfaces."
+    },
+    {
+      "heading": "An everyday example",
+      "text": "An authorized client connects to a server offering a document search tool."
+    },
+    {
+      "heading": "Try it yourself",
+      "text": "Sketch client, server and approved resource, then label trust boundaries."
+    },
+    {
+      "heading": "Why it matters",
+      "text": "MCP does not automatically make tools safe; validate permissions and untrusted content."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Further reading (background)",
+      "url": "https://modelcontextprotocol.io/"
+    }
+  ]
+}

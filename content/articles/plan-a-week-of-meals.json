@@ -1,0 +1,44 @@
+{
+  "slug": "plan-a-week-of-meals",
+  "title": "Plan a week of meals",
+  "category": "Home",
+  "kind": "guide",
+  "level": "Beginner",
+  "date": "2026-11-30",
+  "tags": [
+    "home",
+    "practical"
+  ],
+  "description": "A five-day meal grid, grouped grocery list and leftover plan.",
+  "old": "Decide every evening what to cook and shop repeatedly.",
+  "scenario": "Two adults, two children; five dinners; $90 budget; one vegetarian night; 30 minutes per meal.",
+  "result": "A five-day meal grid, grouped grocery list and leftover plan.",
+  "verify": "Check actual store prices, food storage times and portion sizes.",
+  "next": "Ask for a Sunday prep checklist and swap meals around your calendar.",
+  "prompt": "Help me with this task: Plan a week of meals. Context: Two adults, two children; five dinners; $90 budget; one vegetarian night; 30 minutes per meal. Produce: A five-day meal grid, grouped grocery list and leftover plan. State assumptions and missing information. Do not invent facts; identify what needs independent verification.",
+  "tools": [
+    "ChatGPT",
+    "Claude",
+    "Gemini"
+  ],
+  "sections": [
+    {
+      "heading": "Start with a concrete situation",
+      "text": "Try this example: Two adults, two children; five dinners; $90 budget; one vegetarian night; 30 minutes per meal. Replace the sample details with your own non-sensitive information. The goal is not to let an assistant decide for you, but to turn the information into a useful first draft."
+    },
+    {
+      "heading": "Make the result usable",
+      "text": "Ask for a five-day meal grid, grouped grocery list and leftover plan. If the first answer is too broad, specify your available time, format and non-negotiable constraints. Compare the revised output with your original objective."
+    },
+    {
+      "heading": "A useful next step",
+      "text": "Ask for a Sunday prep checklist and swap meals around your calendar."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Google AI learning resources",
+      "url": "https://ai.google/learn-ai-skills/"
+    }
+  ]
+}

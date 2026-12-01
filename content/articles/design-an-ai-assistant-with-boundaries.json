@@ -1,0 +1,44 @@
+{
+  "slug": "design-an-ai-assistant-with-boundaries",
+  "title": "Design an AI assistant with boundaries",
+  "category": "Innovation",
+  "kind": "guide",
+  "level": "Beginner",
+  "date": "2026-11-30",
+  "tags": [
+    "innovation",
+    "practical"
+  ],
+  "description": "A role definition, trusted sources, escalation rules and five test scenarios.",
+  "old": "Give a chatbot a vague role and expect reliable results.",
+  "scenario": "An assistant that drafts answers to common community library questions from approved material.",
+  "result": "A role definition, trusted sources, escalation rules and five test scenarios.",
+  "verify": "Ensure the assistant cites sources, refuses unsupported answers and does not expose private data.",
+  "next": "Measure whether test answers are correct before granting new capabilities.",
+  "prompt": "Help me with this task: Design an AI assistant with boundaries. Context: An assistant that drafts answers to common community library questions from approved material. Produce: A role definition, trusted sources, escalation rules and five test scenarios. State assumptions and missing information. Do not invent facts; identify what needs independent verification.",
+  "tools": [
+    "ChatGPT",
+    "Claude",
+    "Gemini"
+  ],
+  "sections": [
+    {
+      "heading": "Start with a concrete situation",
+      "text": "Try this example: An assistant that drafts answers to common community library questions from approved material. Replace the sample details with your own non-sensitive information. The goal is not to let an assistant decide for you, but to turn the information into a useful first draft."
+    },
+    {
+      "heading": "Make the result usable",
+      "text": "Ask for a role definition, trusted sources, escalation rules and five test scenarios. If the first answer is too broad, specify your available time, format and non-negotiable constraints. Compare the revised output with your original objective."
+    },
+    {
+      "heading": "A useful next step",
+      "text": "Measure whether test answers are correct before granting new capabilities."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Google AI learning resources",
+      "url": "https://ai.google/learn-ai-skills/"
+    }
+  ]
+}

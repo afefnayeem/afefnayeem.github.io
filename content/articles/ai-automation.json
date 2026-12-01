@@ -1,0 +1,41 @@
+{
+  "slug": "ai-automation",
+  "title": "AI automation",
+  "category": "Learn",
+  "kind": "lesson",
+  "level": "Advanced",
+  "order": 25,
+  "date": "2026-11-30",
+  "tags": [
+    "ai literacy",
+    "advanced"
+  ],
+  "description": "Automation runs repeatable steps from a trigger; AI can help with uncertain tasks such as classification or drafting.",
+  "example": "A scheduled workflow collects reports, drafts a summary and requests approval.",
+  "exercise": "Map trigger, input, transformation, review and output.",
+  "verify": "Use deterministic rules when possible and handle duplicates, failures and costs.",
+  "sections": [
+    {
+      "heading": "The idea in plain English",
+      "text": "Automation runs repeatable steps from a trigger; AI can help with uncertain tasks such as classification or drafting."
+    },
+    {
+      "heading": "An everyday example",
+      "text": "A scheduled workflow collects reports, drafts a summary and requests approval."
+    },
+    {
+      "heading": "Try it yourself",
+      "text": "Map trigger, input, transformation, review and output."
+    },
+    {
+      "heading": "Why it matters",
+      "text": "Use deterministic rules when possible and handle duplicates, failures and costs."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Further reading (background)",
+      "url": "https://www.nist.gov/itl/ai-risk-management-framework"
+    }
+  ]
+}

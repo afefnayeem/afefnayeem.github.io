@@ -1,0 +1,41 @@
+{
+  "slug": "prompt-engineering",
+  "title": "Prompt engineering",
+  "category": "Learn",
+  "kind": "lesson",
+  "level": "Practical",
+  "order": 18,
+  "date": "2026-11-30",
+  "tags": [
+    "ai literacy",
+    "practical"
+  ],
+  "description": "Prompt engineering means designing instructions and context to improve outputs for a task.",
+  "example": "Instead of saying write something, specify audience, purpose, constraints and format.",
+  "exercise": "Use the prompt builder to add an audience and an example output.",
+  "verify": "Better instructions improve odds but do not guarantee correctness.",
+  "sections": [
+    {
+      "heading": "The idea in plain English",
+      "text": "Prompt engineering means designing instructions and context to improve outputs for a task."
+    },
+    {
+      "heading": "An everyday example",
+      "text": "Instead of saying write something, specify audience, purpose, constraints and format."
+    },
+    {
+      "heading": "Try it yourself",
+      "text": "Use the prompt builder to add an audience and an example output."
+    },
+    {
+      "heading": "Why it matters",
+      "text": "Better instructions improve odds but do not guarantee correctness."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Further reading (background)",
+      "url": "https://www.nist.gov/itl/ai-risk-management-framework"
+    }
+  ]
+}

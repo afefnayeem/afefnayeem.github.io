@@ -1,0 +1,44 @@
+{
+  "slug": "find-your-first-automation-opportunity",
+  "title": "Find your first automation opportunity",
+  "category": "Innovation",
+  "kind": "guide",
+  "level": "Beginner",
+  "date": "2026-11-30",
+  "tags": [
+    "innovation",
+    "practical"
+  ],
+  "description": "A trigger, inputs, transformation, draft output and human approval step.",
+  "old": "Automate a complicated process before understanding it.",
+  "scenario": "Every Friday, gather three project status updates and assemble a summary.",
+  "result": "A trigger, inputs, transformation, draft output and human approval step.",
+  "verify": "Confirm permissions and never send messages or modify records automatically without appropriate controls.",
+  "next": "Test with fictional input and log exceptions before expanding.",
+  "prompt": "Help me with this task: Find your first automation opportunity. Context: Every Friday, gather three project status updates and assemble a summary. Produce: A trigger, inputs, transformation, draft output and human approval step. State assumptions and missing information. Do not invent facts; identify what needs independent verification.",
+  "tools": [
+    "ChatGPT",
+    "Claude",
+    "Gemini"
+  ],
+  "sections": [
+    {
+      "heading": "Start with a concrete situation",
+      "text": "Try this example: Every Friday, gather three project status updates and assemble a summary. Replace the sample details with your own non-sensitive information. The goal is not to let an assistant decide for you, but to turn the information into a useful first draft."
+    },
+    {
+      "heading": "Make the result usable",
+      "text": "Ask for a trigger, inputs, transformation, draft output and human approval step. If the first answer is too broad, specify your available time, format and non-negotiable constraints. Compare the revised output with your original objective."
+    },
+    {
+      "heading": "A useful next step",
+      "text": "Test with fictional input and log exceptions before expanding."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Google AI learning resources",
+      "url": "https://ai.google/learn-ai-skills/"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "slug": "understand-a-confusing-bill",
+  "title": "Understand a confusing bill",
+  "category": "Finance",
+  "kind": "guide",
+  "level": "Beginner",
+  "date": "2026-11-30",
+  "tags": [
+    "finance",
+    "practical"
+  ],
+  "description": "A plain-language breakdown separating recurring and one-time charges.",
+  "old": "Search unfamiliar fee names individually.",
+  "scenario": "A redacted internet bill with base fee 60, equipment 10, tax 9.10 and a one-time fee 25.",
+  "result": "A plain-language breakdown separating recurring and one-time charges.",
+  "verify": "Confirm actual fee definitions and dispute instructions with the provider.",
+  "next": "Draft a neutral message asking the provider to explain the one-time charge.",
+  "prompt": "Help me with this task: Understand a confusing bill. Context: A redacted internet bill with base fee 60, equipment 10, tax 9.10 and a one-time fee 25. Produce: A plain-language breakdown separating recurring and one-time charges. State assumptions and missing information. Do not invent facts; identify what needs independent verification.",
+  "tools": [
+    "ChatGPT",
+    "Claude",
+    "Gemini"
+  ],
+  "sections": [
+    {
+      "heading": "Start with a concrete situation",
+      "text": "Try this example: A redacted internet bill with base fee 60, equipment 10, tax 9.10 and a one-time fee 25. Replace the sample details with your own non-sensitive information. The goal is not to let an assistant decide for you, but to turn the information into a useful first draft."
+    },
+    {
+      "heading": "Make the result usable",
+      "text": "Ask for a plain-language breakdown separating recurring and one-time charges. If the first answer is too broad, specify your available time, format and non-negotiable constraints. Compare the revised output with your original objective."
+    },
+    {
+      "heading": "A useful next step",
+      "text": "Draft a neutral message asking the provider to explain the one-time charge."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Google AI learning resources",
+      "url": "https://ai.google/learn-ai-skills/"
+    }
+  ]
+}

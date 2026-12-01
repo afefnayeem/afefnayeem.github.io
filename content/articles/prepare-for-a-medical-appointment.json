@@ -1,0 +1,44 @@
+{
+  "slug": "prepare-for-a-medical-appointment",
+  "title": "Prepare for a medical appointment",
+  "category": "Wellness",
+  "kind": "guide",
+  "level": "Beginner",
+  "date": "2026-11-30",
+  "tags": [
+    "wellness",
+    "practical"
+  ],
+  "description": "A concise symptom timeline and neutral questions for the clinician.",
+  "old": "Remember questions while sitting in the waiting room.",
+  "scenario": "Fictional example: recurring headaches, timing, duration, triggers and questions about medication.",
+  "result": "A concise symptom timeline and neutral questions for the clinician.",
+  "verify": "Do not ask AI to diagnose; urgent or severe symptoms require appropriate medical care.",
+  "next": "Print the timeline and update it with the clinician’s actual advice.",
+  "prompt": "Help me with this task: Prepare for a medical appointment. Context: Fictional example: recurring headaches, timing, duration, triggers and questions about medication. Produce: A concise symptom timeline and neutral questions for the clinician. State assumptions and missing information. Do not invent facts; identify what needs independent verification.",
+  "tools": [
+    "ChatGPT",
+    "Claude",
+    "Gemini"
+  ],
+  "sections": [
+    {
+      "heading": "Start with a concrete situation",
+      "text": "Try this example: Fictional example: recurring headaches, timing, duration, triggers and questions about medication. Replace the sample details with your own non-sensitive information. The goal is not to let an assistant decide for you, but to turn the information into a useful first draft."
+    },
+    {
+      "heading": "Make the result usable",
+      "text": "Ask for a concise symptom timeline and neutral questions for the clinician. If the first answer is too broad, specify your available time, format and non-negotiable constraints. Compare the revised output with your original objective."
+    },
+    {
+      "heading": "A useful next step",
+      "text": "Print the timeline and update it with the clinician’s actual advice."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Google AI learning resources",
+      "url": "https://ai.google/learn-ai-skills/"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "slug": "make-a-household-maintenance-calendar",
+  "title": "Make a household maintenance calendar",
+  "category": "Home",
+  "kind": "guide",
+  "level": "Beginner",
+  "date": "2026-11-30",
+  "tags": [
+    "home",
+    "practical"
+  ],
+  "description": "A seasonal checklist separating monthly checks from annual servicing.",
+  "old": "Remember chores only when something breaks.",
+  "scenario": "A two-storey home; winter climate; furnace, smoke alarms, gutters and garden.",
+  "result": "A seasonal checklist separating monthly checks from annual servicing.",
+  "verify": "Use manufacturer manuals and qualified tradespeople for electrical or gas work.",
+  "next": "Turn recurring tasks into calendar reminders after reviewing the dates.",
+  "prompt": "Help me with this task: Make a household maintenance calendar. Context: A two-storey home; winter climate; furnace, smoke alarms, gutters and garden. Produce: A seasonal checklist separating monthly checks from annual servicing. State assumptions and missing information. Do not invent facts; identify what needs independent verification.",
+  "tools": [
+    "ChatGPT",
+    "Claude",
+    "Gemini"
+  ],
+  "sections": [
+    {
+      "heading": "Start with a concrete situation",
+      "text": "Try this example: A two-storey home; winter climate; furnace, smoke alarms, gutters and garden. Replace the sample details with your own non-sensitive information. The goal is not to let an assistant decide for you, but to turn the information into a useful first draft."
+    },
+    {
+      "heading": "Make the result usable",
+      "text": "Ask for a seasonal checklist separating monthly checks from annual servicing. If the first answer is too broad, specify your available time, format and non-negotiable constraints. Compare the revised output with your original objective."
+    },
+    {
+      "heading": "A useful next step",
+      "text": "Turn recurring tasks into calendar reminders after reviewing the dates."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Google AI learning resources",
+      "url": "https://ai.google/learn-ai-skills/"
+    }
+  ]
+}

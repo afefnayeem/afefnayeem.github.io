@@ -1,0 +1,44 @@
+{
+  "slug": "make-a-packing-list-that-adapts",
+  "title": "Make a packing list that adapts",
+  "category": "Travel",
+  "kind": "guide",
+  "level": "Beginner",
+  "date": "2026-11-30",
+  "tags": [
+    "travel",
+    "practical"
+  ],
+  "description": "A categorized list with layers, laundry plan and essential documents reminder.",
+  "old": "Reuse the same generic list for every trip.",
+  "scenario": "Seven days, cool rainy weather, carry-on only, laundry available on day four.",
+  "result": "A categorized list with layers, laundry plan and essential documents reminder.",
+  "verify": "Verify airline baggage, liquid rules and weather; keep document numbers private.",
+  "next": "Ask for separate lists for each traveler and a departure-day checklist.",
+  "prompt": "Help me with this task: Make a packing list that adapts. Context: Seven days, cool rainy weather, carry-on only, laundry available on day four. Produce: A categorized list with layers, laundry plan and essential documents reminder. State assumptions and missing information. Do not invent facts; identify what needs independent verification.",
+  "tools": [
+    "ChatGPT",
+    "Claude",
+    "Gemini"
+  ],
+  "sections": [
+    {
+      "heading": "Start with a concrete situation",
+      "text": "Try this example: Seven days, cool rainy weather, carry-on only, laundry available on day four. Replace the sample details with your own non-sensitive information. The goal is not to let an assistant decide for you, but to turn the information into a useful first draft."
+    },
+    {
+      "heading": "Make the result usable",
+      "text": "Ask for a categorized list with layers, laundry plan and essential documents reminder. If the first answer is too broad, specify your available time, format and non-negotiable constraints. Compare the revised output with your original objective."
+    },
+    {
+      "heading": "A useful next step",
+      "text": "Ask for separate lists for each traveler and a departure-day checklist."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Google AI learning resources",
+      "url": "https://ai.google/learn-ai-skills/"
+    }
+  ]
+}

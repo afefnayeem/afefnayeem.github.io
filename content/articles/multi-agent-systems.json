@@ -1,0 +1,41 @@
+{
+  "slug": "multi-agent-systems",
+  "title": "Multi-agent systems",
+  "category": "Learn",
+  "kind": "lesson",
+  "level": "Advanced",
+  "order": 22,
+  "date": "2026-11-30",
+  "tags": [
+    "ai literacy",
+    "advanced"
+  ],
+  "description": "Multi-agent systems coordinate multiple components or agents with distinct responsibilities.",
+  "example": "A drafting agent and a reviewing agent exchange an answer and a critique.",
+  "exercise": "Give each agent a role, communication format and stopping rule.",
+  "verify": "Agents can reinforce each other’s errors; independent verification remains necessary.",
+  "sections": [
+    {
+      "heading": "The idea in plain English",
+      "text": "Multi-agent systems coordinate multiple components or agents with distinct responsibilities."
+    },
+    {
+      "heading": "An everyday example",
+      "text": "A drafting agent and a reviewing agent exchange an answer and a critique."
+    },
+    {
+      "heading": "Try it yourself",
+      "text": "Give each agent a role, communication format and stopping rule."
+    },
+    {
+      "heading": "Why it matters",
+      "text": "Agents can reinforce each other’s errors; independent verification remains necessary."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Further reading (background)",
+      "url": "https://www.nist.gov/itl/ai-risk-management-framework"
+    }
+  ]
+}

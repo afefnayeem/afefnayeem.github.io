@@ -1,0 +1,44 @@
+{
+  "slug": "build-a-household-budget",
+  "title": "Build a household budget",
+  "category": "Finance",
+  "kind": "guide",
+  "level": "Beginner",
+  "date": "2026-11-30",
+  "tags": [
+    "finance",
+    "practical"
+  ],
+  "description": "A category table, $900 remaining before other costs, and questions about missing expenses.",
+  "old": "Manually total scattered bills and guess what remains.",
+  "scenario": "Monthly take-home 4200; housing 1500; groceries 650; transport 400; utilities 250; savings goal 500; fictional numbers.",
+  "result": "A category table, $900 remaining before other costs, and questions about missing expenses.",
+  "verify": "Recalculate totals, include irregular expenses and never paste account identifiers.",
+  "next": "Compare a conservative scenario with higher grocery and utility costs.",
+  "prompt": "Help me with this task: Build a household budget. Context: Monthly take-home 4200; housing 1500; groceries 650; transport 400; utilities 250; savings goal 500; fictional numbers. Produce: A category table, $900 remaining before other costs, and questions about missing expenses. State assumptions and missing information. Do not invent facts; identify what needs independent verification.",
+  "tools": [
+    "ChatGPT",
+    "Claude",
+    "Gemini"
+  ],
+  "sections": [
+    {
+      "heading": "Start with a concrete situation",
+      "text": "Try this example: Monthly take-home 4200; housing 1500; groceries 650; transport 400; utilities 250; savings goal 500; fictional numbers. Replace the sample details with your own non-sensitive information. The goal is not to let an assistant decide for you, but to turn the information into a useful first draft."
+    },
+    {
+      "heading": "Make the result usable",
+      "text": "Ask for a category table, $900 remaining before other costs, and questions about missing expenses. If the first answer is too broad, specify your available time, format and non-negotiable constraints. Compare the revised output with your original objective."
+    },
+    {
+      "heading": "A useful next step",
+      "text": "Compare a conservative scenario with higher grocery and utility costs."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Google AI learning resources",
+      "url": "https://ai.google/learn-ai-skills/"
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "slug": "ai-versus-traditional-software",
+  "title": "AI versus traditional software",
+  "category": "Learn",
+  "kind": "lesson",
+  "level": "Beginner",
+  "order": 3,
+  "date": "2026-11-30",
+  "tags": [
+    "ai literacy",
+    "beginner"
+  ],
+  "description": "Traditional programs commonly implement explicit rules; learned models infer patterns from examples. Many products combine both.",
+  "example": "A tax calculator applies rules while a document classifier estimates a label from patterns.",
+  "exercise": "Design a rule to classify emails, then consider ambiguous examples.",
+  "verify": "Learned predictions still require validation and ordinary software controls.",
+  "sections": [
+    {
+      "heading": "The idea in plain English",
+      "text": "Traditional programs commonly implement explicit rules; learned models infer patterns from examples. Many products combine both."
+    },
+    {
+      "heading": "An everyday example",
+      "text": "A tax calculator applies rules while a document classifier estimates a label from patterns."
+    },
+    {
+      "heading": "Try it yourself",
+      "text": "Design a rule to classify emails, then consider ambiguous examples."
+    },
+    {
+      "heading": "Why it matters",
+      "text": "Learned predictions still require validation and ordinary software controls."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Further reading (background)",
+      "url": "https://learn.microsoft.com/en-us/training/modules/explore-ai-basics/"
+    }
+  ]
+}

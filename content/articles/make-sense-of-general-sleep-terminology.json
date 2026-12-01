@@ -1,0 +1,44 @@
+{
+  "slug": "make-sense-of-general-sleep-terminology",
+  "title": "Make sense of general sleep terminology",
+  "category": "Wellness",
+  "kind": "guide",
+  "level": "Beginner",
+  "date": "2026-11-30",
+  "tags": [
+    "wellness",
+    "practical"
+  ],
+  "description": "A simple glossary and questions to ask a healthcare professional.",
+  "old": "Search technical words without knowing which matter.",
+  "scenario": "Explain sleep stages, sleep duration and sleep regularity to a beginner.",
+  "result": "A simple glossary and questions to ask a healthcare professional.",
+  "verify": "AI cannot interpret an individual sleep disorder or replace clinical advice.",
+  "next": "Keep a basic sleep diary to discuss with a clinician if concerns persist.",
+  "prompt": "Help me with this task: Make sense of general sleep terminology. Context: Explain sleep stages, sleep duration and sleep regularity to a beginner. Produce: A simple glossary and questions to ask a healthcare professional. State assumptions and missing information. Do not invent facts; identify what needs independent verification.",
+  "tools": [
+    "ChatGPT",
+    "Claude",
+    "Gemini"
+  ],
+  "sections": [
+    {
+      "heading": "Start with a concrete situation",
+      "text": "Try this example: Explain sleep stages, sleep duration and sleep regularity to a beginner. Replace the sample details with your own non-sensitive information. The goal is not to let an assistant decide for you, but to turn the information into a useful first draft."
+    },
+    {
+      "heading": "Make the result usable",
+      "text": "Ask for a simple glossary and questions to ask a healthcare professional. If the first answer is too broad, specify your available time, format and non-negotiable constraints. Compare the revised output with your original objective."
+    },
+    {
+      "heading": "A useful next step",
+      "text": "Keep a basic sleep diary to discuss with a clinician if concerns persist."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Google AI learning resources",
+      "url": "https://ai.google/learn-ai-skills/"
+    }
+  ]
+}

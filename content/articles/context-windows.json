@@ -1,0 +1,41 @@
+{
+  "slug": "context-windows",
+  "title": "Context windows",
+  "category": "Learn",
+  "kind": "lesson",
+  "level": "Practical",
+  "order": 12,
+  "date": "2026-11-30",
+  "tags": [
+    "ai literacy",
+    "practical"
+  ],
+  "description": "A context window limits how much tokenized information a model can process in one request, including output constraints where applicable.",
+  "example": "A long conversation may exceed the amount of information the model can use at once.",
+  "exercise": "Summarize a long fictional note and compare the summary with the original.",
+  "verify": "A large window does not guarantee perfect recall of every detail.",
+  "sections": [
+    {
+      "heading": "The idea in plain English",
+      "text": "A context window limits how much tokenized information a model can process in one request, including output constraints where applicable."
+    },
+    {
+      "heading": "An everyday example",
+      "text": "A long conversation may exceed the amount of information the model can use at once."
+    },
+    {
+      "heading": "Try it yourself",
+      "text": "Summarize a long fictional note and compare the summary with the original."
+    },
+    {
+      "heading": "Why it matters",
+      "text": "A large window does not guarantee perfect recall of every detail."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Further reading (background)",
+      "url": "https://course.elementsofai.com/"
+    }
+  ]
+}

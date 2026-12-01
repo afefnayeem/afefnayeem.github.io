@@ -1,0 +1,41 @@
+{
+  "slug": "ai-memory",
+  "title": "AI memory",
+  "category": "Learn",
+  "kind": "lesson",
+  "level": "Advanced",
+  "order": 23,
+  "date": "2026-11-30",
+  "tags": [
+    "ai literacy",
+    "advanced"
+  ],
+  "description": "AI applications may store and retrieve information across interactions; memory is separate from a model’s learned parameters.",
+  "example": "A preference store may retrieve a user’s chosen writing tone for a later request.",
+  "exercise": "List information useful to remember and information that should never be stored.",
+  "verify": "Review retention, access, deletion and consent settings before sharing personal data.",
+  "sections": [
+    {
+      "heading": "The idea in plain English",
+      "text": "AI applications may store and retrieve information across interactions; memory is separate from a model’s learned parameters."
+    },
+    {
+      "heading": "An everyday example",
+      "text": "A preference store may retrieve a user’s chosen writing tone for a later request."
+    },
+    {
+      "heading": "Try it yourself",
+      "text": "List information useful to remember and information that should never be stored."
+    },
+    {
+      "heading": "Why it matters",
+      "text": "Review retention, access, deletion and consent settings before sharing personal data."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Further reading (background)",
+      "url": "https://www.nist.gov/itl/ai-risk-management-framework"
+    }
+  ]
+}

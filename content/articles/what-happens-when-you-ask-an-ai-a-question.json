@@ -1,0 +1,41 @@
+{
+  "slug": "what-happens-when-you-ask-an-ai-a-question",
+  "title": "What happens when you ask an AI a question?",
+  "category": "Learn",
+  "kind": "lesson",
+  "level": "Advanced",
+  "order": 31,
+  "date": "2026-11-30",
+  "tags": [
+    "ai literacy",
+    "advanced"
+  ],
+  "description": "An application builds context, tokenizes text, runs model inference, may call tools and converts output tokens back into text.",
+  "example": "A recipe request becomes numerical inputs and a sequence of predicted output tokens.",
+  "exercise": "Use the interactive pipeline and identify where sources or tools might enter.",
+  "verify": "Implementations vary; the diagram is a conceptual model, not a disclosure of a specific service.",
+  "sections": [
+    {
+      "heading": "The idea in plain English",
+      "text": "An application builds context, tokenizes text, runs model inference, may call tools and converts output tokens back into text."
+    },
+    {
+      "heading": "An everyday example",
+      "text": "A recipe request becomes numerical inputs and a sequence of predicted output tokens."
+    },
+    {
+      "heading": "Try it yourself",
+      "text": "Use the interactive pipeline and identify where sources or tools might enter."
+    },
+    {
+      "heading": "Why it matters",
+      "text": "Implementations vary; the diagram is a conceptual model, not a disclosure of a specific service."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Further reading (background)",
+      "url": "https://www.nist.gov/itl/ai-risk-management-framework"
+    }
+  ]
+}

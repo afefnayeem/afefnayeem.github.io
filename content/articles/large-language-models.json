@@ -1,0 +1,41 @@
+{
+  "slug": "large-language-models",
+  "title": "Large language models",
+  "category": "Learn",
+  "kind": "lesson",
+  "level": "Beginner",
+  "order": 7,
+  "date": "2026-11-30",
+  "tags": [
+    "ai literacy",
+    "beginner"
+  ],
+  "description": "An LLM is a neural model trained on language-related data, commonly learning to predict tokens from context.",
+  "example": "A model completes a sentence about a picnic, choosing words according to learned probabilities.",
+  "exercise": "Provide an incomplete sentence and think of three plausible continuations.",
+  "verify": "A plausible continuation is not a verified fact.",
+  "sections": [
+    {
+      "heading": "The idea in plain English",
+      "text": "An LLM is a neural model trained on language-related data, commonly learning to predict tokens from context."
+    },
+    {
+      "heading": "An everyday example",
+      "text": "A model completes a sentence about a picnic, choosing words according to learned probabilities."
+    },
+    {
+      "heading": "Try it yourself",
+      "text": "Provide an incomplete sentence and think of three plausible continuations."
+    },
+    {
+      "heading": "Why it matters",
+      "text": "A plausible continuation is not a verified fact."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Further reading (background)",
+      "url": "https://learn.microsoft.com/en-us/training/modules/explore-ai-basics/"
+    }
+  ]
+}

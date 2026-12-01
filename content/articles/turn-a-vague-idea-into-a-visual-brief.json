@@ -1,0 +1,44 @@
+{
+  "slug": "turn-a-vague-idea-into-a-visual-brief",
+  "title": "Turn a vague idea into a visual brief",
+  "category": "Creativity",
+  "kind": "guide",
+  "level": "Beginner",
+  "date": "2026-11-30",
+  "tags": [
+    "creativity",
+    "practical"
+  ],
+  "description": "A visual brief with composition, palette, lighting and three variations.",
+  "old": "Try random image prompts and hope for a good result.",
+  "scenario": "A calm botanical poster for a reading corner; warm paper, ink lines, sage accent; no text.",
+  "result": "A visual brief with composition, palette, lighting and three variations.",
+  "verify": "Check image rights and avoid copying a living artist’s distinctive style or using private likenesses without permission.",
+  "next": "Refine only one visual variable at a time to compare results.",
+  "prompt": "Help me with this task: Turn a vague idea into a visual brief. Context: A calm botanical poster for a reading corner; warm paper, ink lines, sage accent; no text. Produce: A visual brief with composition, palette, lighting and three variations. State assumptions and missing information. Do not invent facts; identify what needs independent verification.",
+  "tools": [
+    "ChatGPT",
+    "Claude",
+    "Gemini"
+  ],
+  "sections": [
+    {
+      "heading": "Start with a concrete situation",
+      "text": "Try this example: A calm botanical poster for a reading corner; warm paper, ink lines, sage accent; no text. Replace the sample details with your own non-sensitive information. The goal is not to let an assistant decide for you, but to turn the information into a useful first draft."
+    },
+    {
+      "heading": "Make the result usable",
+      "text": "Ask for a visual brief with composition, palette, lighting and three variations. If the first answer is too broad, specify your available time, format and non-negotiable constraints. Compare the revised output with your original objective."
+    },
+    {
+      "heading": "A useful next step",
+      "text": "Refine only one visual variable at a time to compare results."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Google AI learning resources",
+      "url": "https://ai.google/learn-ai-skills/"
+    }
+  ]
+}

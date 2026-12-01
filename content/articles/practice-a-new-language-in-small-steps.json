@@ -1,0 +1,44 @@
+{
+  "slug": "practice-a-new-language-in-small-steps",
+  "title": "Practice a new language in small steps",
+  "category": "Education",
+  "kind": "guide",
+  "level": "Beginner",
+  "date": "2026-11-30",
+  "tags": [
+    "education",
+    "practical"
+  ],
+  "description": "A short role-play with simple phrases, translations and gentle corrections.",
+  "old": "Memorize a vocabulary list without context.",
+  "scenario": "Beginner French; ordering at a cafe; five minutes; corrections after each answer.",
+  "result": "A short role-play with simple phrases, translations and gentle corrections.",
+  "verify": "Check regional phrasing and pronunciation with a reliable dictionary or teacher.",
+  "next": "Repeat the conversation with one new constraint, such as a food allergy.",
+  "prompt": "Help me with this task: Practice a new language in small steps. Context: Beginner French; ordering at a cafe; five minutes; corrections after each answer. Produce: A short role-play with simple phrases, translations and gentle corrections. State assumptions and missing information. Do not invent facts; identify what needs independent verification.",
+  "tools": [
+    "ChatGPT",
+    "Claude",
+    "Gemini"
+  ],
+  "sections": [
+    {
+      "heading": "Start with a concrete situation",
+      "text": "Try this example: Beginner French; ordering at a cafe; five minutes; corrections after each answer. Replace the sample details with your own non-sensitive information. The goal is not to let an assistant decide for you, but to turn the information into a useful first draft."
+    },
+    {
+      "heading": "Make the result usable",
+      "text": "Ask for a short role-play with simple phrases, translations and gentle corrections. If the first answer is too broad, specify your available time, format and non-negotiable constraints. Compare the revised output with your original objective."
+    },
+    {
+      "heading": "A useful next step",
+      "text": "Repeat the conversation with one new constraint, such as a food allergy."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Google AI learning resources",
+      "url": "https://ai.google/learn-ai-skills/"
+    }
+  ]
+}

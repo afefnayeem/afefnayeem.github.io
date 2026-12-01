@@ -1,0 +1,41 @@
+{
+  "slug": "a-short-history-of-ai",
+  "title": "A short history of AI",
+  "category": "Learn",
+  "kind": "lesson",
+  "level": "Beginner",
+  "order": 2,
+  "date": "2026-11-30",
+  "tags": [
+    "ai literacy",
+    "beginner"
+  ],
+  "description": "AI has developed through symbolic rules, statistical learning, neural networks and generative models; these approaches still coexist.",
+  "example": "Early expert systems applied rules; modern language models learn statistical patterns from data.",
+  "exercise": "Place rule-based systems, machine learning and generative AI on a conceptual timeline.",
+  "verify": "Progress has not been linear and no single date marks the invention of AI.",
+  "sections": [
+    {
+      "heading": "The idea in plain English",
+      "text": "AI has developed through symbolic rules, statistical learning, neural networks and generative models; these approaches still coexist."
+    },
+    {
+      "heading": "An everyday example",
+      "text": "Early expert systems applied rules; modern language models learn statistical patterns from data."
+    },
+    {
+      "heading": "Try it yourself",
+      "text": "Place rule-based systems, machine learning and generative AI on a conceptual timeline."
+    },
+    {
+      "heading": "Why it matters",
+      "text": "Progress has not been linear and no single date marks the invention of AI."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Further reading (background)",
+      "url": "https://learn.microsoft.com/en-us/training/modules/explore-ai-basics/"
+    }
+  ]
+}

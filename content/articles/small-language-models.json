@@ -1,0 +1,41 @@
+{
+  "slug": "small-language-models",
+  "title": "Small language models",
+  "category": "Learn",
+  "kind": "lesson",
+  "level": "Beginner",
+  "order": 8,
+  "date": "2026-11-30",
+  "tags": [
+    "ai literacy",
+    "beginner"
+  ],
+  "description": "Smaller language models generally have fewer parameters than larger ones and can offer lower resource requirements.",
+  "example": "A compact model might classify support messages on a device.",
+  "exercise": "Compare a narrow classification task with a complex multi-document analysis.",
+  "verify": "Size alone does not determine quality; benchmark the actual task.",
+  "sections": [
+    {
+      "heading": "The idea in plain English",
+      "text": "Smaller language models generally have fewer parameters than larger ones and can offer lower resource requirements."
+    },
+    {
+      "heading": "An everyday example",
+      "text": "A compact model might classify support messages on a device."
+    },
+    {
+      "heading": "Try it yourself",
+      "text": "Compare a narrow classification task with a complex multi-document analysis."
+    },
+    {
+      "heading": "Why it matters",
+      "text": "Size alone does not determine quality; benchmark the actual task."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Further reading (background)",
+      "url": "https://learn.microsoft.com/en-us/training/modules/explore-ai-basics/"
+    }
+  ]
+}

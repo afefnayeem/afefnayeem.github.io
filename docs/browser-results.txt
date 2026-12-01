@@ -1,0 +1,9 @@
+Desktop: light default, dark toggle, animation CSS, pause, hover menu.
+Search and category filter.
+Budget calculator 4200 - 3300 = 900.
+All 17 tool forms produce output with sample inputs (not exhaustive correctness tests).
+Lesson diagram interaction and guide render.
+390px viewport: no horizontal overflow, mobile menu and category expansion.
+768px viewport: no horizontal overflow, mobile menu and category expansion.
+Page errors: []
+Direct file and localhost navigation blocked by environment policy. Tests used inlined assets and set_content; real navigation, storage persistence and clipboard were not verified.

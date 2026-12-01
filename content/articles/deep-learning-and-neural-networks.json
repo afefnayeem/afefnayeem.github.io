@@ -1,0 +1,41 @@
+{
+  "slug": "deep-learning-and-neural-networks",
+  "title": "Deep learning and neural networks",
+  "category": "Learn",
+  "kind": "lesson",
+  "level": "Beginner",
+  "order": 5,
+  "date": "2026-11-30",
+  "tags": [
+    "ai literacy",
+    "beginner"
+  ],
+  "description": "Neural networks transform numerical inputs through layers of learned weights; deep learning uses multiple layers.",
+  "example": "A vision model may learn simple edges in early layers and more complex patterns later.",
+  "exercise": "Sketch input, hidden layers and output for an image classifier.",
+  "verify": "The brain analogy is limited; artificial neurons are mathematical operations.",
+  "sections": [
+    {
+      "heading": "The idea in plain English",
+      "text": "Neural networks transform numerical inputs through layers of learned weights; deep learning uses multiple layers."
+    },
+    {
+      "heading": "An everyday example",
+      "text": "A vision model may learn simple edges in early layers and more complex patterns later."
+    },
+    {
+      "heading": "Try it yourself",
+      "text": "Sketch input, hidden layers and output for an image classifier."
+    },
+    {
+      "heading": "Why it matters",
+      "text": "The brain analogy is limited; artificial neurons are mathematical operations."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Further reading (background)",
+      "url": "https://learn.microsoft.com/en-us/training/modules/explore-ai-basics/"
+    }
+  ]
+}

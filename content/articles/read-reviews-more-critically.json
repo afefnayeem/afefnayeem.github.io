@@ -1,0 +1,44 @@
+{
+  "slug": "read-reviews-more-critically",
+  "title": "Read reviews more critically",
+  "category": "Shopping",
+  "kind": "guide",
+  "level": "Beginner",
+  "date": "2026-11-30",
+  "tags": [
+    "shopping",
+    "practical"
+  ],
+  "description": "A summary of recurring themes, sample limitations and contradictory claims.",
+  "old": "Scan the first few five-star reviews.",
+  "scenario": "An anonymized sample of ten reviews for a blender with comments on noise and durability.",
+  "result": "A summary of recurring themes, sample limitations and contradictory claims.",
+  "verify": "Reviews may be fake or unrepresentative; check verified independent tests and warranty terms.",
+  "next": "Create a shortlist of questions for the retailer before buying.",
+  "prompt": "Help me with this task: Read reviews more critically. Context: An anonymized sample of ten reviews for a blender with comments on noise and durability. Produce: A summary of recurring themes, sample limitations and contradictory claims. State assumptions and missing information. Do not invent facts; identify what needs independent verification.",
+  "tools": [
+    "ChatGPT",
+    "Claude",
+    "Gemini"
+  ],
+  "sections": [
+    {
+      "heading": "Start with a concrete situation",
+      "text": "Try this example: An anonymized sample of ten reviews for a blender with comments on noise and durability. Replace the sample details with your own non-sensitive information. The goal is not to let an assistant decide for you, but to turn the information into a useful first draft."
+    },
+    {
+      "heading": "Make the result usable",
+      "text": "Ask for a summary of recurring themes, sample limitations and contradictory claims. If the first answer is too broad, specify your available time, format and non-negotiable constraints. Compare the revised output with your original objective."
+    },
+    {
+      "heading": "A useful next step",
+      "text": "Create a shortlist of questions for the retailer before buying."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Google AI learning resources",
+      "url": "https://ai.google/learn-ai-skills/"
+    }
+  ]
+}

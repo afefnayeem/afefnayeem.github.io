@@ -1,0 +1,41 @@
+{
+  "slug": "machine-learning",
+  "title": "Machine learning",
+  "category": "Learn",
+  "kind": "lesson",
+  "level": "Beginner",
+  "order": 4,
+  "date": "2026-11-30",
+  "tags": [
+    "ai literacy",
+    "beginner"
+  ],
+  "description": "Machine learning fits a model using examples to improve performance on a defined task.",
+  "example": "A model sees labeled pictures of cats and dogs and predicts labels for new images.",
+  "exercise": "Make a small table of training examples and hold out two for testing.",
+  "verify": "Good training performance is not proof of generalization.",
+  "sections": [
+    {
+      "heading": "The idea in plain English",
+      "text": "Machine learning fits a model using examples to improve performance on a defined task."
+    },
+    {
+      "heading": "An everyday example",
+      "text": "A model sees labeled pictures of cats and dogs and predicts labels for new images."
+    },
+    {
+      "heading": "Try it yourself",
+      "text": "Make a small table of training examples and hold out two for testing."
+    },
+    {
+      "heading": "Why it matters",
+      "text": "Good training performance is not proof of generalization."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Further reading (background)",
+      "url": "https://learn.microsoft.com/en-us/training/modules/explore-ai-basics/"
+    }
+  ]
+}

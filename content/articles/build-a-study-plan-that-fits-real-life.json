@@ -1,0 +1,44 @@
+{
+  "slug": "build-a-study-plan-that-fits-real-life",
+  "title": "Build a study plan that fits real life",
+  "category": "Education",
+  "kind": "guide",
+  "level": "Beginner",
+  "date": "2026-11-30",
+  "tags": [
+    "education",
+    "practical"
+  ],
+  "description": "A schedule with retrieval practice, worked examples and two review checkpoints.",
+  "old": "Read chapters in order until the exam.",
+  "scenario": "An exam in 14 days, 40 minutes on weekdays, weak topics in algebra and graphs.",
+  "result": "A schedule with retrieval practice, worked examples and two review checkpoints.",
+  "verify": "Compare the topics against the actual syllabus and answer key.",
+  "next": "Adjust the next week based on which questions you missed.",
+  "prompt": "Help me with this task: Build a study plan that fits real life. Context: An exam in 14 days, 40 minutes on weekdays, weak topics in algebra and graphs. Produce: A schedule with retrieval practice, worked examples and two review checkpoints. State assumptions and missing information. Do not invent facts; identify what needs independent verification.",
+  "tools": [
+    "ChatGPT",
+    "Claude",
+    "Gemini"
+  ],
+  "sections": [
+    {
+      "heading": "Start with a concrete situation",
+      "text": "Try this example: An exam in 14 days, 40 minutes on weekdays, weak topics in algebra and graphs. Replace the sample details with your own non-sensitive information. The goal is not to let an assistant decide for you, but to turn the information into a useful first draft."
+    },
+    {
+      "heading": "Make the result usable",
+      "text": "Ask for a schedule with retrieval practice, worked examples and two review checkpoints. If the first answer is too broad, specify your available time, format and non-negotiable constraints. Compare the revised output with your original objective."
+    },
+    {
+      "heading": "A useful next step",
+      "text": "Adjust the next week based on which questions you missed."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Google AI learning resources",
+      "url": "https://ai.google/learn-ai-skills/"
+    }
+  ]
+}

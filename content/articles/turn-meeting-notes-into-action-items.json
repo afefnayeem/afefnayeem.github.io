@@ -1,0 +1,44 @@
+{
+  "slug": "turn-meeting-notes-into-action-items",
+  "title": "Turn meeting notes into action items",
+  "category": "Work",
+  "kind": "guide",
+  "level": "Beginner",
+  "date": "2026-11-30",
+  "tags": [
+    "work",
+    "practical"
+  ],
+  "description": "A table of actions, owners, due dates and open questions.",
+  "old": "Read the entire transcript to find decisions.",
+  "scenario": "Fictional notes: Maya will draft the schedule Tuesday; budget approval pending; next meeting Thursday.",
+  "result": "A table of actions, owners, due dates and open questions.",
+  "verify": "Do not treat tentative ideas as decisions; confirm ownership with participants.",
+  "next": "Reuse the table at the next meeting and mark completed items.",
+  "prompt": "Help me with this task: Turn meeting notes into action items. Context: Fictional notes: Maya will draft the schedule Tuesday; budget approval pending; next meeting Thursday. Produce: A table of actions, owners, due dates and open questions. State assumptions and missing information. Do not invent facts; identify what needs independent verification.",
+  "tools": [
+    "ChatGPT",
+    "Claude",
+    "Gemini"
+  ],
+  "sections": [
+    {
+      "heading": "Start with a concrete situation",
+      "text": "Try this example: Fictional notes: Maya will draft the schedule Tuesday; budget approval pending; next meeting Thursday. Replace the sample details with your own non-sensitive information. The goal is not to let an assistant decide for you, but to turn the information into a useful first draft."
+    },
+    {
+      "heading": "Make the result usable",
+      "text": "Ask for a table of actions, owners, due dates and open questions. If the first answer is too broad, specify your available time, format and non-negotiable constraints. Compare the revised output with your original objective."
+    },
+    {
+      "heading": "A useful next step",
+      "text": "Reuse the table at the next meeting and mark completed items."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Google AI learning resources",
+      "url": "https://ai.google/learn-ai-skills/"
+    }
+  ]
+}

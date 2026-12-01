@@ -1,0 +1,41 @@
+{
+  "slug": "agentic-ai",
+  "title": "Agentic AI",
+  "category": "Learn",
+  "kind": "lesson",
+  "level": "Advanced",
+  "order": 21,
+  "date": "2026-11-30",
+  "tags": [
+    "ai literacy",
+    "advanced"
+  ],
+  "description": "Agentic AI describes systems that exhibit varying degrees of goal-directed action and adaptation, not a single fixed architecture.",
+  "example": "A system may plan a task, inspect intermediate results and decide whether to retry.",
+  "exercise": "Compare a one-shot prompt with a bounded multi-step workflow.",
+  "verify": "More autonomy is not necessarily better; define limits and evaluate failures.",
+  "sections": [
+    {
+      "heading": "The idea in plain English",
+      "text": "Agentic AI describes systems that exhibit varying degrees of goal-directed action and adaptation, not a single fixed architecture."
+    },
+    {
+      "heading": "An everyday example",
+      "text": "A system may plan a task, inspect intermediate results and decide whether to retry."
+    },
+    {
+      "heading": "Try it yourself",
+      "text": "Compare a one-shot prompt with a bounded multi-step workflow."
+    },
+    {
+      "heading": "Why it matters",
+      "text": "More autonomy is not necessarily better; define limits and evaluate failures."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Further reading (background)",
+      "url": "https://www.nist.gov/itl/ai-risk-management-framework"
+    }
+  ]
+}

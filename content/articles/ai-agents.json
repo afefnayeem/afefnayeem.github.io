@@ -1,0 +1,41 @@
+{
+  "slug": "ai-agents",
+  "title": "AI agents",
+  "category": "Learn",
+  "kind": "lesson",
+  "level": "Advanced",
+  "order": 20,
+  "date": "2026-11-30",
+  "tags": [
+    "ai literacy",
+    "advanced"
+  ],
+  "description": "An agentic system can select actions, use tools and observe results toward a goal under constraints.",
+  "example": "An assistant searches approved documents, drafts an answer and asks for review.",
+  "exercise": "Define the goal, tools, allowed actions and stop condition for a library assistant.",
+  "verify": "Autonomy introduces risks; use least privilege and approval for consequential actions.",
+  "sections": [
+    {
+      "heading": "The idea in plain English",
+      "text": "An agentic system can select actions, use tools and observe results toward a goal under constraints."
+    },
+    {
+      "heading": "An everyday example",
+      "text": "An assistant searches approved documents, drafts an answer and asks for review."
+    },
+    {
+      "heading": "Try it yourself",
+      "text": "Define the goal, tools, allowed actions and stop condition for a library assistant."
+    },
+    {
+      "heading": "Why it matters",
+      "text": "Autonomy introduces risks; use least privilege and approval for consequential actions."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Further reading (background)",
+      "url": "https://www.nist.gov/itl/ai-risk-management-framework"
+    }
+  ]
+}

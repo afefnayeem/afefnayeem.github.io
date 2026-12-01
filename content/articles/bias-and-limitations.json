@@ -1,0 +1,41 @@
+{
+  "slug": "bias-and-limitations",
+  "title": "Bias and limitations",
+  "category": "Learn",
+  "kind": "lesson",
+  "level": "Advanced",
+  "order": 27,
+  "date": "2026-11-30",
+  "tags": [
+    "ai literacy",
+    "advanced"
+  ],
+  "description": "Models can reflect biases in data, design and deployment, leading to uneven outcomes.",
+  "example": "A hiring-related classifier may behave differently across groups because of biased historical data.",
+  "exercise": "Compare fictional examples that differ only in irrelevant details.",
+  "verify": "Small tests cannot prove fairness; high-impact systems require appropriate evaluation.",
+  "sections": [
+    {
+      "heading": "The idea in plain English",
+      "text": "Models can reflect biases in data, design and deployment, leading to uneven outcomes."
+    },
+    {
+      "heading": "An everyday example",
+      "text": "A hiring-related classifier may behave differently across groups because of biased historical data."
+    },
+    {
+      "heading": "Try it yourself",
+      "text": "Compare fictional examples that differ only in irrelevant details."
+    },
+    {
+      "heading": "Why it matters",
+      "text": "Small tests cannot prove fairness; high-impact systems require appropriate evaluation."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Further reading (background)",
+      "url": "https://www.nist.gov/itl/ai-risk-management-framework"
+    }
+  ]
+}

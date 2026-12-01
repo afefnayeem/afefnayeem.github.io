@@ -1,0 +1,44 @@
+{
+  "slug": "compare-products-using-your-own-priorities",
+  "title": "Compare products using your own priorities",
+  "category": "Shopping",
+  "kind": "guide",
+  "level": "Beginner",
+  "date": "2026-11-30",
+  "tags": [
+    "shopping",
+    "practical"
+  ],
+  "description": "A weighted comparison matrix and a list of missing specifications.",
+  "old": "Choose by star rating or the largest discount.",
+  "scenario": "Compare two fictional vacuum cleaners; priorities weight, noise, battery and warranty; budget 250.",
+  "result": "A weighted comparison matrix and a list of missing specifications.",
+  "verify": "Verify model numbers, seller, return terms and actual specifications.",
+  "next": "Change the weights to see whether the preferred option changes.",
+  "prompt": "Help me with this task: Compare products using your own priorities. Context: Compare two fictional vacuum cleaners; priorities weight, noise, battery and warranty; budget 250. Produce: A weighted comparison matrix and a list of missing specifications. State assumptions and missing information. Do not invent facts; identify what needs independent verification.",
+  "tools": [
+    "ChatGPT",
+    "Claude",
+    "Gemini"
+  ],
+  "sections": [
+    {
+      "heading": "Start with a concrete situation",
+      "text": "Try this example: Compare two fictional vacuum cleaners; priorities weight, noise, battery and warranty; budget 250. Replace the sample details with your own non-sensitive information. The goal is not to let an assistant decide for you, but to turn the information into a useful first draft."
+    },
+    {
+      "heading": "Make the result usable",
+      "text": "Ask for a weighted comparison matrix and a list of missing specifications. If the first answer is too broad, specify your available time, format and non-negotiable constraints. Compare the revised output with your original objective."
+    },
+    {
+      "heading": "A useful next step",
+      "text": "Change the weights to see whether the preferred option changes."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Google AI learning resources",
+      "url": "https://ai.google/learn-ai-skills/"
+    }
+  ]
+}

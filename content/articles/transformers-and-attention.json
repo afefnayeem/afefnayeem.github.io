@@ -1,0 +1,41 @@
+{
+  "slug": "transformers-and-attention",
+  "title": "Transformers and attention",
+  "category": "Learn",
+  "kind": "lesson",
+  "level": "Practical",
+  "order": 14,
+  "date": "2026-11-30",
+  "tags": [
+    "ai literacy",
+    "practical"
+  ],
+  "description": "Transformers use attention and other operations to combine information across token positions.",
+  "example": "In a sentence about a glass falling, context helps relate the pronoun it to the glass.",
+  "exercise": "Read a sentence with an ambiguous pronoun and identify relevant surrounding words.",
+  "verify": "Attention weights alone are not a complete explanation of model decisions.",
+  "sections": [
+    {
+      "heading": "The idea in plain English",
+      "text": "Transformers use attention and other operations to combine information across token positions."
+    },
+    {
+      "heading": "An everyday example",
+      "text": "In a sentence about a glass falling, context helps relate the pronoun it to the glass."
+    },
+    {
+      "heading": "Try it yourself",
+      "text": "Read a sentence with an ambiguous pronoun and identify relevant surrounding words."
+    },
+    {
+      "heading": "Why it matters",
+      "text": "Attention weights alone are not a complete explanation of model decisions."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Further reading (background)",
+      "url": "https://course.elementsofai.com/"
+    }
+  ]
+}
