@@ -1,26 +1,30 @@
-# howshift 9.0 — complete replacement
+# howshift 10.0 — complete replacement
 
 A new way to make things happen.
+
+## What changed in 10.0
+
+The howshift. wordmark, animated dimensional hero, nine category illustrations, goal-based discovery, rewritten About and footer, instructions and examples for all 17 tools, saved reading and lesson completion. Existing article JSON schema is unchanged. This source includes the 61 original Version 9 articles; back up and restore any separately published JSON articles (and their referenced assets) or custom analytics configuration before pushing.
 
 ## Install on macOS (GitHub Desktop)
 
 1. Keep a backup of the current repository. In GitHub Desktop choose the `howshift.github.io` repository; commit and push any existing work you want to preserve. Optionally create a backup branch (`Branch > New Branch`) and publish it, then switch back to `main` (or your existing default branch).
-2. Download and extract `howshift-v9.0-complete.zip`. It contains the **source files**, including hidden `.github` and `.gitignore`. Do not use the preview ZIP for publishing source.
+2. Download and extract `howshift-v10.0-complete.zip`. It contains the **source files**, including hidden `.github` and `.gitignore`. Do not use the preview ZIP for publishing source.
 3. In GitHub Desktop choose `Repository > Show in Finder`. Confirm this is your local `howshift.github.io` folder, not its parent.
 4. In Finder press **Command + Shift + .** (period) to reveal hidden files. Preserve the existing `.git` directory. Delete everything else inside that repository folder, including obsolete `.github`, old assets, content and old config. Do not delete the repository folder itself or `.git`. Ensure you have backed up anything you might want.
 5. Open the extracted source folder. Show hidden files there too. Select all its contents and copy them into the now-clean repository folder. Do not copy a containing folder inside the repository. At the root you should see `assets/`, `content/`, `scripts/`, `docs/`, `.github/`, `.gitignore`, `README.md`.
-6. Go to GitHub Desktop. Check the Changes tab for the deletions and additions. Commit to your default branch using a message such as `Replace website with howshift v9.0`. Click **Push origin**.
+6. Go to GitHub Desktop. Check the Changes tab for the deletions and additions. Commit to your default branch using a message such as `Replace website with howshift v10.0`. Click **Push origin**.
 7. On github.com open the repository, then **Settings > Pages > Build and deployment > Source > GitHub Actions**. If it was already set to GitHub Actions, leave it. In the **Actions** tab select `Build and publish howshift`. If necessary, select Run workflow on the default branch after enabling Pages. Check that both `build` and `deploy` jobs succeed.
-8. Open https://howshift.github.io/ only after deployment succeeds. Refresh with Command+Shift+R. Check the navigation, search, dark mode and a tool. Existing visitors may retain old theme preferences if the storage key matches; version 9 uses `hs-theme` and `hs-motion`.
+8. Open https://howshift.github.io/ only after deployment succeeds. Refresh with Command+Shift+R. Check the navigation, search, dark mode and a tool. Existing visitors may retain old theme preferences if the storage key matches; version 10 uses `hs-theme` and `hs-motion`.
 
 ### Terminal alternative for hidden files (optional)
-Finder shortcut is safest. To copy all files including dotfiles without copying any parent folder: use `ditto "/path/to/extracted/howshift-v9.0-complete" "/path/to/local/howshift.github.io"` after clearing the destination except `.git`. Substitute your actual paths. Do not run `rm -rf` on a guessed path.
+Finder shortcut is safest. To copy all files including dotfiles without copying any parent folder: use `ditto "/path/to/extracted/howshift-v10.0-complete" "/path/to/local/howshift.github.io"` after clearing the destination except `.git`. Substitute your actual paths. Do not run `rm -rf` on a guessed path.
 
 ### Fresh local clone alternative
 Rename your old local repository directory as a backup, remove its entry from GitHub Desktop if needed (do not delete remote), then clone the existing `howshift.github.io` repository into a new location. Follow steps 3–8. Creating another remote repository with a different name changes its URL and requires updating BASE in `scripts/build.py` and root-specific 404 handling; not recommended for preserving the brand URL.
 
 ## Offline preview
-Extract `howshift-v9.0-preview.zip` and open `index.html` in a browser. No installation is required. Some browsers restrict clipboard and localStorage on file URLs; if needed, with Python installed run `python3 -m http.server 8000` from the extracted preview folder and visit `http://localhost:8000`. RSS/canonical/social links point to the intended public site, and AI provider links require internet.
+Extract `howshift-v10.0-preview.zip` and open `index.html` in a browser. No installation is required. Some browsers restrict clipboard and localStorage on file URLs; if needed, with Python installed run `python3 -m http.server 8000` from the extracted preview folder and visit `http://localhost:8000`. RSS/canonical/social links point to the intended public site, and AI provider links require internet.
 
 ## Build locally (optional)
 Python 3.10+; no third-party packages required for the build or static checks.
@@ -56,6 +60,6 @@ Cloudflare Web Analytics is not enabled out of the box. Sign in to your own free
 - A new article isn't visible: check the filename and category, GitHub Actions run, and the date. Latest cards and RSS are sorted by date.
 - If a publication needs removing, delete the JSON and push. External caches and search indexes may take time to refresh.
 - Review sources and tool terms regularly; no live AI providers, price feeds or automated editorial publication are wired in.
-- Optional browser preview test: install Playwright and Chromium separately if wanted, then run `python3 scripts/browser-preview-test.py` after build (requires a Chromium executable; set `CHROMIUM` path if needed). The test uses inlined generated assets rather than a deployed origin.
+- Optional browser preview test: install Playwright and Chromium separately if wanted, then run `python3 scripts/browser-v10-test.py` after build (requires a Chromium executable; set `CHROMIUM` path if needed). The test uses inlined generated assets rather than a deployed origin.
 
 See `docs/strategy.md`, `docs/quality-assurance.md`, and `docs/editorial-prompt.md` for design decisions, test scope and editorial workflow.
