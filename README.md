@@ -1,75 +1,22 @@
-# howshift. — Start here
+# howshift — Version 8 clean installation
 
 A new way to make things happen.
 
-## Launch (no terminal required)
+This is a complete source package, not an incremental update. It contains 24 curated articles (12 beginner/everyday guides and 12 advanced guides). The 13 legacy articles from earlier releases are excluded. The optional API-based editorial workflow is intentionally omitted to avoid extra costs.
 
-1. Create a personal account at https://github.com/join and enable two-factor authentication. Choose a public-facing username. If `howshift` is not available, choose another; the displayed website brand does not depend on the username.
-2. Install GitHub Desktop from https://desktop.github.com/ and sign in. Extract the starter ZIP. In Desktop choose File → Add local repository and select the extracted `howshift-starter` directory (the folder that contains `build.py`). If prompted that it is not a Git repository, select the option to create a repository there. Confirm the local path points to the actual extracted folder, not a nested empty folder. Alternatively create a new repository in Desktop, then copy all starter files including `.github` and `.gitignore` into the new repository directory.
-3. Choose the main branch (rename the default branch to `main` if necessary). Commit all starter files if not already committed. Choose Publish repository. Set the name to `YOUR-USERNAME.github.io` for the account's primary site, replacing YOUR-USERNAME with your real GitHub username. Uncheck Keep this code private; publish. If you already have a user site, use `howshift` as the repository name instead. The Pages URL will then have `/howshift/` after the hostname.
-4. On GitHub.com open the repository. Under Settings → Pages → Build and deployment, set Source to GitHub Actions. The starter already includes `.github/workflows/pages.yml`. Open Actions → Publish howshift → Run workflow → main → Run workflow. (If a run triggered by the first push failed before Pages was enabled, rerun it.) Confirm both build and deploy jobs are green. In Settings → Pages, use Visit site. GitHub will provide the actual URL.
-5. Open Home, Learn, Insights, Playbooks, Lab, Tools, Search, About and Resources. Test both themes, search, the three tools and mobile layout. Check `/feed.xml` and `/sitemap.xml` at your actual site base URL. The workflow reads the Pages base URL automatically. No domain purchase or API key is required.
+## Install
+1. In GitHub Desktop, select your existing howshift.github.io repository, commit/push any wanted changes, then fetch/pull main.
+2. Open Repository > Show in Explorer/Finder. Back up the existing files outside the repository.
+3. Show hidden files. Delete everything inside the repository EXCEPT the .git directory (or .git file). Never delete the repository itself.
+4. Copy ALL contents of this extracted package, including .github and .gitignore, directly into the repository root. Do not copy the enclosing folder.
+5. Review changes, commit to main, push origin.
+6. On GitHub, Settings > Pages > Build and deployment > Source: GitHub Actions. Check Actions for Publish howshift.
+7. Open https://howshift.github.io/ and hard refresh.
 
-## Publish a new article
+## Local build
+Install Python 3.12, then run `pip install -r requirements.txt`, `python build.py`, and `python scripts/check_site.py`.
 
-1. Open your repository on GitHub.com, go to `content/posts/`, choose Add file → Create new file.
-2. Use a unique lowercase filename with hyphens, e.g. `how-to-map-a-workflow.md`.
-3. Paste the complete Markdown file supplied by your editor. Include its front matter exactly. Use the real intended publication date, not a fictional test date. All files in this folder are published on deployment, regardless of date. Do not store unapproved drafts here on main.
-4. Click Commit changes. To review before publishing, choose a new branch and start a pull request. Verify the article, then merge the pull request into main. The workflow builds and deploys after the merge. For approved articles, direct commit to main also works.
-5. Check Actions for the deployment result, and check the article and its links on the live site.
+## Optional analytics
+Set repository variable CF_ANALYTICS_TOKEN under Settings > Secrets and variables > Actions > Variables after setting up Cloudflare Web Analytics. Run Publish howshift again. The footer Site Insights page is public; actual analytics remain in the provider dashboard.
 
-### Article format
-
-```markdown
----
-title: "How to map a workflow"
-description: "A practical guide to documenting a repeatable process."
-date: "2026-12-01"
-category: playbooks
-level: Beginner
-tags: [automation, workflow]
----
-
-Write the article here. The website already displays the title and description above the body.
-
-## Start with a simple example
-
-Use public or synthetic examples. Add a source link for factual claims.
-```
-
-Allowed categories: `learn`, `insights`, `playbooks`, `lab`. Use tags for topics such as agents, prompts, evaluation and no-code. Search indexes article body, title, description and tags locally, and supports category filters. Article links are generated from the filename; keep filenames stable after publication. The latest sections are sorted by the metadata date. Replace launch dates with your real publication date if appropriate.
-
-## Files and where to edit
-
-- `content/posts/*.md`: articles. Add new Markdown files; no website coding needed.
-- `assets/style.css`: shared styling, fonts, colors, responsive layout and light/dark mode.
-- `assets/favicon.svg`: brand icon.
-- `assets/site.js`: theme preference and search.
-- `assets/tools.js`: local prompt builder, agent blueprint and automation value estimator.
-- `build.py`: homepage, navigation, page introductions, article cards, tools UI, SEO, RSS, sitemap and HTML generator. Ask an assistant to change this file if needed; do not edit generated output.
-- `.github/workflows/pages.yml`: automated build/deploy on pushes to main; manual Run workflow also available.
-- `requirements.txt`: pinned Python Markdown/YAML dependencies. Update deliberately and retest.
-- `_site/`: generated by the build and ignored by Git. Never edit it as the source.
-
-## Images, social links and analytics
-
-Put only owned, licensed or public-domain images under `assets/images/`. Use descriptive filenames and Markdown alt text, e.g. `![Workflow diagram showing review before publication](https://YOUR-USERNAME.github.io/assets/images/workflow.svg)`. For a project site, include the repository path in the URL. Compress images and avoid sensitive information. Do not rely on external stock image hotlinks. Add real public social profiles to the footer in `build.py` only once they exist; don't add dummy links. RSS is available now. Contact is deferred until you choose a dedicated public contact method. No tracking or analytics is installed; consider a privacy-conscious provider later and update disclosures as appropriate. Google Search Console verification and sitemap submission are optional.
-
-## Local testing (optional)
-
-Install Python 3.12, open a terminal inside the project, and run `python -m pip install -r requirements.txt`, then `python build.py`, then `python -m http.server 8000 --directory _site`. Open http://localhost:8000/. In a local preview, canonical URLs and the RSS/sitemap point to localhost. GitHub Actions sets the production URL automatically. Raw HTML in Markdown is disabled. Never put credentials in articles or public JavaScript.
-
-## Backup, changes and rollback
-
-Keep a local clone with GitHub Desktop. Fetch/pull before making changes. The repository history is your backup; periodically export a ZIP as a secondary copy. To reverse a bad commit, use Desktop's History view → right-click the commit → Revert changes in commit, then Push origin. For a merged pull request GitHub may offer Revert. Re-deploy and verify. Avoid deleting public data with a normal revert if it contained a secret: revoke the exposed secret immediately and follow GitHub guidance on removing sensitive history. Public pull requests and branches are visible before merge; keep sensitive or unfinished drafts in private storage.
-
-## References
-
-- https://docs.github.com/en/pages/getting-started-with-github-pages/creating-a-github-pages-site
-- https://docs.github.com/en/pages/getting-started-with-github-pages/using-custom-workflows-with-github-pages
-- https://docs.github.com/en/desktop/overview/creating-your-first-repository-using-github-desktop
-- https://docs.github.com/en/pages/getting-started-with-github-pages/github-pages-limits
-
-## Verification status
-
-The 10 articles and 20 HTML pages were built locally. Internal links were checked and the generated HTML with its CSS/JavaScript was rendered in Chromium for desktop/mobile; search, theme and the three tool outputs passed sample checks. A live GitHub Pages deployment has not been performed. A full accessibility/security audit and external-link validation are still needed. Review all articles and publication dates before publishing.
+Continue publishing manually using ChatGPT-generated Markdown in content/posts. No API key is required.
