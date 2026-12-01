@@ -1,0 +1,118 @@
+pulse:
+  - topic: Connectivity
+    kind: Specification update
+    title: MCP is becoming a more explicit integration contract
+    reviewed: '2026-11-30'
+    source_date: 'Specification release: 2026-07-28'
+    summary: The July 2026 MCP specification introduced a stateless core, multi-round-trip requests, authorization changes and a formal extensions framework.
+    impact: Integration design should explicitly distinguish protocol version, user consent and tool permissions rather than assuming every MCP server behaves identically.
+    action: Inventory the tools your prototype needs, record the protocol version and test what happens when a tool is unavailable or authorization is denied.
+    source: https://github.com/modelcontextprotocol/modelcontextprotocol/blob/main/blog/content/posts/2026-07-28-spec-ga/index.md
+  - topic: Reliability
+    kind: Engineering practice
+    title: Make agent decisions observable
+    reviewed: '2026-11-30'
+    source_date: 'Living documentation; no release date asserted'
+    summary: The OpenAI Agents SDK provides tracing for model generations, tool calls, handoffs and other run events.
+    impact: A trace helps diagnose which step failed, but does not automatically establish that the final result is correct.
+    action: Use synthetic inputs and inspect the sequence of calls for a successful run and a failed run. Avoid capturing sensitive data in traces.
+    source: https://openai.github.io/openai-agents-js/guides/tracing/
+  - topic: Model interfaces
+    kind: Capability spotlight
+    title: Structured output is a contract, not a correctness guarantee
+    reviewed: '2026-11-30'
+    source_date: 'Living documentation; no release date asserted'
+    summary: Hugging Face documents structured output using JSON Schema through supported inference providers.
+    impact: Predictable fields make it easier to connect model responses to downstream workflows. Semantic errors still need independent checks.
+    action: Define a schema for a synthetic request classification task and test ambiguous, empty and contradictory requests.
+    source: https://huggingface.co/docs/inference-providers/en/guides/structured-output
+roadmap:
+  - level: Foundation
+    title: Understand the building blocks
+    goal: Distinguish models, assistants, predefined workflows and agents.
+    articles: [what-is-an-ai-agent, choosing-ai-tools]
+    resources:
+      - {label: Hugging Face learning materials, url: 'https://huggingface.co/learn'}
+    exercise: Choose a recurring task and describe three possible ways to solve it without adding unnecessary autonomy.
+    checkpoint: You can explain the difference between generating an answer and taking an action.
+  - level: Foundation
+    title: Design clear instructions and context
+    goal: Provide useful information, clear constraints and an explicit output contract.
+    articles: [prompt-as-a-brief, context-engineering]
+    exercise: Write a brief for an AI research assistant and compare its output with a vague request using public sources only.
+    checkpoint: You can identify missing context and specify what a good answer looks like.
+  - level: Applied
+    title: Build predictable automation
+    goal: Map a workflow before introducing AI decisions.
+    articles: [start-with-the-workflow, weekly-digest-playbook, automation-value]
+    exercise: Sketch a weekly public research digest with an intake step, duplicate check and manual approval.
+    checkpoint: You can name the trigger, inputs, outputs and failure paths.
+  - level: Applied
+    title: Connect models to knowledge and tools
+    goal: Understand retrieval, permissions and tool interfaces.
+    articles: [rag-evidence-first, mcp-without-the-hype]
+    resources:
+      - {label: MCP documentation, url: 'https://modelcontextprotocol.io/'}
+    exercise: Complete the RAG and MCP demonstrations in Visual AI and define the minimum access a document assistant needs.
+    checkpoint: You can explain where evidence comes from and why tool access must be constrained.
+  - level: Advanced
+    title: Design and evaluate agents
+    goal: Define stop conditions, test cases and meaningful review gates.
+    articles: [agent-testing, human-approval, evaluating-agent-workflows]
+    exercise: Prepare five synthetic tests, including a missing source, an unauthorized request and a tool timeout.
+    checkpoint: You can identify an unacceptable result and prevent it from becoming an external action.
+  - level: Advanced
+    title: Turn an idea into a solution
+    goal: Combine the earlier stages into a small, measurable prototype.
+    articles: [from-idea-to-solution, automation-value]
+    exercise: Choose a blueprint from the Solution Library, fill in the implementation worksheet and test a manual prototype before automating it.
+    checkpoint: You can demonstrate a useful result, measure review effort and describe how to stop or reverse the workflow.
+platforms:
+  - name: OpenAI
+    category: Model platforms
+    summary: Model APIs and an Agents SDK for application integration and tool-using workflows.
+    best: Model-powered applications, agents and tracing.
+    limit: Check model-specific capabilities, data handling and API costs; server-side integration requires secure credentials.
+    url: https://developers.openai.com/api/docs/
+  - name: Anthropic
+    category: Model platforms
+    summary: Claude model APIs and tool-use patterns for building AI applications.
+    best: Document-oriented tasks, model-powered workflows and agent design.
+    limit: Verify available models, tool constraints, context limits and usage charges for your use case.
+    url: https://docs.anthropic.com/
+  - name: Google Gemini API
+    category: Model platforms
+    summary: Model interfaces for applications using text and supported multimodal inputs.
+    best: Exploring multimodal applications and structured workflows.
+    limit: Capabilities and quota differ by model and account; check the current documentation.
+    url: https://ai.google.dev/gemini-api/docs
+  - name: Hugging Face
+    category: Model platforms
+    summary: Model and dataset ecosystem with inference services and learning resources.
+    best: Exploring open models, comparing model families and experimenting with inference.
+    limit: Model licenses, compute needs and provider support vary.
+    url: https://huggingface.co/docs
+  - name: n8n
+    category: Automation
+    summary: A workflow platform with visual nodes, integrations and self-hosting options.
+    best: Connecting systems, designing branching workflows and scheduling automation.
+    limit: Hosting, credentials, retries and monitoring remain operational responsibilities.
+    url: https://docs.n8n.io/
+  - name: Make
+    category: Automation
+    summary: A visual automation platform for connecting services through scenarios.
+    best: No-code integrations, recurring tasks and straightforward process automation.
+    limit: Usage quotas, module behavior, incomplete executions and error handling deserve attention.
+    url: https://help.make.com/
+  - name: LangGraph
+    category: Agent orchestration
+    summary: A graph-based approach to coordinating stateful model-driven workflows.
+    best: Developers building workflows with explicit state and control flow.
+    limit: Requires engineering effort, state management and testing; not a turnkey no-code tool.
+    url: https://docs.langchain.com/oss/python/langgraph/overview
+  - name: Ollama
+    category: Local AI
+    summary: A way to run supported models locally.
+    best: Local experimentation and learning about model deployment.
+    limit: Hardware, model licenses, quality and operational security still matter; local does not automatically mean secure.
+    url: https://docs.ollama.com/
