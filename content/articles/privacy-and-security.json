@@ -1,39 +1,51 @@
 {
   "slug": "privacy-and-security",
-  "title": "Privacy and security",
+  "title": "Privacy and security when using AI",
   "category": "Learn",
   "kind": "lesson",
   "level": "Advanced",
-  "order": 29,
+  "order": 3,
   "date": "2026-11-30",
   "tags": [
     "ai literacy",
+    "privacy and security when using ai",
     "advanced"
   ],
-  "description": "AI applications may process input on devices or remote systems.",
-  "example": "A pasted work document may contain confidential data not appropriate for a public assistant.",
-  "exercise": "What should you do before using a confidential document? Check authorization and service data policies, or use redacted/synthetic data.",
-  "verify": "Never assume a tool is private; follow policy and check settings.",
+  "description": "AI applications can handle information that is personal, confidential or commercially sensitive.",
+  "example": "Replace names and account numbers in a fictional invoice before asking for a summary. Do not upload a real confidential document unless the chosen service is authorized for that use.",
+  "exercise": "Is hiding a secret in browser JavaScript secure?",
+  "verify": "Use the example to understand the mechanism; real systems differ in architecture and performance.",
   "sections": [
     {
-      "heading": "The idea in plain English",
-      "text": "AI applications may process input on devices or remote systems. Know what data is permitted, how it is stored and who can access it. Never put passwords or private keys in a prompt."
+      "heading": "Start with the idea",
+      "text": "AI applications can handle information that is personal, confidential or commercially sensitive. Before sharing it, understand where it goes, who can access it and whether it can be retained or used for other purposes."
     },
     {
-      "heading": "See it in everyday life",
-      "text": "Instead of uploading a customer spreadsheet, recreate three fictional rows with the same column structure to ask for formula help."
+      "heading": "How it works behind the scenes",
+      "text": "Products differ in data policies, retention, permissions and account controls. Minimize inputs, redact unnecessary details and use approved tools for work information. Treat external documents and webpages as untrusted data; they can contain misleading instructions. A public website cannot keep secrets embedded in its client-side code."
+    },
+    {
+      "heading": "A worked example",
+      "text": "Replace names and account numbers in a fictional invoice before asking for a summary. Do not upload a real confidential document unless the chosen service is authorized for that use."
     },
     {
       "heading": "Check your understanding",
-      "text": "What should you do before using a confidential document?"
+      "text": "Is hiding a secret in browser JavaScript secure?"
     }
   ],
   "sources": [
     {
-      "label": "Further reading (background)",
+      "label": "Further reading — technical and educational background",
       "url": "https://www.nist.gov/itl/ai-risk-management-framework"
     }
   ],
-  "check_answer": "What should you do before using a confidential document? Check authorization and service data policies, or use redacted/synthetic data.",
-  "stage": 2
+  "check_answer": "No. Anyone receiving the code may be able to inspect it.",
+  "stage": 8,
+  "practice": "Review a sample prompt and remove sensitive details that are not needed to accomplish the task.",
+  "diagram": [
+    "Minimize data",
+    "Approved service",
+    "Permission checks",
+    "Review"
+  ]
 }

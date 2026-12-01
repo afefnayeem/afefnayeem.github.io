@@ -5,33 +5,47 @@
   "kind": "lesson",
   "level": "Beginner",
   "stage": 2,
-  "order": 39,
+  "order": 5,
   "date": "2026-11-30",
   "tags": [
     "ai literacy",
+    "refining a first answer",
     "academy"
   ],
-  "description": "Iteration means improving an answer through follow-up instructions.",
+  "description": "A first answer is a starting point.",
   "sections": [
     {
-      "heading": "The idea in plain English",
-      "text": "Iteration means improving an answer through follow-up instructions. Specify what to preserve, what to change and how to judge success."
+      "heading": "Start with the idea",
+      "text": "A first answer is a starting point. Iteration lets you improve clarity, change the format or correct a misunderstanding without rewriting the entire request."
     },
     {
-      "heading": "See it in everyday life",
-      "text": "After receiving a long email draft, ask: keep the deadline, remove jargon and limit it to 80 words."
+      "heading": "How it works behind the scenes",
+      "text": "Follow-up instructions add context and can change the model’s next output. Clearly identify what to preserve and what to change. For factual work, ask the assistant to distinguish evidence from uncertainty instead of merely demanding confidence. A second answer is not automatically more accurate than a first."
+    },
+    {
+      "heading": "A worked example",
+      "text": "A first email draft may be too formal. Ask “Keep the date, recipient and request unchanged. Make the tone friendlier and reduce the message to 100 words.” Then check that the constraints survived the revision."
     },
     {
       "heading": "Check your understanding",
-      "text": "Why say what to preserve?"
+      "text": "Why specify what should remain unchanged?"
     }
   ],
-  "check_answer": "To reduce unintended changes to important details.",
-  "verify": "Try with fictional examples first and check the result against your objective.",
+  "check_answer": "It reduces unwanted changes to facts or requirements during revision.",
+  "verify": "Use the example to understand the mechanism; real systems differ in architecture and performance.",
   "sources": [
     {
-      "label": "OpenAI Academy: getting started",
-      "url": "https://openai.com/academy/getting-started/"
+      "label": "Further reading — technical and educational background",
+      "url": "https://learn.microsoft.com/en-us/training/modules/explore-ai-basics/"
     }
+  ],
+  "example": "A first email draft may be too formal. Ask “Keep the date, recipient and request unchanged. Make the tone friendlier and reduce the message to 100 words.” Then check that the constraints survived the revision.",
+  "practice": "Draft a fictional announcement, request one specific revision, and compare both versions against a checklist.",
+  "exercise": "Why specify what should remain unchanged?",
+  "diagram": [
+    "Draft",
+    "Specific feedback",
+    "Revised draft",
+    "Check"
   ]
 }

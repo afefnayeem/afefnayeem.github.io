@@ -1,39 +1,52 @@
 {
   "slug": "ai-agents",
-  "title": "AI agents",
+  "title": "AI agents: from conversation to action",
   "category": "Learn",
   "kind": "lesson",
   "level": "Advanced",
-  "order": 20,
+  "order": 1,
   "date": "2026-11-30",
   "tags": [
     "ai literacy",
+    "ai agents: from conversation to action",
     "advanced"
   ],
-  "description": "An AI agent is a system that can work toward a goal by choosing actions, using tools and responding to results within defined limits.",
-  "example": "An assistant searches approved documents, drafts an answer and asks for review.",
-  "exercise": "Why define a stopping rule? To avoid repeated actions, uncontrolled costs or unnecessary changes.",
-  "verify": "Autonomy introduces risks; use least privilege and approval for consequential actions.",
+  "description": "An AI agent is a system that can pursue a goal through actions, often selecting tools and adjusting its next steps based on results.",
+  "example": "A travel research agent could gather official destination information, compare options and prepare a draft itinerary. Booking a flight would require explicit authorization and verified details. The agent should stop after the requested research or when a required permission is missing.",
+  "exercise": "What happens if an agent cannot complete a required tool call?",
+  "verify": "Use the example to understand the mechanism; real systems differ in architecture and performance.",
   "sections": [
     {
-      "heading": "The idea in plain English",
-      "text": "An AI agent is a system that can work toward a goal by choosing actions, using tools and responding to results within defined limits. Different products use the term differently."
+      "heading": "Start with the idea",
+      "text": "An AI agent is a system that can pursue a goal through actions, often selecting tools and adjusting its next steps based on results. Definitions differ, but agentic systems usually go beyond producing a single response."
     },
     {
-      "heading": "See it in everyday life",
-      "text": "A travel research agent could gather candidate options, compare them against constraints and produce a draft. Booking should require explicit permission."
+      "heading": "How it works behind the scenes",
+      "text": "An agent typically receives an objective, available tools, constraints and state. It proposes an action, the host validates and executes it, and the result feeds the next decision. It needs a stopping rule, budgets and boundaries. A workflow may be predetermined; an agent may dynamically choose the path. More autonomy is not always beneficial."
+    },
+    {
+      "heading": "A worked example",
+      "text": "A travel research agent could gather official destination information, compare options and prepare a draft itinerary. Booking a flight would require explicit authorization and verified details. The agent should stop after the requested research or when a required permission is missing."
     },
     {
       "heading": "Check your understanding",
-      "text": "Why define a stopping rule?"
+      "text": "What happens if an agent cannot complete a required tool call?"
     }
   ],
   "sources": [
     {
-      "label": "Further reading (background)",
-      "url": "https://www.nist.gov/itl/ai-risk-management-framework"
+      "label": "Further reading — technical and educational background",
+      "url": "https://www.anthropic.com/research/building-effective-agents"
     }
   ],
-  "check_answer": "Why define a stopping rule? To avoid repeated actions, uncontrolled costs or unnecessary changes.",
-  "stage": 5
+  "check_answer": "It should report the failure or take an authorized fallback rather than pretend the action succeeded.",
+  "stage": 7,
+  "practice": "Describe a fictional appointment research agent. List allowed read-only tools, actions that need approval, and when it must stop.",
+  "diagram": [
+    "Goal",
+    "Plan or choose action",
+    "Tool result",
+    "Check progress",
+    "Stop or repeat"
+  ]
 }

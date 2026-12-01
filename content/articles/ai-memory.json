@@ -1,39 +1,51 @@
 {
   "slug": "ai-memory",
-  "title": "AI memory",
+  "title": "AI memory: what can be remembered?",
   "category": "Learn",
   "kind": "lesson",
-  "level": "Advanced",
-  "order": 23,
+  "level": "Intermediate",
+  "order": 4,
   "date": "2026-11-30",
   "tags": [
     "ai literacy",
+    "ai memory: what can be remembered?",
     "advanced"
   ],
-  "description": "An application may store selected information or retrieve earlier context for later requests.",
-  "example": "A preference store may retrieve a user’s chosen writing tone for a later request.",
-  "exercise": "Should a remembered preference be treated as permanently correct? No. Let people review, correct or remove stored details.",
-  "verify": "Review retention, access, deletion and consent settings before sharing personal data.",
+  "description": "Memory can mean several things in AI systems: the current conversation, a stored user preference, a retrieved past interaction or information encoded during training.",
+  "example": "An assistant might remember that you prefer vegetarian meals using an explicit saved preference. It could then include that fact in a new meal-planning request without changing model weights.",
+  "exercise": "Is persistent memory identical to a long context window?",
+  "verify": "Use the example to understand the mechanism; real systems differ in architecture and performance.",
   "sections": [
     {
-      "heading": "The idea in plain English",
-      "text": "An application may store selected information or retrieve earlier context for later requests. Memory is separate from the model's learned parameters and varies by product."
+      "heading": "Start with the idea",
+      "text": "Memory can mean several things in AI systems: the current conversation, a stored user preference, a retrieved past interaction or information encoded during training. These should not be confused."
     },
     {
-      "heading": "See it in everyday life",
-      "text": "A recipe assistant might remember that a household prefers quick meals, if the service supports memory and the user has permitted it."
+      "heading": "How it works behind the scenes",
+      "text": "A product may store selected facts or summaries outside the model and retrieve them later. A context window is temporary input capacity, while persistent storage can last across sessions depending on settings. Training parameters represent learned patterns rather than a simple notebook of personal conversations. Memory needs user control, relevant retrieval and appropriate retention."
+    },
+    {
+      "heading": "A worked example",
+      "text": "An assistant might remember that you prefer vegetarian meals using an explicit saved preference. It could then include that fact in a new meal-planning request without changing model weights."
     },
     {
       "heading": "Check your understanding",
-      "text": "Should a remembered preference be treated as permanently correct?"
+      "text": "Is persistent memory identical to a long context window?"
     }
   ],
   "sources": [
     {
-      "label": "Further reading (background)",
-      "url": "https://www.nist.gov/itl/ai-risk-management-framework"
+      "label": "Further reading — technical and educational background",
+      "url": "https://www.anthropic.com/research/building-effective-agents"
     }
   ],
-  "check_answer": "Should a remembered preference be treated as permanently correct? No. Let people review, correct or remove stored details.",
-  "stage": 4
+  "check_answer": "No. Stored memory can be retrieved later; a context window is the information available for a particular request.",
+  "stage": 6,
+  "practice": "List two harmless preferences worth retaining and two sensitive details that should not be stored. Consider how you would correct an outdated preference.",
+  "diagram": [
+    "Store selected information",
+    "Retrieve when relevant",
+    "Add to context",
+    "Respond"
+  ]
 }

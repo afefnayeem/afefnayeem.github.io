@@ -1,39 +1,51 @@
 {
   "slug": "responsible-ai",
-  "title": "Responsible AI",
+  "title": "Responsible AI: building trust",
   "category": "Learn",
   "kind": "lesson",
   "level": "Advanced",
-  "order": 28,
+  "order": 5,
   "date": "2026-11-30",
   "tags": [
     "ai literacy",
+    "responsible ai: building trust",
     "advanced"
   ],
-  "description": "Responsible AI means designing and using systems with attention to people, privacy, reliability, fairness and accountability.",
-  "example": "A school assistant offers hints instead of completing graded homework.",
-  "exercise": "What should happen before introducing a new high-impact feature? Assess risks, test performance and define who is accountable.",
-  "verify": "Responsibility remains with people and organizations, not the model.",
+  "description": "Responsible AI means designing and using AI in ways that consider benefits, accuracy, privacy, fairness, transparency and the consequences of failure.",
+  "example": "A school practice-question generator can provide examples while a teacher checks age suitability and correctness. A system influencing student placement would need substantially stronger evidence, governance and oversight.",
+  "exercise": "Is responsible AI only about model training?",
+  "verify": "Use the example to understand the mechanism; real systems differ in architecture and performance.",
   "sections": [
     {
-      "heading": "The idea in plain English",
-      "text": "Responsible AI means designing and using systems with attention to people, privacy, reliability, fairness and accountability. It is a practical design activity, not merely a disclaimer."
+      "heading": "Start with the idea",
+      "text": "Responsible AI means designing and using AI in ways that consider benefits, accuracy, privacy, fairness, transparency and the consequences of failure. It is a practical design discipline, not just a slogan."
     },
     {
-      "heading": "See it in everyday life",
-      "text": "A school uses AI for practice questions but keeps grading decisions and student privacy under appropriate human control."
+      "heading": "How it works behind the scenes",
+      "text": "Identify affected people and foreseeable risks. Define accountability, use appropriate data, evaluate performance and monitor after deployment. Provide understandable disclosures and ways to correct or challenge important results. Apply safeguards in proportion to the task; a fictional story and a consequential eligibility decision require different levels of review."
+    },
+    {
+      "heading": "A worked example",
+      "text": "A school practice-question generator can provide examples while a teacher checks age suitability and correctness. A system influencing student placement would need substantially stronger evidence, governance and oversight."
     },
     {
       "heading": "Check your understanding",
-      "text": "What should happen before introducing a new high-impact feature?"
+      "text": "Is responsible AI only about model training?"
     }
   ],
   "sources": [
     {
-      "label": "Further reading (background)",
+      "label": "Further reading — technical and educational background",
       "url": "https://www.nist.gov/itl/ai-risk-management-framework"
     }
   ],
-  "check_answer": "What should happen before introducing a new high-impact feature? Assess risks, test performance and define who is accountable.",
-  "stage": 6
+  "check_answer": "No. It also includes deployment, data access, evaluation, monitoring and human oversight.",
+  "stage": 8,
+  "practice": "Choose an AI use case and write three benefits, three possible failures and three safeguards. Decide who is responsible for each safeguard.",
+  "diagram": [
+    "Benefits and risks",
+    "Design safeguards",
+    "Test",
+    "Monitor"
+  ]
 }

@@ -1,39 +1,52 @@
 {
   "slug": "tool-calling",
-  "title": "Tool calling",
+  "title": "Tool calling: giving AI useful capabilities",
   "category": "Learn",
   "kind": "lesson",
-  "level": "Practical",
-  "order": 19,
+  "level": "Intermediate",
+  "order": 5,
   "date": "2026-11-30",
   "tags": [
     "ai literacy",
+    "tool calling: giving ai useful capabilities",
     "practical"
   ],
-  "description": "A model can request a defined tool, such as a calculator or search function.",
-  "example": "A weather assistant requests a forecast from a weather service rather than guessing.",
-  "exercise": "Does a tool request prove an action succeeded? No. Check the execution result and enforce authorization.",
-  "verify": "The application must enforce permissions and validate arguments.",
+  "description": "A language model can produce text, but an application may also let it request external operations such as a calculation, search or database lookup.",
+  "example": "For “What is the total of 12.50, 8.25 and 3.00?”, a host can pass the numbers to a calculator tool and return 23.75. The assistant then explains the total. For a calendar action, the host might ask the user to confirm before creating an event.",
+  "exercise": "Who should enforce permissions for a tool?",
+  "verify": "Use the example to understand the mechanism; real systems differ in architecture and performance.",
   "sections": [
     {
-      "heading": "The idea in plain English",
-      "text": "A model can request a defined tool, such as a calculator or search function. The surrounding application validates the request, executes permitted actions and returns results to the model."
+      "heading": "Start with the idea",
+      "text": "A language model can produce text, but an application may also let it request external operations such as a calculation, search or database lookup. Tool calling is the interface between the model and these capabilities."
     },
     {
-      "heading": "See it in everyday life",
-      "text": "To calculate a budget, an assistant might call a calculator with numbers rather than generating an arithmetic answer from language patterns."
+      "heading": "How it works behind the scenes",
+      "text": "A tool is typically described with a name, purpose and input schema. The model may generate a structured request. The host validates arguments, checks permissions, executes the tool and returns a result. The model can then use that result in a response. The model is not itself executing an arbitrary action merely by writing an instruction."
+    },
+    {
+      "heading": "A worked example",
+      "text": "For “What is the total of 12.50, 8.25 and 3.00?”, a host can pass the numbers to a calculator tool and return 23.75. The assistant then explains the total. For a calendar action, the host might ask the user to confirm before creating an event."
     },
     {
       "heading": "Check your understanding",
-      "text": "Does a tool request prove an action succeeded?"
+      "text": "Who should enforce permissions for a tool?"
     }
   ],
   "sources": [
     {
-      "label": "Further reading (background)",
-      "url": "https://www.nist.gov/itl/ai-risk-management-framework"
+      "label": "Further reading — technical and educational background",
+      "url": "https://www.anthropic.com/research/building-effective-agents"
     }
   ],
-  "check_answer": "Does a tool request prove an action succeeded? No. Check the execution result and enforce authorization.",
-  "stage": 4
+  "check_answer": "The host or underlying service must enforce permissions; model instructions alone are not sufficient.",
+  "stage": 6,
+  "practice": "Design a fictional calculator tool with two number inputs and one output. Write a valid request and one invalid request the host should reject.",
+  "diagram": [
+    "User request",
+    "Structured tool call",
+    "Validation and execution",
+    "Tool result",
+    "Answer"
+  ]
 }

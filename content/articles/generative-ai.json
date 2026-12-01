@@ -1,39 +1,51 @@
 {
   "slug": "generative-ai",
-  "title": "Generative AI",
+  "title": "What is generative AI?",
   "category": "Learn",
   "kind": "lesson",
   "level": "Beginner",
-  "order": 6,
+  "order": 4,
   "date": "2026-11-30",
   "tags": [
     "ai literacy",
+    "what is generative ai?",
     "beginner"
   ],
-  "description": "Generative AI produces new content, such as text, images or audio, from patterns learned during training.",
-  "example": "A text model drafts a birthday invitation from a description.",
-  "exercise": "Does generating a realistic picture prove the event happened? No. Generated content may be fictional.",
-  "verify": "New output can contain errors, bias or material resembling training data.",
+  "description": "Generative AI produces content: text, images, audio, video or code.",
+  "example": "A photo classifier can label a picture “cat”. A generative image system can create an illustration of a cat wearing a raincoat in a fictional garden. A language model can draft a description of that scene.",
+  "exercise": "How does generation differ from classification?",
+  "verify": "Use the example to understand the mechanism; real systems differ in architecture and performance.",
   "sections": [
     {
-      "heading": "The idea in plain English",
-      "text": "Generative AI produces new content, such as text, images or audio, from patterns learned during training. It can combine familiar concepts in unfamiliar ways."
+      "heading": "Start with the idea",
+      "text": "Generative AI produces content: text, images, audio, video or code. Unlike a classifier that assigns a label, a generative model constructs an output based on its learned patterns and the provided context."
     },
     {
-      "heading": "See it in everyday life",
-      "text": "Ask for a story about a tiny garden on the moon. The system constructs an output instead of retrieving a single prewritten story."
+      "heading": "How it works behind the scenes",
+      "text": "Different generative architectures work differently. Autoregressive language models generate sequences one token at a time. Many image generators use diffusion, learning to turn noise into coherent images through a sequence of refinement steps. Their training objectives allow them to produce combinations that are not simply stored templates, although memorization and similarity to training examples can occur."
+    },
+    {
+      "heading": "A worked example",
+      "text": "A photo classifier can label a picture “cat”. A generative image system can create an illustration of a cat wearing a raincoat in a fictional garden. A language model can draft a description of that scene."
     },
     {
       "heading": "Check your understanding",
-      "text": "Does generating a realistic picture prove the event happened?"
+      "text": "How does generation differ from classification?"
     }
   ],
   "sources": [
     {
-      "label": "Further reading (background)",
-      "url": "https://learn.microsoft.com/en-us/training/modules/explore-ai-basics/"
+      "label": "Further reading — technical and educational background",
+      "url": "https://huggingface.co/learn/llm-course/chapter1/4"
     }
   ],
-  "check_answer": "Does generating a realistic picture prove the event happened? No. Generated content may be fictional.",
-  "stage": 1
+  "check_answer": "Classification chooses a category; generation constructs content.",
+  "stage": 1,
+  "practice": "Ask an assistant for three different short fictional invitations with the same date and location. Compare the wording while checking that the facts stay constant.",
+  "diagram": [
+    "Instructions",
+    "Learned representations",
+    "Generation",
+    "Review"
+  ]
 }

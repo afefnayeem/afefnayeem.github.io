@@ -1,37 +1,51 @@
 {
   "slug": "connecting-ai-to-applications",
-  "title": "Connecting AI to applications",
+  "title": "Connecting AI to applications and APIs",
   "category": "Learn",
   "kind": "lesson",
   "level": "Intermediate",
-  "stage": 4,
-  "order": 42,
+  "stage": 6,
+  "order": 7,
   "date": "2026-11-30",
   "tags": [
     "ai literacy",
+    "connecting ai to applications and apis",
     "academy"
   ],
-  "description": "Connected AI systems can access approved application data or actions through interfaces.",
+  "description": "An application programming interface (API) lets software request data or actions from another system in a defined format.",
   "sections": [
     {
-      "heading": "The idea in plain English",
-      "text": "Connected AI systems can access approved application data or actions through interfaces. Access should be limited to what the task requires."
+      "heading": "Start with the idea",
+      "text": "An application programming interface (API) lets software request data or actions from another system in a defined format. An AI application can use APIs through controlled tools to access current information or perform approved tasks."
     },
     {
-      "heading": "See it in everyday life",
-      "text": "A calendar assistant needs permission to read availability to suggest a meeting; sending invitations is a separate action."
+      "heading": "How it works behind the scenes",
+      "text": "A typical integration sends an authenticated request to an endpoint with structured arguments and receives a response. The host should validate arguments, apply least privilege, handle errors and respect rate limits. A secret API key belongs on a secure server or approved connector, never in a public static webpage. Some integrations use MCP to standardize the connection."
+    },
+    {
+      "heading": "A worked example",
+      "text": "A fictional inventory API can return stock for a product ID. The AI should not invent an inventory count when the request fails. A separate write operation to order stock would need more restrictive permissions."
     },
     {
       "heading": "Check your understanding",
-      "text": "Should a read-only scheduling assistant have permission to delete events?"
+      "text": "Can a public GitHub Pages website safely hide a secret API key in JavaScript?"
     }
   ],
-  "check_answer": "No. Use least privilege.",
-  "verify": "Try with fictional examples first and check the result against your objective.",
+  "check_answer": "No. Browser-delivered code and its secrets can be inspected.",
+  "verify": "Use the example to understand the mechanism; real systems differ in architecture and performance.",
   "sources": [
     {
-      "label": "OpenAI Academy: getting started",
-      "url": "https://openai.com/academy/getting-started/"
+      "label": "Further reading — technical and educational background",
+      "url": "https://www.anthropic.com/research/building-effective-agents"
     }
+  ],
+  "example": "A fictional inventory API can return stock for a product ID. The AI should not invent an inventory count when the request fails. A separate write operation to order stock would need more restrictive permissions.",
+  "practice": "Sketch a read-only inventory integration. Include success, item not found and service unavailable responses.",
+  "exercise": "Can a public GitHub Pages website safely hide a secret API key in JavaScript?",
+  "diagram": [
+    "Request",
+    "API authentication",
+    "Response",
+    "Validate result"
   ]
 }

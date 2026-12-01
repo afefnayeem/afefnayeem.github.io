@@ -3,36 +3,48 @@
   "title": "Human approval and safe automation",
   "category": "Learn",
   "kind": "lesson",
-  "level": "Practical",
-  "order": 34,
+  "level": "Advanced",
+  "order": 6,
   "date": "2026-11-30",
   "tags": [
-    "ai literacy"
+    "ai literacy",
+    "human approval and safe automation"
   ],
-  "description": "Human approval is a deliberate checkpoint before a system performs an action with consequences.",
-  "example": "A workflow drafts a refund response but waits for a reviewer before sending.",
-  "exercise": "If an approval is missing or expires, should the system send anyway? No. Stop or escalate according to the workflow policy.",
-  "verify": "Review must be meaningful, informed and logged.",
+  "description": "A system can automate low-risk work while leaving meaningful decisions to people.",
+  "example": "An email assistant drafts a response, shows the recipient and content, and requests approval before sending. If the recipient changes afterward, the workflow should request fresh approval.",
+  "exercise": "Does asking the model to be careful replace an authorization check?",
+  "verify": "Use the example to understand the mechanism; real systems differ in architecture and performance.",
   "sections": [
     {
-      "heading": "The idea in plain English",
-      "text": "Human approval is a deliberate checkpoint before a system performs an action with consequences. It should show what will happen and allow a reviewer to reject or modify it."
+      "heading": "Start with the idea",
+      "text": "A system can automate low-risk work while leaving meaningful decisions to people. Approval is especially important when an action can spend money, disclose data, delete information or affect someone else."
     },
     {
-      "heading": "See it in everyday life",
-      "text": "An assistant drafts a customer email and displays recipient, subject and content before any send action. A reviewer checks details."
+      "heading": "How it works behind the scenes",
+      "text": "Distinguish read-only actions from changes. Require clear authorization for consequential actions, show the proposed details, and bind approval to the actual operation. Use least privilege and trusted service-side checks. Build rollback options where possible. A confirmation step is useful only if the user can understand what they are approving."
+    },
+    {
+      "heading": "A worked example",
+      "text": "An email assistant drafts a response, shows the recipient and content, and requests approval before sending. If the recipient changes afterward, the workflow should request fresh approval."
     },
     {
       "heading": "Check your understanding",
-      "text": "If an approval is missing or expires, should the system send anyway?"
+      "text": "Does asking the model to be careful replace an authorization check?"
     }
   ],
   "sources": [
     {
-      "label": "AI risk management resources",
-      "url": "https://www.nist.gov/itl/ai-risk-management-framework"
+      "label": "Further reading — technical and educational background",
+      "url": "https://www.anthropic.com/research/building-effective-agents"
     }
   ],
-  "check_answer": "If an approval is missing or expires, should the system send anyway? No. Stop or escalate according to the workflow policy.",
-  "stage": 5
+  "check_answer": "No. The application and external service must enforce the boundary.",
+  "stage": 7,
+  "practice": "For a fictional shopping assistant, identify actions that can run automatically and actions requiring explicit confirmation.",
+  "diagram": [
+    "Draft action",
+    "Show details",
+    "Human approval",
+    "Authorized execution"
+  ]
 }

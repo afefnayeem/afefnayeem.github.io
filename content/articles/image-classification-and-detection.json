@@ -1,0 +1,50 @@
+{
+  "slug": "image-classification-and-detection",
+  "title": "Recognizing, locating and segmenting objects",
+  "category": "Learn",
+  "kind": "lesson",
+  "level": "Intermediate",
+  "stage": 5,
+  "order": 3,
+  "date": "2026-11-30",
+  "tags": [
+    "ai literacy",
+    "recognizing, locating and segmenting objects"
+  ],
+  "description": "Computer vision has several common tasks.",
+  "sections": [
+    {
+      "heading": "Start with the idea",
+      "text": "Computer vision has several common tasks. Classification assigns labels to an image. Object detection identifies and locates individual objects, often with bounding boxes. Segmentation assigns labels to regions or pixels, which can outline shapes more precisely."
+    },
+    {
+      "heading": "How it works behind the scenes",
+      "text": "Each task has a different output and training objective. Classification can say that a picture contains a dog. Detection may return a dog label and its location. Segmentation can mark pixels belonging to the dog. Training data and evaluation must match the intended task. Occlusion, unfamiliar objects and lighting affect quality."
+    },
+    {
+      "heading": "A worked example",
+      "text": "Imagine a photo containing two apples and a banana. Classification might identify fruit types; detection marks three locations; segmentation outlines each visible fruit. These are different answers to different questions."
+    },
+    {
+      "heading": "Check your understanding",
+      "text": "Which task is most useful for locating each item in a photo?"
+    }
+  ],
+  "example": "Imagine a photo containing two apples and a banana. Classification might identify fruit types; detection marks three locations; segmentation outlines each visible fruit. These are different answers to different questions.",
+  "practice": "Sketch three objects, draw a box around each and then trace their outlines. Compare what information each representation contains.",
+  "exercise": "Which task is most useful for locating each item in a photo?",
+  "check_answer": "Object detection, or instance segmentation when precise object outlines are needed.",
+  "verify": "Use the example to understand the mechanism; real systems differ in architecture and performance.",
+  "diagram": [
+    "Image",
+    "Classification labels",
+    "Detection boxes",
+    "Segmentation masks"
+  ],
+  "sources": [
+    {
+      "label": "Further reading — technical and educational background",
+      "url": "https://huggingface.co/learn/llm-course/chapter1/5"
+    }
+  ]
+}

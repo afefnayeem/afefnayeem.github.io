@@ -1,0 +1,50 @@
+{
+  "slug": "reinforcement-learning",
+  "title": "Reinforcement learning and feedback",
+  "category": "Learn",
+  "kind": "lesson",
+  "level": "Intermediate",
+  "stage": 3,
+  "order": 8,
+  "date": "2026-11-30",
+  "tags": [
+    "ai literacy",
+    "reinforcement learning and feedback"
+  ],
+  "description": "Reinforcement learning studies how an agent can learn actions that improve an objective through feedback.",
+  "sections": [
+    {
+      "heading": "Start with the idea",
+      "text": "Reinforcement learning studies how an agent can learn actions that improve an objective through feedback. Unlike labeled examples with a correct answer for each input, feedback may arrive after a sequence of decisions."
+    },
+    {
+      "heading": "How it works behind the scenes",
+      "text": "An agent observes a state, selects an action, receives a reward and observes the next state. Learning aims to improve a policy, or strategy, over time. The reward must represent the desired objective well; otherwise the learned behavior may exploit loopholes. Some language-model post-training uses preference-related objectives, but not all feedback systems use the same method."
+    },
+    {
+      "heading": "A worked example",
+      "text": "A robot in a simulated maze receives a reward for reaching an exit and a cost for unnecessary moves. It may explore alternative routes and gradually learn a useful strategy. An overly simplistic reward might encourage an unintended shortcut."
+    },
+    {
+      "heading": "Check your understanding",
+      "text": "Does the reward always capture what people actually want?"
+    }
+  ],
+  "example": "A robot in a simulated maze receives a reward for reaching an exit and a cost for unnecessary moves. It may explore alternative routes and gradually learn a useful strategy. An overly simplistic reward might encourage an unintended shortcut.",
+  "practice": "Sketch a three-room maze. Assign a reward for reaching the exit and a small penalty per move. Compare two paths.",
+  "exercise": "Does the reward always capture what people actually want?",
+  "check_answer": "No. Poorly designed rewards can produce unintended behavior.",
+  "verify": "Use the example to understand the mechanism; real systems differ in architecture and performance.",
+  "diagram": [
+    "State",
+    "Action",
+    "Reward",
+    "Update strategy"
+  ],
+  "sources": [
+    {
+      "label": "Further reading — technical and educational background",
+      "url": "https://developers.google.com/machine-learning/crash-course"
+    }
+  ]
+}

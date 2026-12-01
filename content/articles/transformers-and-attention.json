@@ -3,37 +3,49 @@
   "title": "Transformers and attention",
   "category": "Learn",
   "kind": "lesson",
-  "level": "Practical",
-  "order": 14,
+  "level": "Intermediate",
+  "order": 5,
   "date": "2026-11-30",
   "tags": [
     "ai literacy",
+    "transformers and attention",
     "practical"
   ],
-  "description": "Transformers use attention and other learned operations to build representations of sequences.",
-  "example": "In a sentence about a glass falling, context helps relate the pronoun it to the glass.",
-  "exercise": "Does attention literally mean human awareness? No. It is a numerical mechanism for combining information.",
-  "verify": "Attention weights alone are not a complete explanation of model decisions.",
+  "description": "A transformer is a neural network architecture that processes sequences using attention mechanisms and other learned transformations.",
+  "example": "Consider “The trophy did not fit in the suitcase because it was too small.” To interpret “it”, the model needs contextual clues. The word small makes suitcase a plausible referent. Different context can change the interpretation.",
+  "exercise": "Is attention the entire transformer?",
+  "verify": "Use the example to understand the mechanism; real systems differ in architecture and performance.",
   "sections": [
     {
-      "heading": "The idea in plain English",
-      "text": "Transformers use attention and other learned operations to build representations of sequences. Attention lets the model combine information from different positions, subject to its architecture and masks."
+      "heading": "Start with the idea",
+      "text": "A transformer is a neural network architecture that processes sequences using attention mechanisms and other learned transformations. Attention helps the model combine information from relevant parts of its input."
     },
     {
-      "heading": "See it in everyday life",
-      "text": "In 'The suitcase did not fit in the car because it was too large', context helps identify which object 'it' refers to. Attention is one mechanism for relating positions."
+      "heading": "How it works behind the scenes",
+      "text": "Token vectors are combined with position information. Attention computes relationships between query, key and value representations, producing weighted combinations of information. Multiple attention heads and feed-forward layers refine the representation. In a causal language model, attention is constrained so prediction cannot use future tokens. Attention weights are not a complete explanation of the model’s reasoning."
+    },
+    {
+      "heading": "A worked example",
+      "text": "Consider “The trophy did not fit in the suitcase because it was too small.” To interpret “it”, the model needs contextual clues. The word small makes suitcase a plausible referent. Different context can change the interpretation."
     },
     {
       "heading": "Check your understanding",
-      "text": "Does attention literally mean human awareness?"
+      "text": "Is attention the entire transformer?"
     }
   ],
   "sources": [
     {
-      "label": "Further reading (background)",
-      "url": "https://course.elementsofai.com/"
+      "label": "Further reading — technical and educational background",
+      "url": "https://huggingface.co/learn/llm-course/chapter1/4"
     }
   ],
-  "check_answer": "Does attention literally mean human awareness? No. It is a numerical mechanism for combining information.",
-  "stage": 3
+  "check_answer": "No. Transformers also contain other transformations, normalization, residual paths and position information.",
+  "stage": 4,
+  "practice": "Change “small” to “large” in that sentence. Explain why a reader might choose a different referent. This demonstrates why context matters, not a measurement of actual attention weights.",
+  "diagram": [
+    "Token vectors",
+    "Attention",
+    "Feed-forward layers",
+    "Output scores"
+  ]
 }

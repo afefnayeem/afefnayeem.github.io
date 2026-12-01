@@ -1,39 +1,52 @@
 {
   "slug": "large-language-models",
-  "title": "Large language models",
+  "title": "Large language models (LLMs)",
   "category": "Learn",
   "kind": "lesson",
-  "level": "Beginner",
-  "order": 7,
+  "level": "Intermediate",
+  "order": 1,
   "date": "2026-11-30",
   "tags": [
     "ai literacy",
+    "large language models (llms)",
     "beginner"
   ],
-  "description": "Imagine a very advanced writing partner trained to recognize patterns across large collections of text and other data.",
-  "example": "A model completes a sentence about a picnic, choosing words according to learned probabilities.",
-  "exercise": "If a model supplies a plausible date, is it verified? No. Check a reliable source; plausibility and truth are different.",
-  "verify": "A plausible continuation is not a verified fact.",
+  "description": "An LLM is a model trained on large collections of language and sometimes other types of data.",
+  "example": "With “The child packed a pencil and a ___ for school”, notebook is a plausible continuation. Change school to camping and the distribution may change. Repeating this process can produce long responses, code or structured output. Plausibility does not establish factual correctness.",
+  "exercise": "Does an LLM look up a database entry for every word it generates?",
+  "verify": "Use the example to understand the mechanism; real systems differ in architecture and performance.",
   "sections": [
     {
-      "heading": "The idea in plain English",
-      "text": "Imagine a very advanced writing partner trained to recognize patterns across large collections of text and other data. A language model processes your instructions and generates a response in small pieces called tokens. It does not need to have seen the exact sentence before."
+      "heading": "Start with the idea",
+      "text": "An LLM is a model trained on large collections of language and sometimes other types of data. It learns numerical relationships that allow it to generate, transform and interpret text. “Large” generally refers to model scale, although there is no universal parameter-count boundary."
     },
     {
-      "heading": "See it in everyday life",
-      "text": "Complete 'Please bring an umbrella because it is likely to ___'. Rain is a plausible continuation; other completions can also fit. Models use learned relationships and surrounding context to produce a distribution over possible next tokens."
+      "heading": "How it works behind the scenes",
+      "text": "In a typical autoregressive LLM, input text is broken into tokens, mapped to vectors and processed through many transformer layers. The model calculates scores for possible next tokens; a decoding method selects one and repeats the process until a stopping condition. Pretraining learns broad patterns; additional training can improve instruction following. A chat product may add retrieval, tools and moderation. The LLM itself is not a searchable encyclopedia."
+    },
+    {
+      "heading": "A worked example",
+      "text": "With “The child packed a pencil and a ___ for school”, notebook is a plausible continuation. Change school to camping and the distribution may change. Repeating this process can produce long responses, code or structured output. Plausibility does not establish factual correctness."
     },
     {
       "heading": "Check your understanding",
-      "text": "If a model supplies a plausible date, is it verified?"
+      "text": "Does an LLM look up a database entry for every word it generates?"
     }
   ],
   "sources": [
     {
-      "label": "Further reading (background)",
-      "url": "https://learn.microsoft.com/en-us/training/modules/explore-ai-basics/"
+      "label": "Further reading — technical and educational background",
+      "url": "https://huggingface.co/learn/llm-course/chapter2/2"
     }
   ],
-  "check_answer": "If a model supplies a plausible date, is it verified? No. Check a reliable source; plausibility and truth are different.",
-  "stage": 3
+  "check_answer": "Not normally. It generates from learned parameters and context, though an application may supply retrieved facts or tools.",
+  "stage": 4,
+  "practice": "Try completing two sentences yourself: “The bank approved my…” and “We sat on the river bank and…”. Notice how context changes the likely meaning and continuation.",
+  "diagram": [
+    "Text",
+    "Tokens",
+    "Transformer layers",
+    "Next token",
+    "Repeat"
+  ]
 }

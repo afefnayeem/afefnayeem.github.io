@@ -1,39 +1,52 @@
 {
   "slug": "ai-automation",
-  "title": "AI automation",
+  "title": "AI automation and ordinary workflows",
   "category": "Learn",
   "kind": "lesson",
   "level": "Advanced",
-  "order": 25,
+  "order": 4,
   "date": "2026-11-30",
   "tags": [
     "ai literacy",
+    "ai automation and ordinary workflows",
     "advanced"
   ],
-  "description": "Automation performs repeatable steps according to triggers and logic.",
-  "example": "A scheduled workflow collects reports, drafts a summary and requests approval.",
-  "exercise": "Which step should calculate a fixed invoice total? A deterministic calculation, not free-form generation.",
-  "verify": "Use deterministic rules when possible and handle duplicates, failures and costs.",
+  "description": "Automation runs repeatable steps with limited manual effort.",
+  "example": "A fictional inbox workflow classifies incoming customer emails, drafts a reply and sends the draft to a person for approval. The classification can be AI-driven while the approval and delivery are controlled by software.",
+  "exercise": "Which part should enforce whether an email may be sent?",
+  "verify": "Use the example to understand the mechanism; real systems differ in architecture and performance.",
   "sections": [
     {
-      "heading": "The idea in plain English",
-      "text": "Automation performs repeatable steps according to triggers and logic. AI may add flexible classification, extraction or drafting to a process that still uses deterministic checks."
+      "heading": "Start with the idea",
+      "text": "Automation runs repeatable steps with limited manual effort. AI can help with portions requiring interpretation, classification or drafting. Many steps in a successful AI workflow are ordinary software rules."
     },
     {
-      "heading": "See it in everyday life",
-      "text": "A form submission triggers a draft confirmation. AI summarizes the request; a rule checks mandatory fields; a person approves any sensitive action."
+      "heading": "How it works behind the scenes",
+      "text": "A workflow has a trigger, inputs, conditions, actions and outputs. Use deterministic logic for calculations and permissions. Use models for tasks such as interpreting unstructured messages, and validate their outputs before downstream actions. Add logs, error handling and retries where appropriate. Avoid automatic irreversible actions without review."
+    },
+    {
+      "heading": "A worked example",
+      "text": "A fictional inbox workflow classifies incoming customer emails, drafts a reply and sends the draft to a person for approval. The classification can be AI-driven while the approval and delivery are controlled by software."
     },
     {
       "heading": "Check your understanding",
-      "text": "Which step should calculate a fixed invoice total?"
+      "text": "Which part should enforce whether an email may be sent?"
     }
   ],
   "sources": [
     {
-      "label": "Further reading (background)",
-      "url": "https://www.nist.gov/itl/ai-risk-management-framework"
+      "label": "Further reading — technical and educational background",
+      "url": "https://www.anthropic.com/research/building-effective-agents"
     }
   ],
-  "check_answer": "Which step should calculate a fixed invoice total? A deterministic calculation, not free-form generation.",
-  "stage": 5
+  "check_answer": "A trusted workflow or service should enforce sending permissions, not the generated draft.",
+  "stage": 7,
+  "practice": "Map a daily repetitive task. Identify the trigger, decision points, actions, approval and failure path.",
+  "diagram": [
+    "Trigger",
+    "Classify",
+    "Draft",
+    "Approve",
+    "Execute"
+  ]
 }

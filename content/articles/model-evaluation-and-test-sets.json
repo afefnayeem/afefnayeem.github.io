@@ -1,37 +1,51 @@
 {
   "slug": "model-evaluation-and-test-sets",
-  "title": "Model evaluation and test sets",
+  "title": "Testing models and avoiding overfitting",
   "category": "Learn",
   "kind": "lesson",
   "level": "Intermediate",
   "stage": 3,
-  "order": 41,
+  "order": 7,
   "date": "2026-11-30",
   "tags": [
     "ai literacy",
+    "testing models and avoiding overfitting",
     "academy"
   ],
-  "description": "An evaluation set contains examples used to measure performance.",
+  "description": "A model can perform very well on training examples and poorly on unfamiliar data.",
   "sections": [
     {
-      "heading": "The idea in plain English",
-      "text": "An evaluation set contains examples used to measure performance. Keep it separate from training and choose metrics reflecting the consequences of mistakes."
+      "heading": "Start with the idea",
+      "text": "A model can perform very well on training examples and poorly on unfamiliar data. This is called overfitting. Evaluation tests whether the learned relationships work beyond the examples used to adjust the model."
     },
     {
-      "heading": "See it in everyday life",
-      "text": "A spam filter that catches 90 of 100 spam emails but also blocks many legitimate messages has an important trade-off."
+      "heading": "How it works behind the scenes",
+      "text": "A common setup splits data into training, validation and test sets. Training fits parameters, validation guides choices, and the test set is reserved for final assessment. Data leakage and repeated tuning on the test set can distort results. Measure performance on different relevant slices, including rare cases."
+    },
+    {
+      "heading": "A worked example",
+      "text": "A fruit model trained on studio photographs may perform well on similar pictures but poorly on a kitchen counter. Testing on different lighting, backgrounds and cameras reveals the gap."
     },
     {
       "heading": "Check your understanding",
-      "text": "Why test ordinary and unusual cases?"
+      "text": "Why is training accuracy not enough?"
     }
   ],
-  "check_answer": "To discover weaknesses hidden by averages.",
-  "verify": "Try with fictional examples first and check the result against your objective.",
+  "check_answer": "It does not show how well the model handles unfamiliar data.",
+  "verify": "Use the example to understand the mechanism; real systems differ in architecture and performance.",
   "sources": [
     {
-      "label": "OpenAI Academy: getting started",
-      "url": "https://openai.com/academy/getting-started/"
+      "label": "Further reading — technical and educational background",
+      "url": "https://developers.google.com/machine-learning/crash-course"
     }
+  ],
+  "example": "A fruit model trained on studio photographs may perform well on similar pictures but poorly on a kitchen counter. Testing on different lighting, backgrounds and cameras reveals the gap.",
+  "practice": "Write a test set for a fictional photo classifier that includes unusual angles, partially hidden objects and poor lighting.",
+  "exercise": "Why is training accuracy not enough?",
+  "diagram": [
+    "Train",
+    "Validate",
+    "Hold-out test",
+    "Monitor"
   ]
 }

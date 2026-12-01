@@ -5,33 +5,47 @@
   "kind": "lesson",
   "level": "Beginner",
   "stage": 2,
-  "order": 37,
+  "order": 3,
   "date": "2026-11-30",
   "tags": [
     "ai literacy",
+    "working with documents",
     "academy"
   ],
-  "description": "When a supported AI tool accepts documents, it may extract text or interpret pages.",
+  "description": "AI can help summarize, compare and ask questions about documents.",
   "sections": [
     {
-      "heading": "The idea in plain English",
-      "text": "When a supported AI tool accepts documents, it may extract text or interpret pages. Ask it to cite sections and distinguish what appears in the document from its own suggestions."
+      "heading": "Start with the idea",
+      "text": "AI can help summarize, compare and ask questions about documents. Uploading a file does not necessarily mean every page is visible to the model at once. The application may extract text, split it into passages, render pages or retrieve selected portions."
     },
     {
-      "heading": "See it in everyday life",
-      "text": "Use a public event brochure and ask for a table of activities, dates and page references. Compare two rows against the brochure."
+      "heading": "How it works behind the scenes",
+      "text": "A digital PDF may contain selectable text, while a scanned PDF contains pictures of pages. OCR or a vision system may be required for the latter. Tables and columns can be extracted incorrectly. For long documents, retrieval and chunking can limit what the model sees. Request source locations and inspect the original passages."
+    },
+    {
+      "heading": "A worked example",
+      "text": "Give an assistant a fictional event policy with three rules. Ask “Which rule governs cancellation?” Request the exact sentence or page. If it cannot find the evidence, a good answer should state that."
     },
     {
       "heading": "Check your understanding",
-      "text": "What if a date is not in the brochure?"
+      "text": "Does a file upload guarantee the model saw the entire file?"
     }
   ],
-  "check_answer": "Mark it unknown and verify with the organizer.",
-  "verify": "Try with fictional examples first and check the result against your objective.",
+  "check_answer": "No. File processing varies; check coverage and source locations.",
+  "verify": "Use the example to understand the mechanism; real systems differ in architecture and performance.",
   "sources": [
     {
-      "label": "OpenAI Academy: getting started",
-      "url": "https://openai.com/academy/getting-started/"
+      "label": "Further reading — technical and educational background",
+      "url": "https://docs.cloud.google.com/vision/docs/ocr"
     }
+  ],
+  "example": "Give an assistant a fictional event policy with three rules. Ask “Which rule governs cancellation?” Request the exact sentence or page. If it cannot find the evidence, a good answer should state that.",
+  "practice": "Create a one-page fictional club policy and ask for a summary and three questions whose answers are directly supported by the text.",
+  "exercise": "Does a file upload guarantee the model saw the entire file?",
+  "diagram": [
+    "Document",
+    "Extraction or retrieval",
+    "Relevant context",
+    "Answer"
   ]
 }

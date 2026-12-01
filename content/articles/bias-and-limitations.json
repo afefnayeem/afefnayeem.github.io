@@ -1,39 +1,51 @@
 {
   "slug": "bias-and-limitations",
-  "title": "Bias and limitations",
+  "title": "Bias, limitations and fairness",
   "category": "Learn",
   "kind": "lesson",
   "level": "Advanced",
-  "order": 27,
+  "order": 4,
   "date": "2026-11-30",
   "tags": [
     "ai literacy",
+    "bias, limitations and fairness",
     "advanced"
   ],
-  "description": "AI systems reflect training data, design decisions and evaluation choices.",
-  "example": "A hiring-related classifier may behave differently across groups because of biased historical data.",
-  "exercise": "How can you find uneven performance? Test representative examples and inspect errors across relevant conditions.",
-  "verify": "Small tests cannot prove fairness; high-impact systems require appropriate evaluation.",
+  "description": "A model learns from data and design choices.",
+  "example": "A fictional speech recognition system trained mostly on quiet recordings may perform poorly in noisy rooms or with underrepresented accents. More representative testing can reveal where improvement is needed.",
+  "exercise": "Can a high overall accuracy score hide important failures?",
+  "verify": "Use the example to understand the mechanism; real systems differ in architecture and performance.",
   "sections": [
     {
-      "heading": "The idea in plain English",
-      "text": "AI systems reflect training data, design decisions and evaluation choices. Errors may differ across groups, languages or situations. Test for the actual users and context."
+      "heading": "Start with the idea",
+      "text": "A model learns from data and design choices. If the data is unrepresentative or the task is poorly defined, the model may behave differently for different situations or groups."
     },
     {
-      "heading": "See it in everyday life",
-      "text": "A translation assistant performs well on formal text but struggles with a regional dialect. A benchmark average can hide this difference."
+      "heading": "How it works behind the scenes",
+      "text": "Bias can enter through data collection, labeling, model objectives, deployment context and feedback loops. Overall accuracy can conceal errors for important subgroups. Evaluate relevant slices, inspect failure cases and avoid using a model as the sole basis for consequential decisions about people."
+    },
+    {
+      "heading": "A worked example",
+      "text": "A fictional speech recognition system trained mostly on quiet recordings may perform poorly in noisy rooms or with underrepresented accents. More representative testing can reveal where improvement is needed."
     },
     {
       "heading": "Check your understanding",
-      "text": "How can you find uneven performance?"
+      "text": "Can a high overall accuracy score hide important failures?"
     }
   ],
   "sources": [
     {
-      "label": "Further reading (background)",
+      "label": "Further reading — technical and educational background",
       "url": "https://www.nist.gov/itl/ai-risk-management-framework"
     }
   ],
-  "check_answer": "How can you find uneven performance? Test representative examples and inspect errors across relevant conditions.",
-  "stage": 6
+  "check_answer": "Yes. Examine performance across relevant conditions and groups.",
+  "stage": 8,
+  "practice": "Design a test set for a hypothetical voice assistant that includes varied speakers, noise levels and microphones.",
+  "diagram": [
+    "Data",
+    "Model behavior",
+    "Group and scenario tests",
+    "Mitigation"
+  ]
 }

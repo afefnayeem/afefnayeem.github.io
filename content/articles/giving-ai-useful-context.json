@@ -1,37 +1,51 @@
 {
   "slug": "giving-ai-useful-context",
-  "title": "Giving AI useful context",
+  "title": "Give AI useful context",
   "category": "Learn",
   "kind": "lesson",
   "level": "Beginner",
   "stage": 2,
-  "order": 36,
+  "order": 2,
   "date": "2026-11-30",
   "tags": [
     "ai literacy",
+    "give ai useful context",
     "academy"
   ],
-  "description": "Context gives an assistant the information it needs to make the answer relevant.",
+  "description": "Context is the information available to the model when it answers.",
   "sections": [
     {
-      "heading": "The idea in plain English",
-      "text": "Context gives an assistant the information it needs to make the answer relevant. Include only details that matter and that you are allowed to share."
+      "heading": "Start with the idea",
+      "text": "Context is the information available to the model when it answers. Useful context tells the assistant what matters: your goal, relevant facts, examples, definitions and constraints. More context is not automatically better."
     },
     {
-      "heading": "See it in everyday life",
-      "text": "Compare 'make a study plan' with 'make a 20-minute weekday plan for beginner French, focusing on speaking'."
+      "heading": "How it works behind the scenes",
+      "text": "Applications assemble a model input from messages, instructions and sometimes retrieved information. The model cannot use facts that are unavailable unless it infers them, has learned related patterns or gets them through tools. Too much unrelated context can distract the model or exceed its input limit. Use relevant information and explicitly distinguish facts from assumptions."
+    },
+    {
+      "heading": "A worked example",
+      "text": "“Plan a meal” leaves many choices open. Adding “four people, vegetarian, 30 minutes, no oven, ingredients are lentils and rice” narrows the solution. A good answer should not invent another kitchen appliance."
     },
     {
       "heading": "Check your understanding",
-      "text": "Which request is easier to tailor?"
+      "text": "Should you include every document you possess?"
     }
   ],
-  "check_answer": "The second; it states level, time and goal.",
-  "verify": "Try with fictional examples first and check the result against your objective.",
+  "check_answer": "No. Include the smallest relevant set and avoid unnecessary sensitive data.",
+  "verify": "Use the example to understand the mechanism; real systems differ in architecture and performance.",
   "sources": [
     {
-      "label": "OpenAI Academy: getting started",
-      "url": "https://openai.com/academy/getting-started/"
+      "label": "Further reading — technical and educational background",
+      "url": "https://huggingface.co/learn/llm-course/chapter1/4"
     }
+  ],
+  "example": "“Plan a meal” leaves many choices open. Adding “four people, vegetarian, 30 minutes, no oven, ingredients are lentils and rice” narrows the solution. A good answer should not invent another kitchen appliance.",
+  "practice": "Take any planning task. List five facts that affect the answer, then remove any irrelevant private details before providing the prompt.",
+  "exercise": "Should you include every document you possess?",
+  "diagram": [
+    "Relevant facts",
+    "Instructions",
+    "Model context",
+    "Response"
   ]
 }

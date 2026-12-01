@@ -1,0 +1,50 @@
+{
+  "slug": "data-features-labels",
+  "title": "Data, features and labels",
+  "category": "Learn",
+  "kind": "lesson",
+  "level": "Intermediate",
+  "stage": 3,
+  "order": 5,
+  "date": "2026-11-30",
+  "tags": [
+    "ai literacy",
+    "data, features and labels"
+  ],
+  "description": "Data is the material a model learns from.",
+  "sections": [
+    {
+      "heading": "Start with the idea",
+      "text": "Data is the material a model learns from. A feature is information used to predict something; a label is the expected output for a supervised example. Selecting useful inputs and collecting accurate labels are important parts of building reliable models."
+    },
+    {
+      "heading": "How it works behind the scenes",
+      "text": "For structured data, a feature could be a number or category. Text and images are often converted into learned numerical representations. Labels may be created by people or derived from records. If information from the future leaks into features, a model may appear accurate during testing but fail in practice. The dataset should reflect real deployment conditions."
+    },
+    {
+      "heading": "A worked example",
+      "text": "To predict whether a delivery will be late, distance and weather available before departure may be legitimate features. The actual arrival time is the label and must not be provided as an input at prediction time."
+    },
+    {
+      "heading": "Check your understanding",
+      "text": "Why not include the actual arrival time when predicting lateness?"
+    }
+  ],
+  "example": "To predict whether a delivery will be late, distance and weather available before departure may be legitimate features. The actual arrival time is the label and must not be provided as an input at prediction time.",
+  "practice": "Create five fictional rows with distance, departure time and late/not late. Identify which columns are available before the prediction and which define the answer.",
+  "exercise": "Why not include the actual arrival time when predicting lateness?",
+  "check_answer": "It leaks the answer into the input, giving a misleading estimate of real performance.",
+  "verify": "Use the example to understand the mechanism; real systems differ in architecture and performance.",
+  "diagram": [
+    "Raw records",
+    "Features and labels",
+    "Train model",
+    "New prediction"
+  ],
+  "sources": [
+    {
+      "label": "Further reading — technical and educational background",
+      "url": "https://developers.google.com/machine-learning/crash-course"
+    }
+  ]
+}

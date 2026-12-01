@@ -1,39 +1,51 @@
 {
   "slug": "small-language-models",
-  "title": "Small language models",
+  "title": "Small language models (SLMs)",
   "category": "Learn",
   "kind": "lesson",
-  "level": "Beginner",
-  "order": 8,
+  "level": "Intermediate",
+  "order": 7,
   "date": "2026-11-30",
   "tags": [
     "ai literacy",
+    "small language models (slms)",
     "beginner"
   ],
-  "description": "Smaller language models generally have fewer parameters than larger ones.",
-  "example": "A compact model might classify support messages on a device.",
-  "exercise": "Does smaller always mean worse? No. Measure quality, speed and resource use on the actual task.",
-  "verify": "Size alone does not determine quality; benchmark the actual task.",
+  "description": "A smaller language model has fewer parameters or a more compact design compared with larger alternatives.",
+  "example": "A local model might categorize support tickets into five topics, while a larger model helps analyze complex documents. Compare both on the same test examples before choosing.",
+  "exercise": "Is a smaller model necessarily less useful?",
+  "verify": "Use the example to understand the mechanism; real systems differ in architecture and performance.",
   "sections": [
     {
-      "heading": "The idea in plain English",
-      "text": "Smaller language models generally have fewer parameters than larger ones. They may require less memory and computation, but their suitability depends on training, architecture and the task."
+      "heading": "Start with the idea",
+      "text": "A smaller language model has fewer parameters or a more compact design compared with larger alternatives. It can be useful when a task is narrow, a device has limited memory or latency matters."
     },
     {
-      "heading": "See it in everyday life",
-      "text": "A compact model that classifies support requests might work well on a local device; a complex reasoning problem may benefit from a more capable model."
+      "heading": "How it works behind the scenes",
+      "text": "Model size affects memory and computational requirements, but performance also depends on architecture, training data, quantization, task and evaluation. Distillation transfers useful behavior from a larger teacher to a smaller student. Quantization reduces numerical precision to lower memory requirements, with possible quality trade-offs. A small model can be a good fit for extraction or classification without needing a broad assistant."
+    },
+    {
+      "heading": "A worked example",
+      "text": "A local model might categorize support tickets into five topics, while a larger model helps analyze complex documents. Compare both on the same test examples before choosing."
     },
     {
       "heading": "Check your understanding",
-      "text": "Does smaller always mean worse?"
+      "text": "Is a smaller model necessarily less useful?"
     }
   ],
   "sources": [
     {
-      "label": "Further reading (background)",
-      "url": "https://learn.microsoft.com/en-us/training/modules/explore-ai-basics/"
+      "label": "Further reading — technical and educational background",
+      "url": "https://huggingface.co/learn/llm-course/chapter1/4"
     }
   ],
-  "check_answer": "Does smaller always mean worse? No. Measure quality, speed and resource use on the actual task.",
-  "stage": 3
+  "check_answer": "No. It may be better suited to a particular task or deployment constraint.",
+  "stage": 4,
+  "practice": "Define a narrow task with ten example inputs and a desired output. Decide which quality, speed and privacy constraints matter most.",
+  "diagram": [
+    "Task",
+    "Model size",
+    "Resource trade-offs",
+    "Evaluation"
+  ]
 }

@@ -4,36 +4,48 @@
   "category": "Learn",
   "kind": "lesson",
   "level": "Advanced",
-  "order": 30,
+  "order": 2,
   "date": "2026-11-30",
   "tags": [
     "ai literacy",
+    "how to evaluate ai answers",
     "advanced"
   ],
-  "description": "Evaluation compares outputs against clear criteria and known evidence.",
-  "example": "For a budget table, check sums manually and verify every assumption.",
-  "exercise": "Why include unanswerable questions? To test whether the system invents unsupported answers.",
-  "verify": "Do not use another model’s agreement as your only verification.",
+  "description": "A useful answer should fit the task, respect constraints and be supported by the relevant information.",
+  "example": "If an assistant summarizes a fictional handbook, compare every important claim with the handbook. A beautiful summary that reverses an exception is not successful.",
+  "exercise": "Should all AI tasks use the same metric?",
+  "verify": "Use the example to understand the mechanism; real systems differ in architecture and performance.",
   "sections": [
     {
-      "heading": "The idea in plain English",
-      "text": "Evaluation compares outputs against clear criteria and known evidence. A useful test set includes ordinary cases, edge cases and failure cases, not just impressive demos."
+      "heading": "Start with the idea",
+      "text": "A useful answer should fit the task, respect constraints and be supported by the relevant information. Evaluation is the process of checking these properties systematically."
     },
     {
-      "heading": "See it in everyday life",
-      "text": "For an FAQ assistant, create ten questions with verified answers and two questions with no answer in the handbook. Check correctness and whether it admits missing evidence."
+      "heading": "How it works behind the scenes",
+      "text": "For factual answers, inspect original sources and dates. For calculations, reproduce the arithmetic. For creative tasks, check whether the result meets the requested format and audience. For automated systems, build test cases that cover normal, difficult and failure scenarios. Record what passed and what remains uncertain."
+    },
+    {
+      "heading": "A worked example",
+      "text": "If an assistant summarizes a fictional handbook, compare every important claim with the handbook. A beautiful summary that reverses an exception is not successful."
     },
     {
       "heading": "Check your understanding",
-      "text": "Why include unanswerable questions?"
+      "text": "Should all AI tasks use the same metric?"
     }
   ],
   "sources": [
     {
-      "label": "Further reading (background)",
+      "label": "Further reading — technical and educational background",
       "url": "https://www.nist.gov/itl/ai-risk-management-framework"
     }
   ],
-  "check_answer": "Why include unanswerable questions? To test whether the system invents unsupported answers.",
-  "stage": 2
+  "check_answer": "No. The metric should reflect the task and consequences of mistakes.",
+  "stage": 8,
+  "practice": "Create a five-point rubric for a travel itinerary: budget, dates, transportation, realistic timing and accessibility. Assess a sample itinerary against it.",
+  "diagram": [
+    "Define success",
+    "Test examples",
+    "Compare evidence",
+    "Improve"
+  ]
 }

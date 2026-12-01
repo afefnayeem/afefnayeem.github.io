@@ -1,0 +1,50 @@
+{
+  "slug": "audio-and-speech-ai",
+  "title": "How AI listens and speaks",
+  "category": "Learn",
+  "kind": "lesson",
+  "level": "Intermediate",
+  "stage": 5,
+  "order": 5,
+  "date": "2026-11-30",
+  "tags": [
+    "ai literacy",
+    "how ai listens and speaks"
+  ],
+  "description": "Speech recognition converts audio into text.",
+  "sections": [
+    {
+      "heading": "Start with the idea",
+      "text": "Speech recognition converts audio into text. Text-to-speech produces audio from text. Audio understanding may also include recognizing music, events or acoustic patterns. These are related but distinct tasks."
+    },
+    {
+      "heading": "How it works behind the scenes",
+      "text": "An audio recording is a sequence of sampled waveform values. Many speech systems transform audio into features representing frequency over time, then use learned models to predict text or other representations. Speech synthesis generates a waveform or intermediate representation conditioned on text and voice characteristics. Noise, accents, overlapping speakers and microphones affect accuracy."
+    },
+    {
+      "heading": "A worked example",
+      "text": "A meeting recording can be transcribed and then summarized. A wrong transcription of a name can affect the summary, so review the important details. Text-to-speech can read the corrected summary aloud."
+    },
+    {
+      "heading": "Check your understanding",
+      "text": "Is a transcript always an exact record of speech?"
+    }
+  ],
+  "example": "A meeting recording can be transcribed and then summarized. A wrong transcription of a name can affect the summary, so review the important details. Text-to-speech can read the corrected summary aloud.",
+  "practice": "Record a short fictional announcement and compare the transcription with the original. Note which words were difficult to recognize.",
+  "exercise": "Is a transcript always an exact record of speech?",
+  "check_answer": "No. Review critical details, names and numbers against the audio.",
+  "verify": "Use the example to understand the mechanism; real systems differ in architecture and performance.",
+  "diagram": [
+    "Waveform",
+    "Audio features",
+    "Recognition",
+    "Text or generated audio"
+  ],
+  "sources": [
+    {
+      "label": "Further reading — technical and educational background",
+      "url": "https://huggingface.co/learn/llm-course/chapter1/5"
+    }
+  ]
+}

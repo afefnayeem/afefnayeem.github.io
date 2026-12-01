@@ -8,32 +8,43 @@
   "date": "2026-11-30",
   "tags": [
     "ai literacy",
+    "ai versus traditional software",
     "beginner"
   ],
-  "description": "Traditional software often applies explicit instructions.",
-  "example": "A tax calculator applies rules while a document classifier estimates a label from patterns.",
-  "exercise": "Which is better for adding a known sales tax? A deterministic calculation. Pattern recognition helps when rules alone cannot capture variability.",
-  "verify": "Learned predictions still require validation and ordinary software controls.",
+  "description": "Ordinary software follows instructions specified by developers.",
+  "example": "A shopping site can calculate order totals with exact arithmetic while using a learned recommendation model to suggest products. A chatbot can draft an answer but call a calculator when exact arithmetic is needed.",
+  "exercise": "Which approach is best for calculating a known sales tax rate?",
+  "verify": "Use the example to understand the mechanism; real systems differ in architecture and performance.",
   "sections": [
     {
-      "heading": "The idea in plain English",
-      "text": "Traditional software often applies explicit instructions. Machine learning learns a decision function from examples. Both can be combined in a single application."
+      "heading": "Start with the idea",
+      "text": "Ordinary software follows instructions specified by developers. Machine learning uses a model fitted to examples to make predictions on new inputs. Many useful products combine both approaches."
     },
     {
-      "heading": "See it in everyday life",
-      "text": "A checkout rule adds tax with a formula; a fraud detection model estimates whether an unusual transaction looks suspicious. The formula should not be replaced with a guess."
+      "heading": "How it works behind the scenes",
+      "text": "For a tax calculation with clear rules, a deterministic formula is often appropriate. For classifying free-form comments, hand-writing every possible rule is difficult; a model can learn relationships between text and labels. The program still contains code to load inputs, call the model and validate output. Machine learning does not remove the need for conventional engineering."
+    },
+    {
+      "heading": "A worked example",
+      "text": "A shopping site can calculate order totals with exact arithmetic while using a learned recommendation model to suggest products. A chatbot can draft an answer but call a calculator when exact arithmetic is needed."
     },
     {
       "heading": "Check your understanding",
-      "text": "Which is better for adding a known sales tax?"
+      "text": "Which approach is best for calculating a known sales tax rate?"
     }
   ],
   "sources": [
     {
-      "label": "Further reading (background)",
-      "url": "https://learn.microsoft.com/en-us/training/modules/explore-ai-basics/"
+      "label": "Further reading — technical and educational background",
+      "url": "https://developers.google.com/machine-learning/crash-course"
     }
   ],
-  "check_answer": "Which is better for adding a known sales tax? A deterministic calculation. Pattern recognition helps when rules alone cannot capture variability.",
-  "stage": 1
+  "check_answer": "A deterministic formula is a better default for exact arithmetic governed by a known rule.",
+  "stage": 1,
+  "practice": "Choose a household task such as adding expenses or grouping receipts by type. Decide which portion should use a rule and which could use AI.",
+  "diagram": [
+    "Rules for certainty",
+    "Models for patterns",
+    "Validation"
+  ]
 }

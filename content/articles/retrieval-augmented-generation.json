@@ -1,39 +1,52 @@
 {
   "slug": "retrieval-augmented-generation",
-  "title": "Retrieval-augmented generation",
+  "title": "RAG: retrieval-augmented generation",
   "category": "Learn",
   "kind": "lesson",
-  "level": "Practical",
-  "order": 17,
+  "level": "Intermediate",
+  "order": 1,
   "date": "2026-11-30",
   "tags": [
     "ai literacy",
+    "rag: retrieval-augmented generation",
     "practical"
   ],
-  "description": "RAG retrieves relevant external information and supplies it to a generative model as context.",
-  "example": "A library assistant retrieves policy paragraphs before drafting an answer about borrowing.",
-  "exercise": "What should happen if the system retrieves last year's timetable? Check dates and prefer current approved sources.",
-  "verify": "Retrieved material may be wrong, incomplete or malicious; permissions matter.",
+  "description": "RAG is a design pattern that gives a generative model access to relevant external information at answer time.",
+  "example": "A fictional library handbook says members may borrow five books for 21 days, with a seven-day loan for new releases. For “How long can I borrow a new release?” retrieval should find the exception and the answer should cite the seven-day rule, not invent an answer or simply use the general rule.",
+  "exercise": "Does RAG train the model on the retrieved documents?",
+  "verify": "Use the example to understand the mechanism; real systems differ in architecture and performance.",
   "sections": [
     {
-      "heading": "The idea in plain English",
-      "text": "RAG retrieves relevant external information and supplies it to a generative model as context. Retrieval can improve grounding, but the retrieved evidence can be incomplete or outdated."
+      "heading": "Start with the idea",
+      "text": "RAG is a design pattern that gives a generative model access to relevant external information at answer time. Think of an open-book exam: instead of relying only on what it learned earlier, the assistant receives selected passages from a reference collection. The model weights need not change."
     },
     {
-      "heading": "See it in everyday life",
-      "text": "A library assistant searches approved opening-hours documents, then answers using the retrieved passage and links to it. If no relevant passage exists, it can say the answer is unavailable."
+      "heading": "How it works behind the scenes",
+      "text": "A typical RAG system has two phases. In preparation, authorized documents are parsed, divided into chunks and indexed using text search, embeddings or both. At question time the system retrieves candidates, optionally reranks them, and places selected passages in the model context. The model generates an answer based on that context, ideally with source references. Access checks should happen during retrieval, not just in the answer. Retrieval can miss evidence; a model can also misread good evidence."
+    },
+    {
+      "heading": "A worked example",
+      "text": "A fictional library handbook says members may borrow five books for 21 days, with a seven-day loan for new releases. For “How long can I borrow a new release?” retrieval should find the exception and the answer should cite the seven-day rule, not invent an answer or simply use the general rule."
     },
     {
       "heading": "Check your understanding",
-      "text": "What should happen if the system retrieves last year's timetable?"
+      "text": "Does RAG train the model on the retrieved documents?"
     }
   ],
   "sources": [
     {
-      "label": "Further reading (background)",
-      "url": "https://www.nist.gov/itl/ai-risk-management-framework"
+      "label": "Further reading — technical and educational background",
+      "url": "https://www.ibm.com/think/topics/retrieval-augmented-generation"
     }
   ],
-  "check_answer": "What should happen if the system retrieves last year's timetable? Check dates and prefer current approved sources.",
-  "stage": 4
+  "check_answer": "No. RAG supplies relevant information during inference. Fine-tuning changes model parameters.",
+  "stage": 6,
+  "practice": "Create a small handbook with three rules. Ask a question, manually select the relevant paragraph, then give only that paragraph and the question to an assistant. Compare with the same question without the paragraph. This is a manual simulation of retrieval-augmented generation.",
+  "diagram": [
+    "Documents",
+    "Chunks and index",
+    "Retrieve relevant passages",
+    "Model context",
+    "Grounded answer"
+  ]
 }

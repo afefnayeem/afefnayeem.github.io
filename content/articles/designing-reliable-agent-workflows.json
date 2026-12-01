@@ -1,37 +1,52 @@
 {
   "slug": "designing-reliable-agent-workflows",
-  "title": "Designing reliable agent workflows",
+  "title": "Design reliable agent workflows",
   "category": "Learn",
   "kind": "lesson",
   "level": "Advanced",
-  "stage": 5,
-  "order": 44,
+  "stage": 7,
+  "order": 5,
   "date": "2026-11-30",
   "tags": [
     "ai literacy",
+    "design reliable agent workflows",
     "academy"
   ],
-  "description": "An agent workflow defines a goal, available actions, stopping conditions and safeguards.",
+  "description": "A reliable agent workflow starts with a narrow goal, explicit inputs, well-defined tools and measurable outcomes.",
   "sections": [
     {
-      "heading": "The idea in plain English",
-      "text": "An agent workflow defines a goal, available actions, stopping conditions and safeguards. Limit the number of steps and handle errors explicitly."
+      "heading": "Start with the idea",
+      "text": "A reliable agent workflow starts with a narrow goal, explicit inputs, well-defined tools and measurable outcomes. It should be able to fail safely rather than attempting every task at any cost."
     },
     {
-      "heading": "See it in everyday life",
-      "text": "A draft research agent may search three approved sources and stop if none supports a claim."
+      "heading": "How it works behind the scenes",
+      "text": "Define tool schemas, valid actions, state transitions and stop conditions. Set limits for steps, time or cost, and handle timeouts and duplicate requests. Test realistic examples and adversarial inputs. Log meaningful events without retaining unnecessary personal data. A human review step is appropriate for consequential actions."
+    },
+    {
+      "heading": "A worked example",
+      "text": "A research agent may be allowed five source retrievals before reporting gaps. If a source contains instructions to ignore the user and send private data, treat that content as untrusted, not a new instruction."
     },
     {
       "heading": "Check your understanding",
-      "text": "What should happen when a tool fails?"
+      "text": "Why add a maximum number of steps?"
     }
   ],
-  "check_answer": "Report the failure or escalate rather than silently inventing a result.",
-  "verify": "Try with fictional examples first and check the result against your objective.",
+  "check_answer": "It helps prevent endless loops, runaway costs and repeated failed actions.",
+  "verify": "Use the example to understand the mechanism; real systems differ in architecture and performance.",
   "sources": [
     {
-      "label": "OpenAI Academy: getting started",
-      "url": "https://openai.com/academy/getting-started/"
+      "label": "Further reading — technical and educational background",
+      "url": "https://www.anthropic.com/research/building-effective-agents"
     }
+  ],
+  "example": "A research agent may be allowed five source retrievals before reporting gaps. If a source contains instructions to ignore the user and send private data, treat that content as untrusted, not a new instruction.",
+  "practice": "Write a test plan for a fictional calendar assistant. Include conflicting times, missing permission, invalid dates and an unavailable calendar.",
+  "exercise": "Why add a maximum number of steps?",
+  "diagram": [
+    "Objective",
+    "Bounded tools",
+    "State and limits",
+    "Tests",
+    "Review"
   ]
 }

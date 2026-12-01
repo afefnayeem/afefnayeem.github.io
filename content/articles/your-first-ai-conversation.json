@@ -5,33 +5,47 @@
   "kind": "lesson",
   "level": "Beginner",
   "stage": 1,
-  "order": 35,
+  "order": 5,
   "date": "2026-11-30",
   "tags": [
     "ai literacy",
+    "your first ai conversation",
     "academy"
   ],
-  "description": "Begin with one task you understand well.",
+  "description": "A conversational AI assistant lets you describe a task in ordinary language.",
   "sections": [
     {
-      "heading": "The idea in plain English",
-      "text": "Begin with one task you understand well. Describe the outcome, your circumstances and what kind of answer you want. Treat the first reply as the start of a conversation, not the final product."
+      "heading": "Start with the idea",
+      "text": "A conversational AI assistant lets you describe a task in ordinary language. You do not need to learn code or special commands to begin. The most useful first task is small, clear and easy to evaluate."
     },
     {
-      "heading": "See it in everyday life",
-      "text": "Ask for three lunch ideas using bread, eggs and tomatoes, then add a ten-minute time limit and request substitutions."
+      "heading": "How it works behind the scenes",
+      "text": "The chat interface sends your message and relevant context to a model. A model generates text, and the application displays it. Depending on the product and settings, it may also retrieve documents, search the web or call a tool. Follow-up messages can refine the result; they are not automatically retraining the model."
+    },
+    {
+      "heading": "A worked example",
+      "text": "Start with “I have 20 minutes and three ingredients: eggs, bread and tomatoes. Suggest two simple breakfast ideas.” Follow up with “Make the second idea suitable for a packed lunch.” The second request changes the constraints without needing to start over."
     },
     {
       "heading": "Check your understanding",
-      "text": "What changed when you added a time limit?"
+      "text": "Does a follow-up message necessarily train the model?"
     }
   ],
-  "check_answer": "The output should become more specific to your real constraint.",
-  "verify": "Try with fictional examples first and check the result against your objective.",
+  "check_answer": "No. It typically adds context to the current conversation; training is a different process.",
+  "verify": "Use the example to understand the mechanism; real systems differ in architecture and performance.",
   "sources": [
     {
-      "label": "OpenAI Academy: getting started",
-      "url": "https://openai.com/academy/getting-started/"
+      "label": "Further reading — technical and educational background",
+      "url": "https://learn.microsoft.com/en-us/training/modules/explore-ai-basics/"
     }
+  ],
+  "example": "Start with “I have 20 minutes and three ingredients: eggs, bread and tomatoes. Suggest two simple breakfast ideas.” Follow up with “Make the second idea suitable for a packed lunch.” The second request changes the constraints without needing to start over.",
+  "practice": "Try a fictional weekend schedule. Ask for a draft, then ask for a shorter version that keeps the same activities.",
+  "exercise": "Does a follow-up message necessarily train the model?",
+  "diagram": [
+    "Goal",
+    "First draft",
+    "Feedback",
+    "Refined answer"
   ]
 }

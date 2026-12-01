@@ -8,32 +8,43 @@
   "date": "2026-11-30",
   "tags": [
     "ai literacy",
+    "what is artificial intelligence?",
     "beginner"
   ],
-  "description": "AI is a broad term for computer systems that perform tasks that normally call for human skills such as recognizing patterns, predicting outcomes or producing language.",
-  "example": "A spam filter recognizes patterns in messages; a calculator follows explicit arithmetic rules.",
-  "exercise": "Which needs pattern recognition: a fixed timer or a photo app identifying a dog? The photo app. The timer simply follows a rule.",
-  "verify": "AI does not imply consciousness or guaranteed accuracy.",
+  "description": "AI is a family of computing techniques that help machines perform tasks such as recognizing patterns, making predictions, understanding language and creating content.",
+  "example": "A spam detector receives a message, converts its features into numbers, estimates whether it resembles spam and then returns a label. A chat assistant receives your question and produces a response. Both involve AI, but their outputs and training objectives are different.",
+  "exercise": "Is every computer program AI?",
+  "verify": "Use the example to understand the mechanism; real systems differ in architecture and performance.",
   "sections": [
     {
-      "heading": "The idea in plain English",
-      "text": "AI is a broad term for computer systems that perform tasks that normally call for human skills such as recognizing patterns, predicting outcomes or producing language. Different systems do different things; there is no single kind of AI."
+      "heading": "Start with the idea",
+      "text": "AI is a family of computing techniques that help machines perform tasks such as recognizing patterns, making predictions, understanding language and creating content. It is not one program, and not every system uses a language model. A calculator is powerful without needing AI; a photo organizer recognizing a bicycle from unfamiliar pictures illustrates a different kind of capability."
     },
     {
-      "heading": "See it in everyday life",
-      "text": "A phone recognizing a face and a chatbot drafting a letter are both examples, but they solve very different problems. A timer that rings at seven is ordinary programmed automation."
+      "heading": "How it works behind the scenes",
+      "text": "An AI system usually has an input, a model or decision process, and an output. Some systems rely on explicit rules, while machine learning systems learn patterns from examples. Generative systems produce new content. A model is the learned mathematical component; a product may surround it with search, instructions, tools and safety controls. Intelligence in this engineering sense does not establish consciousness or human-like understanding."
+    },
+    {
+      "heading": "A worked example",
+      "text": "A spam detector receives a message, converts its features into numbers, estimates whether it resembles spam and then returns a label. A chat assistant receives your question and produces a response. Both involve AI, but their outputs and training objectives are different."
     },
     {
       "heading": "Check your understanding",
-      "text": "Which needs pattern recognition: a fixed timer or a photo app identifying a dog?"
+      "text": "Is every computer program AI?"
     }
   ],
   "sources": [
     {
-      "label": "Further reading (background)",
+      "label": "Further reading — technical and educational background",
       "url": "https://learn.microsoft.com/en-us/training/modules/explore-ai-basics/"
     }
   ],
-  "check_answer": "Which needs pattern recognition: a fixed timer or a photo app identifying a dog? The photo app. The timer simply follows a rule.",
-  "stage": 1
+  "check_answer": "No. A fixed alarm follows an explicit instruction. AI can help when the desired behavior is hard to express as fixed rules.",
+  "stage": 1,
+  "practice": "Look at a phone camera, a navigation app and a basic alarm clock. Identify the input, output and whether a learned pattern might be useful for each.",
+  "diagram": [
+    "Input",
+    "Model or decision process",
+    "Output"
+  ]
 }

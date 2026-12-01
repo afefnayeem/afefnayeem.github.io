@@ -1,0 +1,50 @@
+{
+  "slug": "pattern-recognition",
+  "title": "How AI recognizes patterns",
+  "category": "Learn",
+  "kind": "lesson",
+  "level": "Intermediate",
+  "stage": 3,
+  "order": 2,
+  "date": "2026-11-30",
+  "tags": [
+    "ai literacy",
+    "how ai recognizes patterns"
+  ],
+  "description": "Pattern recognition means identifying recurring relationships in information.",
+  "sections": [
+    {
+      "heading": "Start with the idea",
+      "text": "Pattern recognition means identifying recurring relationships in information. People recognize a dog even when the lighting or angle changes; an AI system can learn useful visual signals from many examples. The patterns are represented numerically, not as a human memory of each photograph."
+    },
+    {
+      "heading": "How it works behind the scenes",
+      "text": "A model may use hand-designed features or learn them automatically. In images, early neural layers may respond to edges or textures; later layers combine information into features useful for the task. In text, models learn relationships among tokens and context. A learned pattern is a statistical association, not necessarily a causal explanation. A system may rely on shortcuts if training data is biased."
+    },
+    {
+      "heading": "A worked example",
+      "text": "A classifier sees many pictures labeled “bike” or “car”. It learns visual clues such as wheels, frame shapes and other patterns. A test photograph with a partially hidden bicycle may be challenging; the model has to apply what it learned to an unfamiliar view."
+    },
+    {
+      "heading": "Check your understanding",
+      "text": "What is a shortcut in pattern recognition?"
+    }
+  ],
+  "example": "A classifier sees many pictures labeled “bike” or “car”. It learns visual clues such as wheels, frame shapes and other patterns. A test photograph with a partially hidden bicycle may be challenging; the model has to apply what it learned to an unfamiliar view.",
+  "practice": "Sort imaginary pictures of red and green shapes by shape, not color. If every triangle in the training examples is red, add green triangles to test whether the learned rule is actually about shape.",
+  "exercise": "What is a shortcut in pattern recognition?",
+  "check_answer": "A feature correlated with the training labels but not genuinely useful across new situations, such as background color.",
+  "verify": "Use the example to understand the mechanism; real systems differ in architecture and performance.",
+  "diagram": [
+    "Raw data",
+    "Features",
+    "Learned relationships",
+    "Prediction"
+  ],
+  "sources": [
+    {
+      "label": "Further reading — technical and educational background",
+      "url": "https://developers.google.com/machine-learning/crash-course"
+    }
+  ]
+}

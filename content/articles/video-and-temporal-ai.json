@@ -1,0 +1,50 @@
+{
+  "slug": "video-and-temporal-ai",
+  "title": "How AI works with video",
+  "category": "Learn",
+  "kind": "lesson",
+  "level": "Intermediate",
+  "stage": 5,
+  "order": 7,
+  "date": "2026-11-30",
+  "tags": [
+    "ai literacy",
+    "how ai works with video"
+  ],
+  "description": "Video adds a time dimension to images.",
+  "sections": [
+    {
+      "heading": "Start with the idea",
+      "text": "Video adds a time dimension to images. A model may sample frames, encode sequences or process temporal features to identify events or create video. Understanding what changes over time is important."
+    },
+    {
+      "heading": "How it works behind the scenes",
+      "text": "A video assistant may receive only selected frames, audio or a transcript rather than every frame. Temporal models learn relationships across time. Video generation can create sequences conditioned on text or images; maintaining consistency across frames remains challenging. A sampled video can miss short events."
+    },
+    {
+      "heading": "A worked example",
+      "text": "A tutorial shows a person assembling a chair. A model can summarize visible steps, but if a crucial screw placement occurs between sampled frames it may miss it. A generated video can show inconsistent object shapes from frame to frame."
+    },
+    {
+      "heading": "Check your understanding",
+      "text": "Can a model be assumed to have observed every frame?"
+    }
+  ],
+  "example": "A tutorial shows a person assembling a chair. A model can summarize visible steps, but if a crucial screw placement occurs between sampled frames it may miss it. A generated video can show inconsistent object shapes from frame to frame.",
+  "practice": "Compare three frames of a fictional cooking sequence. Describe what is visible and what can only be inferred between frames.",
+  "exercise": "Can a model be assumed to have observed every frame?",
+  "check_answer": "No. The processing pipeline may sample or compress video.",
+  "verify": "Use the example to understand the mechanism; real systems differ in architecture and performance.",
+  "diagram": [
+    "Video frames",
+    "Temporal features",
+    "Event interpretation",
+    "Output"
+  ],
+  "sources": [
+    {
+      "label": "Further reading — technical and educational background",
+      "url": "https://huggingface.co/learn/llm-course/chapter1/5"
+    }
+  ]
+}

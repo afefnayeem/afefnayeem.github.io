@@ -1,39 +1,53 @@
 {
   "slug": "what-happens-when-you-ask-an-ai-a-question",
-  "title": "What happens when you ask an AI a question?",
+  "title": "What happens when you ask AI a question?",
   "category": "Learn",
   "kind": "lesson",
-  "level": "Advanced",
-  "order": 31,
+  "level": "Intermediate",
+  "order": 9,
   "date": "2026-11-30",
   "tags": [
     "ai literacy",
+    "what happens when you ask ai a question?",
     "advanced"
   ],
-  "description": "The application assembles instructions and context, converts inputs into representations the model can process, runs inference, optionally executes permitted tools, and displays a response.",
-  "example": "A recipe request becomes numerical inputs and a sequence of predicted output tokens.",
-  "exercise": "Does every question automatically search the internet? No. Search depends on the application's capabilities and actual tool use.",
-  "verify": "Implementations vary; the diagram is a conceptual model, not a disclosure of a specific service.",
+  "description": "When you press Send, a chat application prepares a request.",
+  "example": "Ask “How many minutes are in two and a half hours?” The model may generate 150 directly, or an application may use a calculator. In a document question, a retrieval system might supply a relevant passage first. The visible interface can look similar even when the internal paths differ.",
+  "exercise": "Is a web search automatically performed for every AI question?",
+  "verify": "Use the example to understand the mechanism; real systems differ in architecture and performance.",
   "sections": [
     {
-      "heading": "The idea in plain English",
-      "text": "The application assembles instructions and context, converts inputs into representations the model can process, runs inference, optionally executes permitted tools, and displays a response. Exact architecture varies."
+      "heading": "Start with the idea",
+      "text": "When you press Send, a chat application prepares a request. It may include your message, relevant conversation context, instructions and any attachments or retrieved information. The model then computes a response. Exact implementation varies by provider."
     },
     {
-      "heading": "See it in everyday life",
-      "text": "Ask for a recipe: the app passes your ingredients and requirements to a model, which generates a draft. A tool-enabled system might also retrieve approved information."
+      "heading": "How it works behind the scenes",
+      "text": "First, the application prepares the input and tokenizes text. Next, a model processes the numerical representations through its layers, producing candidate token scores. A decoding procedure selects tokens and repeats. If the model requests a supported tool, the application may execute the tool and append the result before generating further text. Finally, the response is decoded and displayed. Vision inputs may pass through additional encoders."
+    },
+    {
+      "heading": "A worked example",
+      "text": "Ask “How many minutes are in two and a half hours?” The model may generate 150 directly, or an application may use a calculator. In a document question, a retrieval system might supply a relevant passage first. The visible interface can look similar even when the internal paths differ."
     },
     {
       "heading": "Check your understanding",
-      "text": "Does every question automatically search the internet?"
+      "text": "Is a web search automatically performed for every AI question?"
     }
   ],
   "sources": [
     {
-      "label": "Further reading (background)",
-      "url": "https://www.nist.gov/itl/ai-risk-management-framework"
+      "label": "Further reading — technical and educational background",
+      "url": "https://huggingface.co/learn/llm-course/chapter2/2"
     }
   ],
-  "check_answer": "Does every question automatically search the internet? No. Search depends on the application's capabilities and actual tool use.",
-  "stage": 3
+  "check_answer": "No. Searching depends on the available tools, application and request.",
+  "stage": 4,
+  "practice": "Sketch a chat pipeline with an optional search branch. Label which component retrieves evidence, which generates text and which displays it.",
+  "diagram": [
+    "Your message",
+    "Prepare context",
+    "Tokenize",
+    "Model",
+    "Optional tool",
+    "Response"
+  ]
 }

@@ -8,32 +8,44 @@
   "date": "2026-11-30",
   "tags": [
     "ai literacy",
+    "a short history of ai",
     "beginner"
   ],
-  "description": "AI has evolved through rule-based programs, statistical learning, neural networks and modern generative systems.",
-  "example": "Early expert systems applied rules; modern language models learn statistical patterns from data.",
-  "exercise": "Why did better training data and computing matter? They made it practical to learn more complex patterns rather than hand-write every rule.",
-  "verify": "Progress has not been linear and no single date marks the invention of AI.",
+  "description": "AI has developed over decades, not suddenly appeared with chatbots.",
+  "example": "A historical chess system might search possible moves and evaluate positions, while a contemporary game-playing system can learn a policy from experience. A modern chat assistant is a separate application of AI: it generates language and may use external tools.",
+  "exercise": "Did generative AI replace all previous AI techniques?",
+  "verify": "Use the example to understand the mechanism; real systems differ in architecture and performance.",
   "sections": [
     {
-      "heading": "The idea in plain English",
-      "text": "AI has evolved through rule-based programs, statistical learning, neural networks and modern generative systems. These approaches overlap; newer techniques did not eliminate the older ones."
+      "heading": "Start with the idea",
+      "text": "AI has developed over decades, not suddenly appeared with chatbots. Early work explored symbolic reasoning, search and explicit rules. Statistical learning, more data and faster hardware later made learning from examples increasingly practical."
     },
     {
-      "heading": "See it in everyday life",
-      "text": "A rule-based assistant might answer only predefined questions. A modern language model can compose a new response to an unfamiliar phrasing."
+      "heading": "How it works behind the scenes",
+      "text": "Expert systems encoded knowledge as rules. Machine learning shifted some work toward fitting models to data. Deep neural networks made it possible to learn layered representations for speech, images and text. Transformers helped advance language processing, and generative models made interactive creation widely accessible. These approaches coexist: modern products still use rules, search and ordinary software alongside learned models."
+    },
+    {
+      "heading": "A worked example",
+      "text": "A historical chess system might search possible moves and evaluate positions, while a contemporary game-playing system can learn a policy from experience. A modern chat assistant is a separate application of AI: it generates language and may use external tools."
     },
     {
       "heading": "Check your understanding",
-      "text": "Why did better training data and computing matter?"
+      "text": "Did generative AI replace all previous AI techniques?"
     }
   ],
   "sources": [
     {
-      "label": "Further reading (background)",
+      "label": "Further reading — technical and educational background",
       "url": "https://learn.microsoft.com/en-us/training/modules/explore-ai-basics/"
     }
   ],
-  "check_answer": "Why did better training data and computing matter? They made it practical to learn more complex patterns rather than hand-write every rule.",
-  "stage": 1
+  "check_answer": "No. Many tasks are better handled by traditional models, rules or search.",
+  "stage": 1,
+  "practice": "Draw a timeline with symbolic AI, machine learning, deep learning and generative AI. Under each, write a problem it can help solve.",
+  "diagram": [
+    "Rules and search",
+    "Statistical learning",
+    "Deep learning",
+    "Generative systems"
+  ]
 }

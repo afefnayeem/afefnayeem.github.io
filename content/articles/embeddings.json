@@ -1,39 +1,51 @@
 {
   "slug": "embeddings",
-  "title": "Embeddings",
+  "title": "Embeddings: representing meaning with numbers",
   "category": "Learn",
   "kind": "lesson",
-  "level": "Practical",
-  "order": 13,
+  "level": "Intermediate",
+  "order": 4,
   "date": "2026-11-30",
   "tags": [
     "ai literacy",
+    "embeddings: representing meaning with numbers",
     "practical"
   ],
-  "description": "An embedding is a numerical representation of an item, learned so that related items may have useful geometric relationships.",
-  "example": "A search system may retrieve a recipe for dinner even when the query uses the word meal.",
-  "exercise": "Are close embeddings proof of identical meaning? No. Similarity is an approximate signal for a task.",
-  "verify": "Similarity depends on the model and is not the same as factual relevance.",
+  "description": "An embedding is a vector, or list of numbers, representing an item such as text or an image.",
+  "example": "The phrase “book a flight” may be closer to “reserve airline tickets” than “bake a cake” in a semantic embedding space, even though the first two share few literal words. A vector search can find related passages that keyword search misses.",
+  "exercise": "Are embeddings a compressed copy of a document that can reliably be decoded back into its original words?",
+  "verify": "Use the example to understand the mechanism; real systems differ in architecture and performance.",
   "sections": [
     {
-      "heading": "The idea in plain English",
-      "text": "An embedding is a numerical representation of an item, learned so that related items may have useful geometric relationships. Similarity is measured mathematically, not by reading a hidden dictionary."
+      "heading": "Start with the idea",
+      "text": "An embedding is a vector, or list of numbers, representing an item such as text or an image. A suitable embedding model places related items near one another in a mathematical space. The numbers are learned representations rather than dictionary definitions."
     },
     {
-      "heading": "See it in everyday life",
-      "text": "A search for 'how to repair a bicycle tire' may find 'fixing a flat bike tyre' even if the words differ. Similarity depends on the model and data."
+      "heading": "How it works behind the scenes",
+      "text": "An embedding model maps inputs into vectors of fixed length. Similarity can be measured using cosine similarity or another appropriate distance function. Search systems can compare a query embedding with document embeddings to retrieve related passages. The same technique can support recommendations and clustering. Similarity is not proof of correctness, and the choice of embedding model matters."
+    },
+    {
+      "heading": "A worked example",
+      "text": "The phrase “book a flight” may be closer to “reserve airline tickets” than “bake a cake” in a semantic embedding space, even though the first two share few literal words. A vector search can find related passages that keyword search misses."
     },
     {
       "heading": "Check your understanding",
-      "text": "Are close embeddings proof of identical meaning?"
+      "text": "Are embeddings a compressed copy of a document that can reliably be decoded back into its original words?"
     }
   ],
   "sources": [
     {
-      "label": "Google Machine Learning Crash Course",
+      "label": "Further reading — technical and educational background",
       "url": "https://developers.google.com/machine-learning/crash-course"
     }
   ],
-  "check_answer": "Are close embeddings proof of identical meaning? No. Similarity is an approximate signal for a task.",
-  "stage": 3
+  "check_answer": "No. Embeddings encode features for a purpose such as similarity; they are not guaranteed reversible copies.",
+  "stage": 4,
+  "practice": "On paper, group six phrases by meaning, then compare with how keyword search would group them. Try the embedding simulation in howshift Lab.",
+  "diagram": [
+    "Text or image",
+    "Embedding model",
+    "Vector",
+    "Similarity search"
+  ]
 }

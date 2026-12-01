@@ -1,37 +1,52 @@
 {
   "slug": "building-with-no-code-tools",
-  "title": "Building with no-code tools",
+  "title": "Building with no-code and low-code tools",
   "category": "Learn",
   "kind": "lesson",
   "level": "Advanced",
-  "stage": 6,
-  "order": 43,
+  "stage": 7,
+  "order": 7,
   "date": "2026-11-30",
   "tags": [
     "ai literacy",
+    "building with no-code and low-code tools",
     "academy"
   ],
-  "description": "No-code builders let people connect steps through visual interfaces or configurations.",
+  "description": "No-code platforms let people assemble workflows through visual steps and configuration rather than writing all software from scratch.",
   "sections": [
     {
-      "heading": "The idea in plain English",
-      "text": "No-code builders let people connect steps through visual interfaces or configurations. They still require careful process design, permissions and testing."
+      "heading": "Start with the idea",
+      "text": "No-code platforms let people assemble workflows through visual steps and configuration rather than writing all software from scratch. AI can help interpret inputs or create draft outputs within those workflows."
     },
     {
-      "heading": "See it in everyday life",
-      "text": "A form submission creates a draft summary, then a reviewer chooses whether to approve it."
+      "heading": "How it works behind the scenes",
+      "text": "A typical builder connects a trigger, transformations, conditions, model requests and destination actions. Connectors may have access scopes and usage limits. Test with fictional data first. Keep credentials in approved connection settings rather than public files. Some tools require paid plans or hosting, so verify the cost before relying on them."
+    },
+    {
+      "heading": "A worked example",
+      "text": "Build a prototype that receives a fictional feedback form, categorizes the comment and creates a draft summary. Add a review step before sending the summary to anyone."
     },
     {
       "heading": "Check your understanding",
-      "text": "What should you test before using real data?"
+      "text": "Does no-code mean no testing is required?"
     }
   ],
-  "check_answer": "A complete example, missing fields, a duplicate and a rejected approval.",
-  "verify": "Try with fictional examples first and check the result against your objective.",
+  "check_answer": "No. Configuration errors, permissions and unexpected inputs still need testing.",
+  "verify": "Use the example to understand the mechanism; real systems differ in architecture and performance.",
   "sources": [
     {
-      "label": "OpenAI Academy: getting started",
-      "url": "https://openai.com/academy/getting-started/"
+      "label": "Further reading — technical and educational background",
+      "url": "https://www.anthropic.com/research/building-effective-agents"
     }
+  ],
+  "example": "Build a prototype that receives a fictional feedback form, categorizes the comment and creates a draft summary. Add a review step before sending the summary to anyone.",
+  "practice": "Sketch a three-step automation using only sample data. Specify what should happen when the model returns an invalid category.",
+  "exercise": "Does no-code mean no testing is required?",
+  "diagram": [
+    "Trigger",
+    "Visual steps",
+    "Model or rules",
+    "Review",
+    "Output"
   ]
 }

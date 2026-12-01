@@ -1,39 +1,51 @@
 {
   "slug": "deep-learning-and-neural-networks",
-  "title": "Deep learning and neural networks",
+  "title": "Neural networks and deep learning",
   "category": "Learn",
   "kind": "lesson",
-  "level": "Beginner",
-  "order": 5,
+  "level": "Intermediate",
+  "order": 6,
   "date": "2026-11-30",
   "tags": [
     "ai literacy",
+    "neural networks and deep learning",
     "beginner"
   ],
-  "description": "A neural network has layers of numerical operations.",
-  "example": "A vision model may learn simple edges in early layers and more complex patterns later.",
-  "exercise": "Are the network's weights hand-written rules? Usually not; optimization adjusts them using training examples.",
-  "verify": "The brain analogy is limited; artificial neurons are mathematical operations.",
+  "description": "A neural network is a mathematical model made of connected layers that transform numerical inputs.",
+  "example": "Imagine identifying handwritten digits. Pixels enter the model as numbers. Some intermediate features respond to small strokes; later features can combine them into patterns that distinguish a 3 from an 8. Training adjusts the network until these relationships become useful.",
+  "exercise": "What makes a network deep?",
+  "verify": "Use the example to understand the mechanism; real systems differ in architecture and performance.",
   "sections": [
     {
-      "heading": "The idea in plain English",
-      "text": "A neural network has layers of numerical operations. During training, its weights are adjusted to reduce prediction errors. Deep learning uses networks with multiple layers to learn complex representations."
+      "heading": "Start with the idea",
+      "text": "A neural network is a mathematical model made of connected layers that transform numerical inputs. The term is inspired by biological neurons, but artificial networks are not literal brains."
     },
     {
-      "heading": "See it in everyday life",
-      "text": "A visual model may combine simple edges into shapes and more complex features. The exact learned features are not necessarily understandable as human categories."
+      "heading": "How it works behind the scenes",
+      "text": "Each layer combines incoming numbers using learned weights and typically applies nonlinear transformations. Multiple layers let the network represent complex relationships. During training, a loss function measures error and backpropagation computes gradients that indicate how to adjust weights. Deep learning uses networks with multiple layers; their usefulness depends on data, architecture and training."
+    },
+    {
+      "heading": "A worked example",
+      "text": "Imagine identifying handwritten digits. Pixels enter the model as numbers. Some intermediate features respond to small strokes; later features can combine them into patterns that distinguish a 3 from an 8. Training adjusts the network until these relationships become useful."
     },
     {
       "heading": "Check your understanding",
-      "text": "Are the network's weights hand-written rules?"
+      "text": "What makes a network deep?"
     }
   ],
   "sources": [
     {
-      "label": "Google Machine Learning Crash Course",
+      "label": "Further reading — technical and educational background",
       "url": "https://developers.google.com/machine-learning/crash-course"
     }
   ],
-  "check_answer": "Are the network's weights hand-written rules? Usually not; optimization adjusts them using training examples.",
-  "stage": 3
+  "check_answer": "Multiple layers of learned transformations, rather than a single simple mapping.",
+  "stage": 3,
+  "practice": "Draw a simple network with three inputs (roundness, size, color), two hidden nodes and two output categories. Explain what would change during training: the weights, not the new fruit itself.",
+  "diagram": [
+    "Input numbers",
+    "Hidden layers",
+    "Output scores",
+    "Training feedback"
+  ]
 }

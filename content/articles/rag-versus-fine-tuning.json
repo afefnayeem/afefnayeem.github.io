@@ -1,0 +1,50 @@
+{
+  "slug": "rag-versus-fine-tuning",
+  "title": "RAG versus fine-tuning versus prompting",
+  "category": "Learn",
+  "kind": "lesson",
+  "level": "Intermediate",
+  "stage": 6,
+  "order": 8,
+  "date": "2026-11-30",
+  "tags": [
+    "ai literacy",
+    "rag versus fine-tuning versus prompting"
+  ],
+  "description": "These three techniques solve different problems.",
+  "sections": [
+    {
+      "heading": "Start with the idea",
+      "text": "These three techniques solve different problems. Prompting provides instructions and context for a request. RAG retrieves relevant external information to include in context. Fine-tuning adapts model parameters using additional training."
+    },
+    {
+      "heading": "How it works behind the scenes",
+      "text": "Use prompting first when better instructions or examples solve the problem. Use retrieval when answers depend on changing or organization-specific knowledge. Consider fine-tuning when representative examples can improve a persistent behavior, format or specialized task. The techniques can coexist. Evaluate the cheapest adequate approach before adding complexity."
+    },
+    {
+      "heading": "A worked example",
+      "text": "A fictional support assistant needs polite replies and a current returns policy. A prompt can specify tone, RAG can supply the policy, and fine-tuning might help consistent classification if testing shows it is needed."
+    },
+    {
+      "heading": "Check your understanding",
+      "text": "Which technique is generally best for changing policy documents?"
+    }
+  ],
+  "example": "A fictional support assistant needs polite replies and a current returns policy. A prompt can specify tone, RAG can supply the policy, and fine-tuning might help consistent classification if testing shows it is needed.",
+  "practice": "For each requirement — current store hours, consistent JSON, concise tone — choose a first approach and explain why.",
+  "exercise": "Which technique is generally best for changing policy documents?",
+  "check_answer": "Retrieval is often the most maintainable starting point because it can use updated sources without retraining.",
+  "verify": "Use the example to understand the mechanism; real systems differ in architecture and performance.",
+  "diagram": [
+    "Prompt for instructions",
+    "RAG for knowledge",
+    "Fine-tune for behavior",
+    "Evaluate"
+  ],
+  "sources": [
+    {
+      "label": "Further reading — technical and educational background",
+      "url": "https://www.ibm.com/think/topics/retrieval-augmented-generation"
+    }
+  ]
+}

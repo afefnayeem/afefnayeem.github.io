@@ -1,37 +1,51 @@
 {
   "slug": "classification-and-prediction",
-  "title": "Classification and prediction",
+  "title": "Classification, regression and prediction",
   "category": "Learn",
   "kind": "lesson",
   "level": "Intermediate",
   "stage": 3,
-  "order": 40,
+  "order": 4,
   "date": "2026-11-30",
   "tags": [
     "ai literacy",
+    "classification, regression and prediction",
     "academy"
   ],
-  "description": "Classification predicts a category; regression predicts a numeric value.",
+  "description": "Some models predict a category, others a numerical value.",
   "sections": [
     {
-      "heading": "The idea in plain English",
-      "text": "Classification predicts a category; regression predicts a numeric value. Both use learned relationships and may make errors on new data."
+      "heading": "Start with the idea",
+      "text": "Some models predict a category, others a numerical value. A classification model may label a message as spam; a regression model may estimate the time required for a trip. Both learn from data, but they solve different kinds of tasks."
     },
     {
-      "heading": "See it in everyday life",
-      "text": "Classifying emails as spam or normal differs from predicting tomorrow's energy use in kilowatt-hours."
+      "heading": "How it works behind the scenes",
+      "text": "Classification models can output scores for categories. These scores are not always calibrated probabilities. Regression models estimate continuous or numerical outcomes. A decision threshold converts a score into an action, and changing it can trade off false positives against false negatives. Use metrics that reflect the cost of mistakes."
+    },
+    {
+      "heading": "A worked example",
+      "text": "If a spam filter flags 12 messages and two are legitimate, lowering its sensitivity may reduce those false positives but let more spam through. A delivery-time model instead predicts minutes and can be evaluated by the size of its prediction errors."
     },
     {
       "heading": "Check your understanding",
-      "text": "Which is a classification task: predicting temperature or labeling an image as indoor/outdoor?"
+      "text": "Is predicting the price of a house classification or regression?"
     }
   ],
-  "check_answer": "Labeling an image.",
-  "verify": "Try with fictional examples first and check the result against your objective.",
+  "check_answer": "Regression when the output is a numerical price estimate.",
+  "verify": "Use the example to understand the mechanism; real systems differ in architecture and performance.",
   "sources": [
     {
-      "label": "OpenAI Academy: getting started",
-      "url": "https://openai.com/academy/getting-started/"
+      "label": "Further reading — technical and educational background",
+      "url": "https://developers.google.com/machine-learning/crash-course"
     }
+  ],
+  "example": "If a spam filter flags 12 messages and two are legitimate, lowering its sensitivity may reduce those false positives but let more spam through. A delivery-time model instead predicts minutes and can be evaluated by the size of its prediction errors.",
+  "practice": "Make a table of ten fictional predictions and actual results. Count incorrect labels, then discuss whether missed spam or blocked legitimate mail is more costly.",
+  "exercise": "Is predicting the price of a house classification or regression?",
+  "diagram": [
+    "Features",
+    "Model",
+    "Score or value",
+    "Decision"
   ]
 }

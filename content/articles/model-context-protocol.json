@@ -1,39 +1,51 @@
 {
   "slug": "model-context-protocol",
-  "title": "Model Context Protocol",
+  "title": "MCP: connecting AI to external capabilities",
   "category": "Learn",
   "kind": "lesson",
-  "level": "Advanced",
-  "order": 24,
+  "level": "Intermediate",
+  "order": 6,
   "date": "2026-11-30",
   "tags": [
     "ai literacy",
+    "mcp: connecting ai to external capabilities",
     "advanced"
   ],
-  "description": "MCP is an open protocol for connecting AI applications to external capabilities and context.",
-  "example": "An authorized client connects to a server offering a document search tool.",
-  "exercise": "Does connecting MCP automatically authorize every action? No. Authentication, permissions, validation and approvals remain necessary.",
-  "verify": "MCP does not automatically make tools safe; validate permissions and untrusted content.",
+  "description": "Model Context Protocol (MCP) is an open protocol for connecting AI applications with external capabilities and information.",
+  "example": "A fictional document server exposes a search tool. An AI application discovers the tool, requests a search for an approved policy and receives matching passages. The model uses these passages to answer the question. The server should never expose documents outside the user’s permissions.",
+  "exercise": "Does MCP automatically grant access to every application?",
+  "verify": "Use the example to understand the mechanism; real systems differ in architecture and performance.",
   "sections": [
     {
-      "heading": "The idea in plain English",
-      "text": "MCP is an open protocol for connecting AI applications to external capabilities and context. Servers can expose defined tools and resources; clients control how they are used."
+      "heading": "Start with the idea",
+      "text": "Model Context Protocol (MCP) is an open protocol for connecting AI applications with external capabilities and information. Think of it as a standardized interface between an AI host and services that expose useful operations or resources."
     },
     {
-      "heading": "See it in everyday life",
-      "text": "An assistant can connect to an approved document service through a compatible MCP server rather than using a different bespoke connection for every app."
+      "heading": "How it works behind the scenes",
+      "text": "An MCP host manages clients that connect to servers. Servers can expose tools, resources and prompts, depending on implementation. The client and server exchange structured protocol messages. MCP is not itself an AI model, database or guarantee of secure access. Authentication, authorization, user consent and trust boundaries remain essential."
+    },
+    {
+      "heading": "A worked example",
+      "text": "A fictional document server exposes a search tool. An AI application discovers the tool, requests a search for an approved policy and receives matching passages. The model uses these passages to answer the question. The server should never expose documents outside the user’s permissions."
     },
     {
       "heading": "Check your understanding",
-      "text": "Does connecting MCP automatically authorize every action?"
+      "text": "Does MCP automatically grant access to every application?"
     }
   ],
   "sources": [
     {
-      "label": "Model Context Protocol documentation",
+      "label": "Further reading — technical and educational background",
       "url": "https://modelcontextprotocol.io/"
     }
   ],
-  "check_answer": "Does connecting MCP automatically authorize every action? No. Authentication, permissions, validation and approvals remain necessary.",
-  "stage": 4
+  "check_answer": "No. A server must provide supported capabilities and the host must authorize access.",
+  "stage": 6,
+  "practice": "Draw a host, client and server. Give the server one read-only operation and one operation requiring confirmation. Identify where permission checks belong.",
+  "diagram": [
+    "AI host",
+    "MCP client",
+    "MCP server",
+    "External resource"
+  ]
 }

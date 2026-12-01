@@ -1,39 +1,51 @@
 {
   "slug": "hallucinations-and-uncertainty",
-  "title": "Hallucinations and uncertainty",
+  "title": "AI hallucinations and uncertainty",
   "category": "Learn",
   "kind": "lesson",
   "level": "Advanced",
-  "order": 26,
+  "order": 1,
   "date": "2026-11-30",
   "tags": [
     "ai literacy",
+    "ai hallucinations and uncertainty",
     "advanced"
   ],
-  "description": "A generative model can produce a confident-looking answer without sufficient evidence.",
-  "example": "A model invents a book citation that looks scholarly.",
-  "exercise": "What is a good response to an unfamiliar citation? Open the original source and check whether it supports the claim.",
-  "verify": "Confidence in wording is not evidence of truth.",
+  "description": "A hallucination is an output that is unsupported or incorrect, even though it may sound plausible.",
+  "example": "An assistant gives a plausible opening time for a fictional museum despite receiving no schedule. A more reliable response would identify the missing information and recommend checking the official listing.",
+  "exercise": "Does confident wording prove accuracy?",
+  "verify": "Use the example to understand the mechanism; real systems differ in architecture and performance.",
   "sections": [
     {
-      "heading": "The idea in plain English",
-      "text": "A generative model can produce a confident-looking answer without sufficient evidence. This is often called a hallucination. It happens because generating plausible output differs from verifying claims."
+      "heading": "Start with the idea",
+      "text": "A hallucination is an output that is unsupported or incorrect, even though it may sound plausible. Generative models are optimized to produce responses, not automatically to establish the truth of every statement."
     },
     {
-      "heading": "See it in everyday life",
-      "text": "An assistant invents an article title and a convincing citation. Searching the publisher's site reveals that it does not exist."
+      "heading": "How it works behind the scenes",
+      "text": "Errors can arise from incomplete context, ambiguous prompts, unreliable training patterns, weak retrieval or generation mistakes. A model may invent a citation or confuse similar entities. Tools and retrieval can help, but they do not eliminate errors. Ask for evidence and verify consequential claims at their original sources."
+    },
+    {
+      "heading": "A worked example",
+      "text": "An assistant gives a plausible opening time for a fictional museum despite receiving no schedule. A more reliable response would identify the missing information and recommend checking the official listing."
     },
     {
       "heading": "Check your understanding",
-      "text": "What is a good response to an unfamiliar citation?"
+      "text": "Does confident wording prove accuracy?"
     }
   ],
   "sources": [
     {
-      "label": "Further reading (background)",
+      "label": "Further reading — technical and educational background",
       "url": "https://www.nist.gov/itl/ai-risk-management-framework"
     }
   ],
-  "check_answer": "What is a good response to an unfamiliar citation? Open the original source and check whether it supports the claim.",
-  "stage": 2
+  "check_answer": "No. Evidence and independent checks matter more than confidence.",
+  "stage": 8,
+  "practice": "Ask a question about a fictional organization without providing its policy. Then provide a short policy and ask the same question with source references.",
+  "diagram": [
+    "Question",
+    "Available evidence",
+    "Generated answer",
+    "Verification"
+  ]
 }

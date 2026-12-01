@@ -1,37 +1,52 @@
 {
   "slug": "from-idea-to-tested-prototype",
-  "title": "From idea to tested prototype",
+  "title": "From idea to tested AI prototype",
   "category": "Learn",
   "kind": "lesson",
   "level": "Advanced",
-  "stage": 6,
-  "order": 46,
+  "stage": 7,
+  "order": 8,
   "date": "2026-11-30",
   "tags": [
     "ai literacy",
+    "from idea to tested ai prototype",
     "academy"
   ],
-  "description": "A prototype demonstrates a narrow solution using realistic examples.",
+  "description": "A prototype is a small working demonstration that tests whether an idea solves a real problem.",
   "sections": [
     {
-      "heading": "The idea in plain English",
-      "text": "A prototype demonstrates a narrow solution using realistic examples. Begin with a draft-only version, test it and expand only when it meets your criteria."
+      "heading": "Start with the idea",
+      "text": "A prototype is a small working demonstration that tests whether an idea solves a real problem. Start with a specific use case instead of trying to build a general assistant immediately."
     },
     {
-      "heading": "See it in everyday life",
-      "text": "A club FAQ assistant starts with five public rules and ten test questions, including ones without answers."
+      "heading": "How it works behind the scenes",
+      "text": "Define a user, task, expected output and constraints. Select the simplest suitable architecture, create representative examples and implement a narrow version. Measure results against acceptance criteria. Improve based on observed failures. Before real deployment, consider privacy, access, reliability, cost and support."
+    },
+    {
+      "heading": "A worked example",
+      "text": "A fictional recipe assistant should accept ingredients and time and return two recipes. Test cases include missing ingredients, dietary constraints and an unrealistic time limit. A useful prototype should ask for missing facts instead of inventing them."
     },
     {
       "heading": "Check your understanding",
-      "text": "What makes the prototype ready for wider use?"
+      "text": "When is a prototype ready for broader use?"
     }
   ],
-  "check_answer": "Evidence of reliable performance, clear limits and a review process.",
-  "verify": "Try with fictional examples first and check the result against your objective.",
+  "check_answer": "When it meets defined acceptance criteria and relevant operational and safety requirements, not merely when a demo looks impressive.",
+  "verify": "Use the example to understand the mechanism; real systems differ in architecture and performance.",
   "sources": [
     {
-      "label": "OpenAI Academy: getting started",
-      "url": "https://openai.com/academy/getting-started/"
+      "label": "Further reading — technical and educational background",
+      "url": "https://www.anthropic.com/research/building-effective-agents"
     }
+  ],
+  "example": "A fictional recipe assistant should accept ingredients and time and return two recipes. Test cases include missing ingredients, dietary constraints and an unrealistic time limit. A useful prototype should ask for missing facts instead of inventing them.",
+  "practice": "Write five acceptance tests for an assistant you would like to create. Include one case where it should decline or ask a question.",
+  "exercise": "When is a prototype ready for broader use?",
+  "diagram": [
+    "Problem",
+    "Requirements",
+    "Prototype",
+    "Evaluate",
+    "Improve"
   ]
 }

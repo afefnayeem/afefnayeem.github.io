@@ -1,0 +1,50 @@
+{
+  "slug": "image-generation-and-diffusion",
+  "title": "How AI generates images",
+  "category": "Learn",
+  "kind": "lesson",
+  "level": "Intermediate",
+  "stage": 5,
+  "order": 6,
+  "date": "2026-11-30",
+  "tags": [
+    "ai literacy",
+    "how ai generates images"
+  ],
+  "description": "An image generator creates new visual content from instructions or other inputs.",
+  "sections": [
+    {
+      "heading": "Start with the idea",
+      "text": "An image generator creates new visual content from instructions or other inputs. Many modern image systems use diffusion or related generative methods; not every image generator uses the same architecture."
+    },
+    {
+      "heading": "How it works behind the scenes",
+      "text": "In a simplified diffusion example, training teaches a model to predict or reverse noise added to images. At generation time the system starts from noise or an encoded input and iteratively refines it using learned patterns, often guided by text representations. Latent diffusion operates in a compressed representation and decodes it into pixels. Output can include invented details or artifacts, especially with precise text and layouts."
+    },
+    {
+      "heading": "A worked example",
+      "text": "A prompt describing “a fictional reading nook, warm lighting, watercolor style” can guide composition and style. Asking for a poster with exact wording may require editing or a separate layout tool afterward."
+    },
+    {
+      "heading": "Check your understanding",
+      "text": "Does image generation always retrieve and paste an existing image?"
+    }
+  ],
+  "example": "A prompt describing “a fictional reading nook, warm lighting, watercolor style” can guide composition and style. Asking for a poster with exact wording may require editing or a separate layout tool afterward.",
+  "practice": "Design a fictional poster prompt that specifies subject, composition, palette and text separately. Review whether the output actually satisfies all four requirements.",
+  "exercise": "Does image generation always retrieve and paste an existing image?",
+  "check_answer": "No. It generally constructs output from learned representations, though memorization and resemblance can occur.",
+  "verify": "Use the example to understand the mechanism; real systems differ in architecture and performance.",
+  "diagram": [
+    "Prompt",
+    "Noise or latent input",
+    "Iterative refinement",
+    "Decode image"
+  ],
+  "sources": [
+    {
+      "label": "Further reading — technical and educational background",
+      "url": "https://huggingface.co/learn/diffusion-course/unit1/1"
+    }
+  ]
+}

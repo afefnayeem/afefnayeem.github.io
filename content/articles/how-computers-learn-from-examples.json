@@ -3,36 +3,49 @@
   "title": "How computers learn from examples",
   "category": "Learn",
   "kind": "lesson",
-  "level": "Practical",
-  "order": 32,
+  "level": "Intermediate",
+  "order": 1,
   "date": "2026-11-30",
   "tags": [
-    "ai literacy"
+    "ai literacy",
+    "how computers learn from examples"
   ],
-  "description": "Learning from examples means adjusting a model based on a training objective.",
-  "example": "A forecast model compares predictions with observed values and adjusts its weights.",
-  "exercise": "What does a held-out test reveal? How well the learned relationship works on examples not used to fit it.",
-  "verify": "Training objectives are proxies; check real-world results.",
+  "description": "A learning system improves at a defined task by adjusting internal numerical settings based on data.",
+  "example": "Suppose a model learns to recognize ripe fruit using color and firmness. If every ripe example is yellow, it might mistakenly reject ripe red fruit. More representative data can help it learn a less brittle relationship.",
+  "exercise": "Why keep some examples out of training?",
+  "verify": "Use the example to understand the mechanism; real systems differ in architecture and performance.",
   "sections": [
     {
-      "heading": "The idea in plain English",
-      "text": "Learning from examples means adjusting a model based on a training objective. The model is evaluated on held-out data to see whether the learned patterns generalize."
+      "heading": "Start with the idea",
+      "text": "A learning system improves at a defined task by adjusting internal numerical settings based on data. It does not have to memorize an explicit rule for every situation. The goal is to perform well on new examples, not just examples it already saw."
     },
     {
-      "heading": "See it in everyday life",
-      "text": "Label fruit by size and color, fit a simple classifier, then test it on a new fruit. If every training apple was red, it might fail on a green apple."
+      "heading": "How it works behind the scenes",
+      "text": "Training begins with a model and examples. The model predicts an output, a loss function measures error, and an optimization method updates parameters. Repeating this process changes how the model responds. A separate validation set can guide decisions, and a held-out test set estimates performance on unseen data."
+    },
+    {
+      "heading": "A worked example",
+      "text": "Suppose a model learns to recognize ripe fruit using color and firmness. If every ripe example is yellow, it might mistakenly reject ripe red fruit. More representative data can help it learn a less brittle relationship."
     },
     {
       "heading": "Check your understanding",
-      "text": "What does a held-out test reveal?"
+      "text": "Why keep some examples out of training?"
     }
   ],
   "sources": [
     {
-      "label": "Google Machine Learning Crash Course",
+      "label": "Further reading — technical and educational background",
       "url": "https://developers.google.com/machine-learning/crash-course"
     }
   ],
-  "check_answer": "What does a held-out test reveal? How well the learned relationship works on examples not used to fit it.",
-  "stage": 3
+  "check_answer": "To evaluate whether the model generalizes rather than simply fitting the examples it saw.",
+  "stage": 3,
+  "practice": "Invent six examples of fruit with color, firmness and ripeness. Hold two aside for testing. Write a simple classification rule using only the remaining four; see how the rule performs.",
+  "diagram": [
+    "Examples",
+    "Prediction",
+    "Measure error",
+    "Update parameters",
+    "Test"
+  ]
 }

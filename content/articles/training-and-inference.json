@@ -1,39 +1,51 @@
 {
   "slug": "training-and-inference",
-  "title": "Training and inference",
+  "title": "Training versus inference",
   "category": "Learn",
   "kind": "lesson",
-  "level": "Practical",
-  "order": 15,
+  "level": "Intermediate",
+  "order": 6,
   "date": "2026-11-30",
   "tags": [
     "ai literacy",
+    "training versus inference",
     "practical"
   ],
-  "description": "Training adjusts model parameters using examples and an optimization objective.",
-  "example": "Learning from examples happens during training; answering your question happens during inference.",
-  "exercise": "Does asking one question automatically retrain the base model? No. Service data policies and later training are separate matters.",
-  "verify": "A normal conversation does not necessarily update a model’s weights.",
+  "description": "Training is how a model learns parameters.",
+  "example": "A trained translation model can translate a new sentence without updating its weights. A developer who adapts the model using a new dataset is performing another training stage, not merely inference.",
+  "exercise": "Does every chat message alter the model weights immediately?",
+  "verify": "Use the example to understand the mechanism; real systems differ in architecture and performance.",
   "sections": [
     {
-      "heading": "The idea in plain English",
-      "text": "Training adjusts model parameters using examples and an optimization objective. Inference uses the trained parameters to produce predictions or outputs. Everyday chat usually performs inference, not new training of the base model."
+      "heading": "Start with the idea",
+      "text": "Training is how a model learns parameters. Inference is how an already trained model uses those parameters to respond to a new input. The distinction explains why answering a question does not ordinarily change the model itself."
     },
     {
-      "heading": "See it in everyday life",
-      "text": "A student practices problems before an exam; taking the exam is closer to inference. The analogy is limited because model learning is mathematical optimization."
+      "heading": "How it works behind the scenes",
+      "text": "Pretraining can involve predicting tokens across enormous datasets. Optimization updates weights using gradients. Post-training may use examples and preference feedback to improve behavior. During inference, weights are generally fixed; a forward pass computes scores and the system decodes output. Serving costs depend on hardware, model size, context and generated length."
+    },
+    {
+      "heading": "A worked example",
+      "text": "A trained translation model can translate a new sentence without updating its weights. A developer who adapts the model using a new dataset is performing another training stage, not merely inference."
     },
     {
       "heading": "Check your understanding",
-      "text": "Does asking one question automatically retrain the base model?"
+      "text": "Does every chat message alter the model weights immediately?"
     }
   ],
   "sources": [
     {
-      "label": "Further reading (background)",
-      "url": "https://course.elementsofai.com/"
+      "label": "Further reading — technical and educational background",
+      "url": "https://huggingface.co/learn/llm-course/chapter1/4"
     }
   ],
-  "check_answer": "Does asking one question automatically retrain the base model? No. Service data policies and later training are separate matters.",
-  "stage": 3
+  "check_answer": "No. Ordinary inference uses the current model. A provider may separately use eligible data for future training depending on its policies.",
+  "stage": 4,
+  "practice": "Draw two flows: data → training → saved model, and new question → saved model → answer. Mark where parameter updates occur.",
+  "diagram": [
+    "Training data",
+    "Weight updates",
+    "Saved model",
+    "Inference"
+  ]
 }

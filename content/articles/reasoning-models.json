@@ -1,39 +1,51 @@
 {
   "slug": "reasoning-models",
-  "title": "Reasoning models",
+  "title": "Reasoning models and problem-solving",
   "category": "Learn",
   "kind": "lesson",
-  "level": "Beginner",
-  "order": 10,
+  "level": "Intermediate",
+  "order": 8,
   "date": "2026-11-30",
   "tags": [
     "ai literacy",
+    "reasoning models and problem-solving",
     "beginner"
   ],
-  "description": "Some AI models are optimized to spend more computation on complex tasks and checking possible solutions.",
-  "example": "A model checks constraints in a scheduling puzzle before proposing a schedule.",
-  "exercise": "How can you test the schedule? Independently check every deadline and dependency rather than trusting a polished explanation.",
-  "verify": "More computation does not guarantee correctness.",
+  "description": "Some models and systems are designed to perform better on tasks requiring multi-step problem-solving, planning or checking intermediate results.",
+  "example": "A scheduling problem may require comparing constraints before producing a timetable. A system that checks conflicts and uses a calculator can produce a more reliable schedule than a single unverified draft.",
+  "exercise": "Does more reasoning computation guarantee a correct answer?",
+  "verify": "Use the example to understand the mechanism; real systems differ in architecture and performance.",
   "sections": [
     {
-      "heading": "The idea in plain English",
-      "text": "Some AI models are optimized to spend more computation on complex tasks and checking possible solutions. They can be useful for planning or multi-step problems, but longer processing is not a guarantee of correctness."
+      "heading": "Start with the idea",
+      "text": "Some models and systems are designed to perform better on tasks requiring multi-step problem-solving, planning or checking intermediate results. The label reasoning model does not establish that the system thinks exactly like a person."
     },
     {
-      "heading": "See it in everyday life",
-      "text": "Compare two delivery schedules with different deadlines and dependencies. Ask for constraints, a candidate schedule and a separate feasibility check."
+      "heading": "How it works behind the scenes",
+      "text": "A reasoning-oriented system may use additional training, more computation at inference time, search or tool calls. The application may expose a concise explanation rather than internal processing. Longer computation can improve some tasks but still produce errors. Compare results on the intended task and prefer verifiable calculations or evidence."
+    },
+    {
+      "heading": "A worked example",
+      "text": "A scheduling problem may require comparing constraints before producing a timetable. A system that checks conflicts and uses a calculator can produce a more reliable schedule than a single unverified draft."
     },
     {
       "heading": "Check your understanding",
-      "text": "How can you test the schedule?"
+      "text": "Does more reasoning computation guarantee a correct answer?"
     }
   ],
   "sources": [
     {
-      "label": "Further reading (background)",
-      "url": "https://learn.microsoft.com/en-us/training/modules/explore-ai-basics/"
+      "label": "Further reading — technical and educational background",
+      "url": "https://huggingface.co/learn/llm-course/chapter1/4"
     }
   ],
-  "check_answer": "How can you test the schedule? Independently check every deadline and dependency rather than trusting a polished explanation.",
-  "stage": 3
+  "check_answer": "No. Verify the result against the problem requirements.",
+  "stage": 4,
+  "practice": "Give an assistant a fictional schedule with three appointments and ask for a valid timetable plus a list of constraints it checked.",
+  "diagram": [
+    "Problem",
+    "Explore or compute",
+    "Check constraints",
+    "Answer"
+  ]
 }

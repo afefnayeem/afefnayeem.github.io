@@ -4,36 +4,48 @@
   "category": "Learn",
   "kind": "lesson",
   "level": "Advanced",
-  "order": 22,
+  "order": 3,
   "date": "2026-11-30",
   "tags": [
     "ai literacy",
+    "multi-agent systems",
     "advanced"
   ],
-  "description": "A multi-agent system divides work among multiple agents or roles that exchange information.",
-  "example": "A drafting agent and a reviewing agent exchange an answer and a critique.",
-  "exercise": "Is adding another agent automatically beneficial? No. Test whether coordination improves quality enough to justify complexity.",
-  "verify": "Agents can reinforce each other’s errors; independent verification remains necessary.",
+  "description": "Some AI systems divide tasks among multiple model-driven components.",
+  "example": "A fictional newsletter system has a researcher gather sources, a writer draft a summary and a reviewer check claims against sources. A single assistant with a checklist might be sufficient for a small newsletter.",
+  "exercise": "Do three agents automatically produce a better answer than one?",
+  "verify": "Use the example to understand the mechanism; real systems differ in architecture and performance.",
   "sections": [
     {
-      "heading": "The idea in plain English",
-      "text": "A multi-agent system divides work among multiple agents or roles that exchange information. Coordination and evaluation matter because errors can propagate."
+      "heading": "Start with the idea",
+      "text": "Some AI systems divide tasks among multiple model-driven components. Each may have a role such as researcher, writer or reviewer. This is sometimes useful when tasks can be decomposed or reviewed independently."
     },
     {
-      "heading": "See it in everyday life",
-      "text": "One role drafts a product comparison, another checks the claims against sources, and a coordinator reconciles disagreement before producing a report."
+      "heading": "How it works behind the scenes",
+      "text": "An orchestrator can route work, run components in parallel or pass outputs between stages. Communication formats and shared state matter. Multiple models can repeat the same mistake or increase costs, latency and complexity. Use independent evidence and evaluation rather than assuming a group is more accurate."
+    },
+    {
+      "heading": "A worked example",
+      "text": "A fictional newsletter system has a researcher gather sources, a writer draft a summary and a reviewer check claims against sources. A single assistant with a checklist might be sufficient for a small newsletter."
     },
     {
       "heading": "Check your understanding",
-      "text": "Is adding another agent automatically beneficial?"
+      "text": "Do three agents automatically produce a better answer than one?"
     }
   ],
   "sources": [
     {
-      "label": "Further reading (background)",
-      "url": "https://www.nist.gov/itl/ai-risk-management-framework"
+      "label": "Further reading — technical and educational background",
+      "url": "https://www.anthropic.com/research/building-effective-agents"
     }
   ],
-  "check_answer": "Is adding another agent automatically beneficial? No. Test whether coordination improves quality enough to justify complexity.",
-  "stage": 5
+  "check_answer": "No. Measure whether specialization and independent checking actually improve outcomes.",
+  "stage": 7,
+  "practice": "Design a three-role workflow. Define each role’s inputs, outputs and how disagreement will be resolved.",
+  "diagram": [
+    "Orchestrator",
+    "Specialist tasks",
+    "Combine outputs",
+    "Review"
+  ]
 }

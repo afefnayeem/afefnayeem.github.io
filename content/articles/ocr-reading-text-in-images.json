@@ -1,0 +1,51 @@
+{
+  "slug": "ocr-reading-text-in-images",
+  "title": "OCR: how AI reads text in images",
+  "category": "Learn",
+  "kind": "lesson",
+  "level": "Intermediate",
+  "stage": 5,
+  "order": 4,
+  "date": "2026-11-30",
+  "tags": [
+    "ai literacy",
+    "ocr: how ai reads text in images"
+  ],
+  "description": "Optical character recognition (OCR) converts written or printed text in images into machine-readable text.",
+  "sections": [
+    {
+      "heading": "Start with the idea",
+      "text": "Optical character recognition (OCR) converts written or printed text in images into machine-readable text. It is used for scanned documents, receipts, labels and screenshots. OCR is not identical to understanding a document’s meaning."
+    },
+    {
+      "heading": "How it works behind the scenes",
+      "text": "A typical system locates regions of text, recognizes characters or sequences and organizes them into lines or blocks. Modern systems can use neural networks and language context to improve recognition. Some document systems also extract tables and layout. The resulting text can be supplied to a language model for explanation or summarization. Blur, unusual fonts, handwriting and angled photos may cause errors."
+    },
+    {
+      "heading": "A worked example",
+      "text": "A receipt shows “12.50” in small print. OCR may produce “12.80” if the image is blurred. A language model summarizing the extracted text could repeat that error. Comparing the result with the original image is important for numbers and dates."
+    },
+    {
+      "heading": "Check your understanding",
+      "text": "Does recognizing text mean the system understands the meaning of every line?"
+    }
+  ],
+  "example": "A receipt shows “12.50” in small print. OCR may produce “12.80” if the image is blurred. A language model summarizing the extracted text could repeat that error. Comparing the result with the original image is important for numbers and dates.",
+  "practice": "Create a fictional receipt with three lines and a total. Photograph it under different lighting. Compare any extracted values with the original and flag uncertain characters.",
+  "exercise": "Does recognizing text mean the system understands the meaning of every line?",
+  "check_answer": "No. Text extraction and semantic interpretation are separate tasks, even when integrated in one model.",
+  "verify": "Use the example to understand the mechanism; real systems differ in architecture and performance.",
+  "diagram": [
+    "Photo or scan",
+    "Text regions",
+    "Character recognition",
+    "Structured text",
+    "Interpretation"
+  ],
+  "sources": [
+    {
+      "label": "Further reading — technical and educational background",
+      "url": "https://docs.cloud.google.com/vision/docs/ocr"
+    }
+  ]
+}

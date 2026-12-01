@@ -1,39 +1,52 @@
 {
   "slug": "prompt-engineering",
-  "title": "Prompt engineering",
+  "title": "Prompt engineering: ask with a purpose",
   "category": "Learn",
   "kind": "lesson",
-  "level": "Practical",
-  "order": 18,
+  "level": "Beginner",
+  "order": 1,
   "date": "2026-11-30",
   "tags": [
     "ai literacy",
+    "prompt engineering: ask with a purpose",
     "practical"
   ],
-  "description": "A prompt is the instruction and context you provide to an AI system.",
-  "example": "Instead of saying write something, specify audience, purpose, constraints and format.",
-  "exercise": "Which detail reduces ambiguity most? State the intended audience and output, not merely 'make it better'.",
-  "verify": "Better instructions improve odds but do not guarantee correctness.",
+  "description": "A prompt is an instruction or question supplied to a model.",
+  "example": "Weak: “Make a plan.” Stronger: “Create a five-day beginner study plan for fractions, 15 minutes a day, with one example and two practice questions per session. Put answers at the end.” The stronger prompt removes ambiguity.",
+  "exercise": "What is missing from “Write something good”?",
+  "verify": "Use the example to understand the mechanism; real systems differ in architecture and performance.",
   "sections": [
     {
-      "heading": "The idea in plain English",
-      "text": "A prompt is the instruction and context you provide to an AI system. Clear requests often make output more useful: name the goal, audience, constraints and expected format."
+      "heading": "Start with the idea",
+      "text": "A prompt is an instruction or question supplied to a model. Prompt engineering means designing the request so the desired outcome is easier to infer. You can do this in everyday language."
     },
     {
-      "heading": "See it in everyday life",
-      "text": "Instead of 'write something about exercise', try 'draft a friendly 150-word invitation to a community walking group; include time and location placeholders'."
+      "heading": "How it works behind the scenes",
+      "text": "Useful prompts often specify the task, context, constraints, desired format and evaluation criteria. An example of the target output can clarify ambiguous requirements. Instructions do not guarantee compliance; the model may misunderstand or be limited by available information. For higher-stakes work, validate the result independently."
+    },
+    {
+      "heading": "A worked example",
+      "text": "Weak: “Make a plan.” Stronger: “Create a five-day beginner study plan for fractions, 15 minutes a day, with one example and two practice questions per session. Put answers at the end.” The stronger prompt removes ambiguity."
     },
     {
       "heading": "Check your understanding",
-      "text": "Which detail reduces ambiguity most?"
+      "text": "What is missing from “Write something good”?"
     }
   ],
   "sources": [
     {
-      "label": "Further reading (background)",
-      "url": "https://www.nist.gov/itl/ai-risk-management-framework"
+      "label": "Further reading — technical and educational background",
+      "url": "https://learn.microsoft.com/en-us/training/modules/explore-ai-basics/"
     }
   ],
-  "check_answer": "Which detail reduces ambiguity most? State the intended audience and output, not merely 'make it better'.",
-  "stage": 2
+  "check_answer": "The goal, audience, constraints and desired output are unclear.",
+  "stage": 2,
+  "practice": "Write a prompt for planning an imaginary family picnic. Add time, budget, dietary needs and the format you want. Compare the original and revised requests.",
+  "diagram": [
+    "Task",
+    "Context",
+    "Constraints",
+    "Format",
+    "Review"
+  ]
 }

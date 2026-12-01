@@ -1,30 +1,30 @@
-# howshift 11.0 — complete replacement
+# howshift 12.0 — complete replacement
 
 A new way to make things happen.
 
-## What changed in 11.0
+## What changed in 12.0
 
-Version 11 includes the Version 10 cache-fingerprinting and Discover Ideas fixes, 59 practical guides, 46 Academy lessons in six levels, 11 life categories, 59 editable prompts, 10 browser Lab simulations, 10 starter project guides, 8 AI product starter guides and all 17 existing interactive tools. Existing 61 article URLs and JSON compatibility are preserved; worked examples and lesson checks are optional new fields. Back up and restore separately published JSON articles (and their referenced assets) or custom analytics configuration before pushing. No analytics token has been installed.
+Version 12 includes a dedicated Discover Ideas results page with native GET form navigation, cache-fingerprinted assets, 59 practical guides and 62 rewritten or new Academy lessons in eight modules. It preserves all 105 Version 11 article URLs, 11 categories, 59 prompts, 10 Lab experiments and 17 interactive tools. Back up separately published articles and custom configuration before replacement. Analytics remains disabled.
 
 ## Install on macOS (GitHub Desktop)
 
 1. Keep a backup of the current repository. In GitHub Desktop choose the `howshift.github.io` repository; commit and push any existing work you want to preserve. Optionally create a backup branch (`Branch > New Branch`) and publish it, then switch back to `main` (or your existing default branch).
-2. Download and extract `howshift-v11.0-complete.zip`. It contains the **source files**, including hidden `.github` and `.gitignore`. Do not use the preview ZIP for publishing source.
+2. Download and extract `howshift-v12.0-complete.zip`. It contains the **source files**, including hidden `.github` and `.gitignore`. Do not use the preview ZIP for publishing source.
 3. In GitHub Desktop choose `Repository > Show in Finder`. Confirm this is your local `howshift.github.io` folder, not its parent.
 4. In Finder press **Command + Shift + .** (period) to reveal hidden files. Preserve the existing `.git` directory. Delete everything else inside that repository folder, including obsolete `.github`, old assets, content and old config. Do not delete the repository folder itself or `.git`. Ensure you have backed up anything you might want.
 5. Open the extracted source folder. Show hidden files there too. Select all its contents and copy them into the now-clean repository folder. Do not copy a containing folder inside the repository. At the root you should see `assets/`, `content/`, `scripts/`, `docs/`, `.github/`, `.gitignore`, `README.md`.
-6. Go to GitHub Desktop. Check the Changes tab for the deletions and additions. Commit to your default branch using a message such as `Replace website with howshift v11.0`. Click **Push origin**.
+6. Go to GitHub Desktop. Check the Changes tab for the deletions and additions. Commit to your default branch using a message such as `Replace website with howshift v12.0`. Click **Push origin**.
 7. On github.com open the repository, then **Settings > Pages > Build and deployment > Source > GitHub Actions**. If it was already set to GitHub Actions, leave it. In the **Actions** tab select `Build and publish howshift`. If necessary, select Run workflow on the default branch after enabling Pages. Check that both `build` and `deploy` jobs succeed.
-8. Open https://howshift.github.io/ only after deployment succeeds. Refresh with Command+Shift+R. Check the navigation, search, dark mode and a tool. Existing visitors may retain old theme preferences if the storage key matches; version 11 uses `hs-theme` and `hs-motion`.
+8. Open https://howshift.github.io/ only after deployment succeeds. Refresh with Command+Shift+R. Check the navigation, search, dark mode and a tool. Existing visitors may retain old theme preferences if the storage key matches; version 12 uses `hs-theme` and `hs-motion`.
 
 ### Terminal alternative for hidden files (optional)
-Finder shortcut is safest. To copy all files including dotfiles without copying any parent folder: use `ditto "/path/to/extracted/howshift-v11.0-complete" "/path/to/local/howshift.github.io"` after clearing the destination except `.git`. Substitute your actual paths. Do not run `rm -rf` on a guessed path.
+Finder shortcut is safest. To copy all files including dotfiles without copying any parent folder: use `ditto "/path/to/extracted/howshift-v12.0-complete" "/path/to/local/howshift.github.io"` after clearing the destination except `.git`. Substitute your actual paths. Do not run `rm -rf` on a guessed path.
 
 ### Fresh local clone alternative
 Rename your old local repository directory as a backup, remove its entry from GitHub Desktop if needed (do not delete remote), then clone the existing `howshift.github.io` repository into a new location. Follow steps 3–8. Creating another remote repository with a different name changes its URL and requires updating BASE in `scripts/build.py` and root-specific 404 handling; not recommended for preserving the brand URL.
 
 ## Offline preview
-Extract `howshift-v11.0-preview.zip` and open `index.html` in a browser. No installation is required. Some browsers restrict clipboard and localStorage on file URLs; if needed, with Python installed run `python3 -m http.server 8000` from the extracted preview folder and visit `http://localhost:8000`. RSS/canonical/social links point to the intended public site, and AI provider links require internet.
+Extract `howshift-v12.0-preview.zip` and open `index.html` in a browser. No installation is required. Some browsers restrict clipboard and localStorage on file URLs; if needed, with Python installed run `python3 -m http.server 8000` from the extracted preview folder and visit `http://localhost:8000`. RSS/canonical/social links point to the intended public site, and AI provider links require internet.
 
 ## Build locally (optional)
 Python 3.10+; no third-party packages required for the build or static checks.
@@ -60,6 +60,6 @@ Cloudflare Web Analytics is not enabled out of the box. Sign in to your own free
 - A new article isn't visible: check the filename and category, GitHub Actions run, and the date. Latest cards and RSS are sorted by date.
 - If a publication needs removing, delete the JSON and push. External caches and search indexes may take time to refresh.
 - Review sources and tool terms regularly; no live AI providers, price feeds or automated editorial publication are wired in.
-- Optional browser preview test: install Playwright and Chromium separately if wanted, then run `python3 scripts/browser-v11-test.py` after build (requires a Chromium executable; set `CHROMIUM` path if needed). The test uses inlined generated assets rather than a deployed origin.
+- Optional browser tests: run `python3 scripts/browser-v12-test.py` for full route-backed navigation where allowed, or `python3 scripts/render-v12-test.py` for rendered-page checks. Both require Playwright and Chromium installed separately. The release environment blocked full navigation; see the QA report.
 
 See `docs/strategy.md`, `docs/quality-assurance.md`, and `docs/editorial-prompt.md` for design decisions, test scope and editorial workflow.

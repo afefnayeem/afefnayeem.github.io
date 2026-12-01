@@ -1,37 +1,51 @@
 {
   "slug": "working-with-images",
-  "title": "Working with images",
+  "title": "Working with images in an AI assistant",
   "category": "Learn",
   "kind": "lesson",
   "level": "Beginner",
   "stage": 2,
-  "order": 38,
+  "order": 4,
   "date": "2026-11-30",
   "tags": [
     "ai literacy",
+    "working with images in an ai assistant",
     "academy"
   ],
-  "description": "Image-capable assistants can describe visible features, suggest improvements or reason about diagrams.",
+  "description": "Some assistants accept photographs, screenshots and diagrams as well as text.",
   "sections": [
     {
-      "heading": "The idea in plain English",
-      "text": "Image-capable assistants can describe visible features, suggest improvements or reason about diagrams. Not all models support images and interpretations can be incomplete."
+      "heading": "Start with the idea",
+      "text": "Some assistants accept photographs, screenshots and diagrams as well as text. This can help explain what is visible, transcribe a label or compare a layout. It is different from assuming the system knows everything about a real-world object."
     },
     {
-      "heading": "See it in everyday life",
-      "text": "Upload a photo of a tidy fictional desk and request three organization ideas based on visible objects, not guesses about the owner."
+      "heading": "How it works behind the scenes",
+      "text": "The application may use a vision encoder, OCR or both. A model receives numerical visual features and combines them with the question. Small text, blur, reflections and cropped information can make details uncertain. Image recognition can describe visible features, but it cannot reliably establish hidden facts such as a product’s authenticity or a person’s identity."
+    },
+    {
+      "heading": "A worked example",
+      "text": "A screenshot of a fictional spreadsheet can be used to explain column headings. A picture of a recipe card can be transcribed. If a number is ambiguous, ask the assistant to mark it rather than guess."
     },
     {
       "heading": "Check your understanding",
-      "text": "Should a model identify an unknown private person in a photo?"
+      "text": "Can a vision assistant infer what is outside the image?"
     }
   ],
-  "check_answer": "No; ask about visible non-sensitive details instead.",
-  "verify": "Try with fictional examples first and check the result against your objective.",
+  "check_answer": "Not reliably. It can make guesses, but hidden details require separate evidence.",
+  "verify": "Use the example to understand the mechanism; real systems differ in architecture and performance.",
   "sources": [
     {
-      "label": "OpenAI Academy: getting started",
-      "url": "https://openai.com/academy/getting-started/"
+      "label": "Further reading — technical and educational background",
+      "url": "https://huggingface.co/docs/transformers/model_doc/vit"
     }
+  ],
+  "example": "A screenshot of a fictional spreadsheet can be used to explain column headings. A picture of a recipe card can be transcribed. If a number is ambiguous, ask the assistant to mark it rather than guess.",
+  "practice": "Use a non-sensitive photo of a household object. Ask for a description, then ask which details are uncertain. Compare to the actual object.",
+  "exercise": "Can a vision assistant infer what is outside the image?",
+  "diagram": [
+    "Image",
+    "Visual features",
+    "Text question",
+    "Response"
   ]
 }

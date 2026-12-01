@@ -1,38 +1,50 @@
 {
   "slug": "choosing-an-ai-tool-for-a-task",
-  "title": "Choosing an AI tool for a task",
+  "title": "Choosing the right AI tool",
   "category": "Learn",
   "kind": "lesson",
-  "level": "Practical",
-  "order": 33,
+  "level": "Beginner",
+  "order": 6,
   "date": "2026-11-30",
   "tags": [
-    "ai literacy"
+    "ai literacy",
+    "choosing the right ai tool"
   ],
-  "description": "Start with the outcome, not the product name.",
-  "example": "A document search system is more suitable for finding a known policy than a model asked to guess it.",
-  "exercise": "What is the first step in selecting a tool? Define the task and a measurable success criterion.",
-  "verify": "Tool features and prices change; consult official documentation.",
+  "description": "Start with the problem, not the brand.",
+  "example": "To compare a pair of laptops, you might use official specifications as sources, a spreadsheet for costs and an assistant to organize trade-offs. Each tool serves a different purpose.",
+  "exercise": "Does a bigger model always mean a better product for a task?",
+  "verify": "Use the example to understand the mechanism; real systems differ in architecture and performance.",
   "sections": [
     {
-      "heading": "The idea in plain English",
-      "text": "Start with the outcome, not the product name. Compare capabilities, cost, privacy, ease of use and output quality against a small representative task."
+      "heading": "Start with the idea",
+      "text": "Start with the problem, not the brand. Conversation tools are useful for explanation and drafting, vision systems for visual inputs, retrieval tools for sources, and deterministic software for exact calculations."
     },
     {
-      "heading": "See it in everyday life",
-      "text": "For summarizing your own permitted documents, a source-grounded notebook tool might help. For exact arithmetic, a spreadsheet may be simpler."
+      "heading": "How it works behind the scenes",
+      "text": "Capabilities depend on the model, application, available tools, permissions and subscription. A powerful language model without web access cannot independently retrieve current prices. A smaller specialized model can outperform a general assistant on a narrow task. Evaluate using representative examples rather than popularity alone."
+    },
+    {
+      "heading": "A worked example",
+      "text": "To compare a pair of laptops, you might use official specifications as sources, a spreadsheet for costs and an assistant to organize trade-offs. Each tool serves a different purpose."
     },
     {
       "heading": "Check your understanding",
-      "text": "What is the first step in selecting a tool?"
+      "text": "Does a bigger model always mean a better product for a task?"
     }
   ],
   "sources": [
     {
-      "label": "AI risk management resources",
-      "url": "https://www.nist.gov/itl/ai-risk-management-framework"
+      "label": "Further reading — technical and educational background",
+      "url": "https://developers.google.com/machine-learning/crash-course"
     }
   ],
-  "check_answer": "What is the first step in selecting a tool? Define the task and a measurable success criterion.",
-  "stage": 2
+  "check_answer": "No. Fit, accuracy, costs, tools and privacy requirements matter.",
+  "stage": 2,
+  "practice": "Pick a real task and write down the desired output, required sources, privacy constraints and whether the result needs exact calculation.",
+  "diagram": [
+    "Task",
+    "Capability",
+    "Tool choice",
+    "Evaluation"
+  ]
 }

@@ -1,39 +1,51 @@
 {
   "slug": "fine-tuning",
-  "title": "Fine-tuning",
+  "title": "Fine-tuning: adapting a trained model",
   "category": "Learn",
   "kind": "lesson",
-  "level": "Practical",
-  "order": 16,
+  "level": "Intermediate",
+  "order": 10,
   "date": "2026-11-30",
   "tags": [
     "ai literacy",
+    "fine-tuning: adapting a trained model",
     "practical"
   ],
-  "description": "Fine-tuning starts with a pretrained model and adjusts some or all parameters using additional training examples.",
-  "example": "A model might be adapted to consistently produce a specialized output format.",
-  "exercise": "Which approach is usually more direct for a frequently updated handbook? Retrieval of the current handbook; evaluate the actual system.",
-  "verify": "Fine-tuning is not a reliable substitute for current factual sources.",
+  "description": "Fine-tuning means continuing training on an existing model with new examples or objectives.",
+  "example": "A company might fine-tune a model to return a consistent category and JSON schema for fictional support requests. For a changing refund policy, supplying the latest authorized policy through retrieval may be preferable.",
+  "exercise": "Does fine-tuning guarantee reliable recall of changing facts?",
+  "verify": "Use the example to understand the mechanism; real systems differ in architecture and performance.",
   "sections": [
     {
-      "heading": "The idea in plain English",
-      "text": "Fine-tuning starts with a pretrained model and adjusts some or all parameters using additional training examples. It can specialize behavior but is different from giving the model a document in a prompt."
+      "heading": "Start with the idea",
+      "text": "Fine-tuning means continuing training on an existing model with new examples or objectives. It can help adjust behavior, format or task performance. It is not the same as adding text to a conversation."
     },
     {
-      "heading": "See it in everyday life",
-      "text": "A team may use examples to improve consistency of categorizing support tickets. For changing policy facts, retrieval may be easier to maintain than fine-tuning."
+      "heading": "How it works behind the scenes",
+      "text": "Instead of starting from random parameters, developers begin with pretrained weights. They train on task-specific examples and evaluate on unseen data. Parameter-efficient methods can update a smaller set of additional weights. Poor examples can degrade performance or introduce unwanted behavior. For current factual documents, retrieval is often a more maintainable approach than training the model again."
+    },
+    {
+      "heading": "A worked example",
+      "text": "A company might fine-tune a model to return a consistent category and JSON schema for fictional support requests. For a changing refund policy, supplying the latest authorized policy through retrieval may be preferable."
     },
     {
       "heading": "Check your understanding",
-      "text": "Which approach is usually more direct for a frequently updated handbook?"
+      "text": "Does fine-tuning guarantee reliable recall of changing facts?"
     }
   ],
   "sources": [
     {
-      "label": "Further reading (background)",
-      "url": "https://www.nist.gov/itl/ai-risk-management-framework"
+      "label": "Further reading — technical and educational background",
+      "url": "https://huggingface.co/learn/llm-course/chapter1/4"
     }
   ],
-  "check_answer": "Which approach is usually more direct for a frequently updated handbook? Retrieval of the current handbook; evaluate the actual system.",
-  "stage": 3
+  "check_answer": "No. Use appropriate retrieval and verification for information that changes.",
+  "stage": 4,
+  "practice": "Compare three strategies for a fictional club: write a clearer prompt, retrieve the current handbook, or train on example responses. Explain when each is useful.",
+  "diagram": [
+    "Pretrained model",
+    "New examples",
+    "Adapt weights",
+    "Evaluate"
+  ]
 }

@@ -1,0 +1,50 @@
+{
+  "slug": "vector-search-and-databases",
+  "title": "Vector search and vector databases",
+  "category": "Learn",
+  "kind": "lesson",
+  "level": "Intermediate",
+  "stage": 6,
+  "order": 2,
+  "date": "2026-11-30",
+  "tags": [
+    "ai literacy",
+    "vector search and vector databases"
+  ],
+  "description": "Vector search finds items with similar numerical representations.",
+  "sections": [
+    {
+      "heading": "Start with the idea",
+      "text": "Vector search finds items with similar numerical representations. It is useful when a query and document express the same idea using different words. A vector database stores vectors, metadata and often references to the original records."
+    },
+    {
+      "heading": "How it works behind the scenes",
+      "text": "An embedding model transforms both query and documents into compatible vectors. A similarity function ranks them. Approximate nearest-neighbor indexes can improve search speed on large collections. Metadata filters restrict candidates by properties such as language or access rights. Hybrid search combines keyword and vector signals, which helps with exact identifiers and semantic queries."
+    },
+    {
+      "heading": "A worked example",
+      "text": "A search for “holiday cancellation” might find a policy titled “trip refund rules”. Keyword search is useful for exact invoice numbers. Combining both can help find the right record."
+    },
+    {
+      "heading": "Check your understanding",
+      "text": "Does a close vector match guarantee the passage answers the question?"
+    }
+  ],
+  "example": "A search for “holiday cancellation” might find a policy titled “trip refund rules”. Keyword search is useful for exact invoice numbers. Combining both can help find the right record.",
+  "practice": "Write five fictional policy titles and three queries. Try matching first by exact words and then by meaning. Note where each approach works better.",
+  "exercise": "Does a close vector match guarantee the passage answers the question?",
+  "check_answer": "No. Similarity helps select candidates; relevance and correctness still need checking.",
+  "verify": "Use the example to understand the mechanism; real systems differ in architecture and performance.",
+  "diagram": [
+    "Query",
+    "Embedding",
+    "Vector index",
+    "Ranked candidates"
+  ],
+  "sources": [
+    {
+      "label": "Further reading — technical and educational background",
+      "url": "https://www.ibm.com/think/topics/retrieval-augmented-generation"
+    }
+  ]
+}

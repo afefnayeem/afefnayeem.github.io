@@ -1,0 +1,50 @@
+{
+  "slug": "computer-vision",
+  "title": "Computer vision: how AI sees an image",
+  "category": "Learn",
+  "kind": "lesson",
+  "level": "Intermediate",
+  "stage": 5,
+  "order": 2,
+  "date": "2026-11-30",
+  "tags": [
+    "ai literacy",
+    "computer vision: how ai sees an image"
+  ],
+  "description": "A digital image is a grid of pixels.",
+  "sections": [
+    {
+      "heading": "Start with the idea",
+      "text": "A digital image is a grid of pixels. Each pixel has numerical values representing brightness or color. Computer vision uses these numbers to recognize objects, locate features, read text or support other visual tasks. A model does not see a scene in the same way a person does."
+    },
+    {
+      "heading": "How it works behind the scenes",
+      "text": "Some vision networks use convolutions to extract local features. Vision transformers commonly divide an image into patches, convert each patch to a vector, add position information and process relationships using attention. Training can teach useful representations of shape, texture and context. In image-language systems, a vision encoder supplies visual representations to a language model or fusion component, which interprets the question and generates an answer. Different architectures do not all follow exactly this pipeline."
+    },
+    {
+      "heading": "A worked example",
+      "text": "Consider a bicycle photo. Pixel patterns indicate edges, wheels, frame and surrounding objects. A recognition model can classify the image; an object detector can locate the bicycle; a multimodal assistant can answer a question about visible features. If a wheel is hidden, the model may infer it, but that inference should not be reported as observed fact."
+    },
+    {
+      "heading": "Check your understanding",
+      "text": "What does a vision transformer receive instead of a human-like visual experience?"
+    }
+  ],
+  "example": "Consider a bicycle photo. Pixel patterns indicate edges, wheels, frame and surrounding objects. A recognition model can classify the image; an object detector can locate the bicycle; a multimodal assistant can answer a question about visible features. If a wheel is hidden, the model may infer it, but that inference should not be reported as observed fact.",
+  "practice": "Draw a simple picture using an 8 by 8 grid. Divide it into four patches and label where the important features appear. Compare how removing one patch changes the available evidence.",
+  "exercise": "What does a vision transformer receive instead of a human-like visual experience?",
+  "check_answer": "Numerical image representations, often vectors derived from image patches, together with position information.",
+  "verify": "Use the example to understand the mechanism; real systems differ in architecture and performance.",
+  "diagram": [
+    "Pixels",
+    "Patches or features",
+    "Vision encoder",
+    "Recognition or language response"
+  ],
+  "sources": [
+    {
+      "label": "Further reading — technical and educational background",
+      "url": "https://huggingface.co/docs/transformers/model_doc/vit"
+    }
+  ]
+}

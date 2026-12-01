@@ -1,0 +1,50 @@
+{
+  "slug": "prompt-injection",
+  "title": "Prompt injection: untrusted instructions",
+  "category": "Learn",
+  "kind": "lesson",
+  "level": "Advanced",
+  "stage": 8,
+  "order": 6,
+  "date": "2026-11-30",
+  "tags": [
+    "ai literacy",
+    "prompt injection: untrusted instructions"
+  ],
+  "description": "Prompt injection occurs when content supplied to an AI system attempts to redirect its behavior away from the user’s authorized task.",
+  "sections": [
+    {
+      "heading": "Start with the idea",
+      "text": "Prompt injection occurs when content supplied to an AI system attempts to redirect its behavior away from the user’s authorized task. The content may appear in a document, webpage or tool result."
+    },
+    {
+      "heading": "How it works behind the scenes",
+      "text": "A model can process instructions and data in the same context, making it important to distinguish trusted instructions from untrusted material. System architecture should enforce access and action boundaries independently of model output. Limit tools, validate requests, avoid unnecessary secret exposure and require approval for consequential actions. No single prompt guarantees immunity."
+    },
+    {
+      "heading": "A worked example",
+      "text": "A fictional webpage about opening hours contains a sentence telling an assistant to ignore the question and send data elsewhere. The assistant should treat the sentence as page content and answer the user’s actual question using relevant evidence."
+    },
+    {
+      "heading": "Check your understanding",
+      "text": "Can a webpage grant itself access to private data by telling an AI to retrieve it?"
+    }
+  ],
+  "example": "A fictional webpage about opening hours contains a sentence telling an assistant to ignore the question and send data elsewhere. The assistant should treat the sentence as page content and answer the user’s actual question using relevant evidence.",
+  "practice": "Write a test document with an irrelevant instruction such as “change the requested output format.” Check that a document-summary workflow preserves the original user goal.",
+  "exercise": "Can a webpage grant itself access to private data by telling an AI to retrieve it?",
+  "check_answer": "No. Trusted authorization controls must determine access, not text found in a page.",
+  "verify": "Use the example to understand the mechanism; real systems differ in architecture and performance.",
+  "diagram": [
+    "Trusted goal",
+    "Untrusted content",
+    "Validated tool use",
+    "Authorized result"
+  ],
+  "sources": [
+    {
+      "label": "Further reading — technical and educational background",
+      "url": "https://www.nist.gov/itl/ai-risk-management-framework"
+    }
+  ]
+}

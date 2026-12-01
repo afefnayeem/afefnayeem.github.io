@@ -1,39 +1,51 @@
 {
   "slug": "multimodal-ai",
-  "title": "Multimodal AI",
+  "title": "Multimodal AI: combining text, images and sound",
   "category": "Learn",
   "kind": "lesson",
-  "level": "Beginner",
-  "order": 9,
+  "level": "Intermediate",
+  "order": 1,
   "date": "2026-11-30",
   "tags": [
     "ai literacy",
+    "multimodal ai: combining text, images and sound",
     "beginner"
   ],
-  "description": "Multimodal AI handles more than one kind of information, such as text and pictures.",
-  "example": "An assistant may describe a photograph and answer a question about its visible contents.",
-  "exercise": "Should you rely on a photo description to decide whether a wild plant is safe to eat? No; use expert identification.",
-  "verify": "Models can misread images and should not identify people or infer sensitive traits from appearance.",
+  "description": "A modality is a type of information, such as text, images, audio or video.",
+  "example": "A person photographs a plant and asks how to describe its leaf shape. A multimodal assistant can connect the image to the question and generate a description. It should not claim a definitive species diagnosis from a low-quality picture alone.",
+  "exercise": "Does every LLM automatically understand images?",
+  "verify": "Use the example to understand the mechanism; real systems differ in architecture and performance.",
   "sections": [
     {
-      "heading": "The idea in plain English",
-      "text": "Multimodal AI handles more than one kind of information, such as text and pictures. A system can accept a photo and question together, or produce different output formats, depending on capabilities."
+      "heading": "Start with the idea",
+      "text": "A modality is a type of information, such as text, images, audio or video. Multimodal AI can process more than one kind of input, and some systems can generate different output types as well."
     },
     {
-      "heading": "See it in everyday life",
-      "text": "Show a picture of a plant and ask the model to describe visible features. It can describe leaves but may misidentify the species."
+      "heading": "How it works behind the scenes",
+      "text": "Text can become token vectors, images can become visual features or patch representations, and audio can become waveform-derived features. Architectures may use separate encoders and fusion layers or other unified representations. Training on relationships between modalities helps a model connect visual or audio information with language. Available capabilities vary between products."
+    },
+    {
+      "heading": "A worked example",
+      "text": "A person photographs a plant and asks how to describe its leaf shape. A multimodal assistant can connect the image to the question and generate a description. It should not claim a definitive species diagnosis from a low-quality picture alone."
     },
     {
       "heading": "Check your understanding",
-      "text": "Should you rely on a photo description to decide whether a wild plant is safe to eat?"
+      "text": "Does every LLM automatically understand images?"
     }
   ],
   "sources": [
     {
-      "label": "Further reading (background)",
-      "url": "https://learn.microsoft.com/en-us/training/modules/explore-ai-basics/"
+      "label": "Further reading — technical and educational background",
+      "url": "https://huggingface.co/learn/llm-course/chapter1/5"
     }
   ],
-  "check_answer": "Should you rely on a photo description to decide whether a wild plant is safe to eat? No; use expert identification.",
-  "stage": 4
+  "check_answer": "No. The system needs appropriate visual processing and training or connected tools.",
+  "stage": 5,
+  "practice": "Use a simple non-sensitive diagram and ask a multimodal assistant to explain it. Check its response against the original labels.",
+  "diagram": [
+    "Text",
+    "Vision or audio encoder",
+    "Combined representation",
+    "Response"
+  ]
 }

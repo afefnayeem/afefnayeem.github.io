@@ -1,0 +1,50 @@
+{
+  "slug": "ai-system-evaluation",
+  "title": "Evaluating an entire AI system",
+  "category": "Learn",
+  "kind": "lesson",
+  "level": "Advanced",
+  "stage": 8,
+  "order": 7,
+  "date": "2026-11-30",
+  "tags": [
+    "ai literacy",
+    "evaluating an entire ai system"
+  ],
+  "description": "A model is only one part of an AI product.",
+  "sections": [
+    {
+      "heading": "Start with the idea",
+      "text": "A model is only one part of an AI product. A system can fail because of incorrect retrieval, tool permissions, poor instructions, invalid data or a user-interface problem, even if the model performs well."
+    },
+    {
+      "heading": "How it works behind the scenes",
+      "text": "Test components and end-to-end tasks. For RAG, check whether the right evidence is retrieved and whether the answer uses it. For agents, test action validity, completion, stopping and recovery. Measure latency and cost alongside quality. Use repeatable datasets and record changes between versions."
+    },
+    {
+      "heading": "A worked example",
+      "text": "A fictional document assistant retrieves the correct policy but cites a different paragraph. Retrieval passed, yet grounding failed. A test report should distinguish these issues so the right component can be improved."
+    },
+    {
+      "heading": "Check your understanding",
+      "text": "Why distinguish model accuracy from system reliability?"
+    }
+  ],
+  "example": "A fictional document assistant retrieves the correct policy but cites a different paragraph. Retrieval passed, yet grounding failed. A test report should distinguish these issues so the right component can be improved.",
+  "practice": "Create a table of six cases: normal question, missing source, contradictory sources, invalid tool input, unavailable service and unauthorized action. Specify expected behavior.",
+  "exercise": "Why distinguish model accuracy from system reliability?",
+  "check_answer": "Because different components require different fixes and a good model alone cannot guarantee a reliable product.",
+  "verify": "Use the example to understand the mechanism; real systems differ in architecture and performance.",
+  "diagram": [
+    "Component tests",
+    "End-to-end scenarios",
+    "Metrics",
+    "Iteration"
+  ],
+  "sources": [
+    {
+      "label": "Further reading — technical and educational background",
+      "url": "https://www.nist.gov/itl/ai-risk-management-framework"
+    }
+  ]
+}

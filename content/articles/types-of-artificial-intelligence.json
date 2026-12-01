@@ -1,0 +1,50 @@
+{
+  "slug": "types-of-artificial-intelligence",
+  "title": "Types of AI: narrow, generative and general",
+  "category": "Learn",
+  "kind": "lesson",
+  "level": "Beginner",
+  "stage": 1,
+  "order": 6,
+  "date": "2026-11-30",
+  "tags": [
+    "ai literacy",
+    "types of ai: narrow, generative and general"
+  ],
+  "description": "AI is an umbrella term.",
+  "sections": [
+    {
+      "heading": "Start with the idea",
+      "text": "AI is an umbrella term. Most deployed systems are designed for particular tasks or groups of tasks. Generative AI is defined by producing content, while terms such as artificial general intelligence (AGI) describe a debated goal of broad capabilities."
+    },
+    {
+      "heading": "How it works behind the scenes",
+      "text": "There are several ways to classify AI: by learning method, by what it outputs, or by the breadth of tasks it performs. A recommender predicts preferences; a vision model recognizes objects; an assistant may combine language, vision and tools. These labels overlap. A general-purpose model is not necessarily AGI, and there is no universally accepted test that settles the AGI question."
+    },
+    {
+      "heading": "A worked example",
+      "text": "A thermostat with a fixed threshold, a model predicting energy use and an assistant suggesting an energy-saving plan represent different levels and kinds of automation. The second and third can use AI without being conscious."
+    },
+    {
+      "heading": "Check your understanding",
+      "text": "Is an AI agent automatically AGI?"
+    }
+  ],
+  "example": "A thermostat with a fixed threshold, a model predicting energy use and an assistant suggesting an energy-saving plan represent different levels and kinds of automation. The second and third can use AI without being conscious.",
+  "practice": "Group three examples into prediction, recognition or generation. Note when more than one category fits.",
+  "exercise": "Is an AI agent automatically AGI?",
+  "check_answer": "No. Agentic behavior describes how a system pursues tasks, not proof of general intelligence.",
+  "verify": "Use the example to understand the mechanism; real systems differ in architecture and performance.",
+  "diagram": [
+    "Prediction",
+    "Recognition",
+    "Generation",
+    "Action"
+  ],
+  "sources": [
+    {
+      "label": "Further reading — technical and educational background",
+      "url": "https://learn.microsoft.com/en-us/training/modules/explore-ai-basics/"
+    }
+  ]
+}

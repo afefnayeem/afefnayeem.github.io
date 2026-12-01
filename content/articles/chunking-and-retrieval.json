@@ -1,0 +1,51 @@
+{
+  "slug": "chunking-and-retrieval",
+  "title": "Document chunking, retrieval and reranking",
+  "category": "Learn",
+  "kind": "lesson",
+  "level": "Intermediate",
+  "stage": 6,
+  "order": 3,
+  "date": "2026-11-30",
+  "tags": [
+    "ai literacy",
+    "document chunking, retrieval and reranking"
+  ],
+  "description": "A long document can be split into smaller passages called chunks.",
+  "sections": [
+    {
+      "heading": "Start with the idea",
+      "text": "A long document can be split into smaller passages called chunks. Chunking helps a retrieval system find a specific section instead of putting an entire library into every model request."
+    },
+    {
+      "heading": "How it works behind the scenes",
+      "text": "Chunks may follow headings, paragraphs, token limits or semantic boundaries. Too-small chunks can lose context; too-large chunks can dilute relevant evidence. Overlap can preserve boundaries at the expense of duplicate content. A first retriever finds candidates, and a reranker may reorder them by relevance. Preserve document titles, versions, page locations and permissions."
+    },
+    {
+      "heading": "A worked example",
+      "text": "A return policy has one paragraph for standard items and another for final sale. A chunk that omits the heading “Final sale” may cause the exception to be misinterpreted. Including headings and metadata makes the passage easier to use."
+    },
+    {
+      "heading": "Check your understanding",
+      "text": "Why not always retrieve the entire document?"
+    }
+  ],
+  "example": "A return policy has one paragraph for standard items and another for final sale. A chunk that omits the heading “Final sale” may cause the exception to be misinterpreted. Including headings and metadata makes the passage easier to use.",
+  "practice": "Split a fictional policy into three chunks. Try to answer questions with each chunk alone. Identify missing context and revise the boundaries.",
+  "exercise": "Why not always retrieve the entire document?",
+  "check_answer": "It can be inefficient, exceed context limits or introduce irrelevant information.",
+  "verify": "Use the example to understand the mechanism; real systems differ in architecture and performance.",
+  "diagram": [
+    "Document",
+    "Chunks and metadata",
+    "Candidate search",
+    "Reranking",
+    "Selected evidence"
+  ],
+  "sources": [
+    {
+      "label": "Further reading — technical and educational background",
+      "url": "https://www.ibm.com/think/topics/retrieval-augmented-generation"
+    }
+  ]
+}

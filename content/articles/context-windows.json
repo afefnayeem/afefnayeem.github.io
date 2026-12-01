@@ -1,39 +1,51 @@
 {
   "slug": "context-windows",
-  "title": "Context windows",
+  "title": "Context windows and long conversations",
   "category": "Learn",
   "kind": "lesson",
-  "level": "Practical",
-  "order": 12,
+  "level": "Intermediate",
+  "order": 3,
   "date": "2026-11-30",
   "tags": [
     "ai literacy",
+    "context windows and long conversations",
     "practical"
   ],
-  "description": "A context window is the amount of information a model can process in a particular request, including relevant instructions, conversation and possibly tool results.",
-  "example": "A long conversation may exceed the amount of information the model can use at once.",
-  "exercise": "Will a large context automatically find every relevant detail? No. Structure the task and verify important evidence.",
-  "verify": "A large window does not guarantee perfect recall of every detail.",
+  "description": "The context window is the finite amount of information a model can consider during a request.",
+  "example": "You give an assistant a fictional 50-page manual and ask a question about page 42. If the system only includes the first pages, the answer may miss the relevant rule. Retrieval can supply the specific passage instead.",
+  "exercise": "Does a longer context window guarantee perfect recall?",
+  "verify": "Use the example to understand the mechanism; real systems differ in architecture and performance.",
   "sections": [
     {
-      "heading": "The idea in plain English",
-      "text": "A context window is the amount of information a model can process in a particular request, including relevant instructions, conversation and possibly tool results. It is not unlimited long-term memory."
+      "heading": "Start with the idea",
+      "text": "The context window is the finite amount of information a model can consider during a request. It includes the relevant input and, depending on the system, may also budget space for output or reasoning."
     },
     {
-      "heading": "See it in everyday life",
-      "text": "If a large manual exceeds the available context, find the relevant chapters or use retrieval rather than pasting every page blindly."
+      "heading": "How it works behind the scenes",
+      "text": "An application may assemble messages, instructions, retrieved passages and tool results into the model input. When the conversation is too large, it can shorten, summarize or retrieve portions. A long context window is not a promise that every detail will be used equally well. Context differs from durable memory and training."
+    },
+    {
+      "heading": "A worked example",
+      "text": "You give an assistant a fictional 50-page manual and ask a question about page 42. If the system only includes the first pages, the answer may miss the relevant rule. Retrieval can supply the specific passage instead."
     },
     {
       "heading": "Check your understanding",
-      "text": "Will a large context automatically find every relevant detail?"
+      "text": "Does a longer context window guarantee perfect recall?"
     }
   ],
   "sources": [
     {
-      "label": "Further reading (background)",
-      "url": "https://course.elementsofai.com/"
+      "label": "Further reading — technical and educational background",
+      "url": "https://huggingface.co/learn/llm-course/chapter1/4"
     }
   ],
-  "check_answer": "Will a large context automatically find every relevant detail? No. Structure the task and verify important evidence.",
-  "stage": 3
+  "check_answer": "No. It increases capacity, but retrieval and attention to relevant information still matter.",
+  "stage": 4,
+  "practice": "Write a short policy with an exception at the end. Ask a question about the exception and request the exact supporting sentence.",
+  "diagram": [
+    "Conversation",
+    "Context selection",
+    "Model input",
+    "Output"
+  ]
 }

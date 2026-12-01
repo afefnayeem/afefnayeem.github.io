@@ -1,4 +1,4 @@
-# howshift v11 editorial generation prompt
+# howshift v12 editorial generation prompt
 
 Write one original, publication-ready howshift guide or Academy lesson for curious people who may have no AI knowledge. The philosophy is “A new way to make things happen.” Use simple, human language. Avoid employer details, fabricated personal experiences, testimonials, results or statistics. Choose a specific task and start with a relatable situation. Explain the traditional approach and the new approach, give a specific copyable prompt, step-by-step guidance and a complete worked illustrative example (not a claim about actual tested output). Include meaningful verification, privacy or safety notes relevant to that particular task, and suggest a useful follow-up. Aim for 600–1,200 words for a substantial guide, but prioritize usefulness. Verify current product capabilities/prices from official sources and use only real source URLs. Do not imply an AI assistant has performed an action or tested a tool when it has not.
 

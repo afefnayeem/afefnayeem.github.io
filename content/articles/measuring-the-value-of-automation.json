@@ -1,37 +1,51 @@
 {
   "slug": "measuring-the-value-of-automation",
-  "title": "Measuring the value of automation",
+  "title": "Measuring the value of AI automation",
   "category": "Learn",
   "kind": "lesson",
   "level": "Advanced",
-  "stage": 6,
-  "order": 45,
+  "stage": 7,
+  "order": 9,
   "date": "2026-11-30",
   "tags": [
     "ai literacy",
+    "measuring the value of ai automation",
     "academy"
   ],
-  "description": "Measure time saved and quality after including setup, review and corrections.",
+  "description": "Automation should make a meaningful difference: time saved, better consistency, reduced errors or new capabilities.",
   "sections": [
     {
-      "heading": "The idea in plain English",
-      "text": "Measure time saved and quality after including setup, review and corrections. A fast draft is not valuable if errors take longer to fix."
+      "heading": "Start with the idea",
+      "text": "Automation should make a meaningful difference: time saved, better consistency, reduced errors or new capabilities. Measure actual outcomes rather than assuming every AI feature is valuable."
     },
     {
-      "heading": "See it in everyday life",
-      "text": "A manual weekly report takes 45 minutes. An assisted workflow takes 15 minutes plus 10 minutes review, saving 20 minutes per run."
+      "heading": "How it works behind the scenes",
+      "text": "Start with a baseline. Estimate time per task, volume, rework and error costs. After a pilot, compare the same metrics and account for review time, setup, maintenance and usage costs. Include qualitative feedback and risk. Savings estimates are not guaranteed financial returns."
+    },
+    {
+      "heading": "A worked example",
+      "text": "A fictional process takes ten minutes per request. An AI-assisted draft takes three minutes plus two minutes of review, saving five minutes per successful request before maintenance. If many drafts require rework, the average saving may be lower."
     },
     {
       "heading": "Check your understanding",
-      "text": "What costs are missing from a long-term estimate?"
+      "text": "Why count review time in the estimate?"
     }
   ],
-  "check_answer": "Initial setup, maintenance, training and any service fees.",
-  "verify": "Try with fictional examples first and check the result against your objective.",
+  "check_answer": "Because it is part of the real cost of producing a usable result.",
+  "verify": "Use the example to understand the mechanism; real systems differ in architecture and performance.",
   "sources": [
     {
-      "label": "OpenAI Academy: getting started",
-      "url": "https://openai.com/academy/getting-started/"
+      "label": "Further reading — technical and educational background",
+      "url": "https://www.anthropic.com/research/building-effective-agents"
     }
+  ],
+  "example": "A fictional process takes ten minutes per request. An AI-assisted draft takes three minutes plus two minutes of review, saving five minutes per successful request before maintenance. If many drafts require rework, the average saving may be lower.",
+  "practice": "Use the productivity calculator with a fictional workload, then identify two assumptions you would need to test in a pilot.",
+  "exercise": "Why count review time in the estimate?",
+  "diagram": [
+    "Baseline",
+    "Pilot",
+    "Measure outcomes",
+    "Decide"
   ]
 }

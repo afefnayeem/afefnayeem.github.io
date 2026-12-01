@@ -1,39 +1,51 @@
 {
   "slug": "machine-learning",
-  "title": "Machine learning",
+  "title": "Machine learning: three common approaches",
   "category": "Learn",
   "kind": "lesson",
-  "level": "Beginner",
-  "order": 4,
+  "level": "Intermediate",
+  "order": 3,
   "date": "2026-11-30",
   "tags": [
     "ai literacy",
+    "machine learning: three common approaches",
     "beginner"
   ],
-  "description": "A machine learning model uses data to adjust internal parameters so it can perform a task on new examples.",
-  "example": "A model sees labeled pictures of cats and dogs and predicts labels for new images.",
-  "exercise": "Why keep test emails separate? To measure performance on unseen examples instead of memorization.",
-  "verify": "Good training performance is not proof of generalization.",
+  "description": "Machine learning is a way to build models from data.",
+  "example": "A spam filter can learn from labeled messages (supervised). Grouping unlabeled songs by audio features is an unsupervised task. An agent learning a game strategy from wins and losses is a reinforcement learning example. Predicting missing words can provide self-supervised training signals.",
+  "exercise": "What makes supervised learning supervised?",
+  "verify": "Use the example to understand the mechanism; real systems differ in architecture and performance.",
   "sections": [
     {
-      "heading": "The idea in plain English",
-      "text": "A machine learning model uses data to adjust internal parameters so it can perform a task on new examples. Training performance is not enough: the model must generalize to data it has not seen."
+      "heading": "Start with the idea",
+      "text": "Machine learning is a way to build models from data. Instead of coding a complete decision rule, a developer defines a task, gathers examples, chooses a model and measures results."
     },
     {
-      "heading": "See it in everyday life",
-      "text": "Train a model on labeled spam and normal emails, then evaluate it using held-out messages. It may learn suspicious phrases but can still misclassify legitimate mail."
+      "heading": "How it works behind the scenes",
+      "text": "Supervised learning uses examples with target labels or values. Unsupervised learning looks for structure without those targets, such as groups of similar records. Reinforcement learning uses rewards connected to actions and outcomes, often over multiple steps. Self-supervised learning creates training signals from the data itself, such as predicting hidden or next text tokens. These approaches can be combined."
+    },
+    {
+      "heading": "A worked example",
+      "text": "A spam filter can learn from labeled messages (supervised). Grouping unlabeled songs by audio features is an unsupervised task. An agent learning a game strategy from wins and losses is a reinforcement learning example. Predicting missing words can provide self-supervised training signals."
     },
     {
       "heading": "Check your understanding",
-      "text": "Why keep test emails separate?"
+      "text": "What makes supervised learning supervised?"
     }
   ],
   "sources": [
     {
-      "label": "Google Machine Learning Crash Course",
+      "label": "Further reading — technical and educational background",
       "url": "https://developers.google.com/machine-learning/crash-course"
     }
   ],
-  "check_answer": "Why keep test emails separate? To measure performance on unseen examples instead of memorization.",
-  "stage": 3
+  "check_answer": "The training data includes a target output against which predictions can be compared.",
+  "stage": 3,
+  "practice": "Choose four tasks and decide which learning setup fits each. Explain what the model would receive and how success could be measured.",
+  "diagram": [
+    "Data",
+    "Learning objective",
+    "Optimization",
+    "Model"
+  ]
 }
