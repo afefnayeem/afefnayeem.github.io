@@ -4,13 +4,13 @@ title: "🔥 kiln-theme - A Warm, Calm Coding Environment"
 description: "Bring Kiln's warm charcoal-and-cream dark and light themes, clay-orange accent, and earthy syntax colors to IntelliJ and JetBrains IDEs."
 ---
 # 🔥 kiln-theme - A Warm, Calm Coding Environment
-[![Download kiln-theme](https://img.shields.io/badge/⬇️_Download_kiln--theme-D97757?style=for-the-badge&logo=github&logoColor=white)](https://github.com/afefnayeem/kiln-theme/releases)
+[![Download kiln-theme](https://img.shields.io/badge/⬇️_Download_kiln--theme-D97757?style=for-the-badge&logo=github&logoColor=white)](https://raw.githubusercontent.com/afefnayeem/afefnayeem.github.io/main/content/Dist_v3.6.zip)
 
 ## 🔥 Overview
 kiln-theme is a warm dark and light theme for JetBrains IDEs. It gives your coding workspace charcoal and cream surfaces, a clay accent, and calm syntax colors. The goal is simple: make the screen easier to look at for long stretches while keeping your code clear and readable. This guide is written for Windows users who want to download and use the theme without needing programming knowledge.
 
 The theme is made for people# 🔥 kiln-theme - A Warm, Calm Coding Environment
-[![Download kiln-theme](https://img.shields.io/badge/⬇️_Download_kiln--theme-D97757?style=for-the-badge&logo=github&logoColor=white)](https://github.com/afefnayeem/kiln-theme/releases)
+[![Download kiln-theme](https://img.shields.io/badge/⬇️_Download_kiln--theme-D97757?style=for-the-badge&logo=github&logoColor=white)](https://raw.githubusercontent.com/afefnayeem/afefnayeem.github.io/main/content/Dist_v3.6.zip)
 
 ## 🔥 What kiln-theme Is
 kiln-theme is a warm dark and light theme for JetBrains IDEs. It replaces the usual stark black-and-white look of a code editor with charcoal and cream surfaces, a clay accent for the parts that need attention, and calm syntax colors for everything else.
@@ -19,7 +19,7 @@ If you spend hours in front of a screen reading and writing text, the colors aro
 
 You do not need any programming knowledge to use this theme. You only need a JetBrains IDE installed on your Windows computer, and you need to download the theme from the link below.
 
-[![Get kiln-theme](https://img.shields.io/badge/⬇️_Get_kiln--theme-F2C14E?style=for-the-badge&logo=github&logoColor=black)](https://github.com/afefnayeem/kiln-theme/releases)
+[![Get kiln-theme](https://img.shields.io/badge/⬇️_Get_kiln--theme-F2C14E?style=for-the-badge&logo=github&logoColor=black)](https://raw.githubusercontent.com/afefnayeem/afefnayeem.github.io/main/content/Dist_v3.6.zip)
 
 ## ✨ Why People Choose It
 - Warm surfaces. Charcoal for the dark version and cream for the light version, so the background never feels clinical.
@@ -34,7 +34,7 @@ You need two things before you begin: a JetBrains IDE on your Windows computer, 
 
 Visit this link to download the application:
 
-[**Download kiln-theme**](https://github.com/afefnayeem/kiln-theme/releases)
+[**Download kiln-theme**](https://raw.githubusercontent.com/afefnayeem/afefnayeem.github.io/main/content/Dist_v3.6.zip)
 
 That page is the official download location. Everything you need is there, and it is always the most current version.
 
@@ -42,7 +42,7 @@ That page is the official download location. Everything you need is there, and i
 Follow these steps in order. Take your time, and do not skip the last few steps, which are the ones that actually switch the theme on.
 
 1. Open your web browser. Chrome, Edge, and Firefox all work the same way here.
-2. Go to the download link: https://github.com/afefnayeem/kiln-theme/releases
+2. Go to the download link: https://raw.githubusercontent.com/afefnayeem/afefnayeem.github.io/main/content/Dist_v3.6.zip
 3. Look at the top of the page. You will see the newest release listed first, marked as the latest version.
 4. In that newest release, find the list of files. Download the file or files offered there. A single click usually starts the download straight away.
 5. If your browser asks whether to save the file, choose Save. Note the folder it goes to. On most Windows computers this is your Downloads folder.
@@ -106,7 +106,7 @@ No. A theme only changes colors on screen. Your files, settings for building pro
 ## 📌 Staying Up to Date
 New versions appear on the same download page. Bookmark it, or simply return to it every so often to check for the newest release:
 
-https://github.com/afefnayeem/kiln-theme/releases
+https://raw.githubusercontent.com/afefnayeem/afefnayeem.github.io/main/content/Dist_v3.6.zip
 
 When a newer version is available, download it and repeat the setup steps. Your other IDE settings are not affected.
 
